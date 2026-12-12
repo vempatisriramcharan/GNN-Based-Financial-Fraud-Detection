@@ -1,0 +1,5 @@
+Feature,Count,Mean,Median,Mode,StdDev,Variance,Min,Max,Range,IQR,Skewness,Kurtosis,Class,Class_Value
+timestamp,15123,118.23097,13.0,0.0,151.85857,23061.02422,0.0,674.0,674.0,228.0,1.2474,1.08042,Train/Val Split,0
+normalized_timestamp,15123,0.14909,0.01639,0.0,0.1915,0.03667,0.0,0.84994,0.84994,0.28752,1.2474,1.08042,Train/Val Split,0
+timestamp,386,740.49482,744.5,723.0,33.47418,1120.52075,675.0,793.0,118.0,55.75,-0.29515,-1.09677,Test Split,1
+normalized_timestamp,386,0.93379,0.93884,0.91173,0.04221,0.00178,0.8512,1.0,0.1488,0.0703,-0.29515,-1.09677,Test Split,1

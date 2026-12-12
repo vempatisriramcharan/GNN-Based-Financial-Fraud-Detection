@@ -1,0 +1,108 @@
+{
+  "pipeline_version": "2.0.0",
+  "timestamp": "2026-11-16 15:30:07",
+  "architecture_blueprint": [
+    {
+      "stage": 1,
+      "title": "Financial Transaction Datasets",
+      "components": [
+        "Credit Card",
+        "PaySim",
+        "Elliptic",
+        "DGraph-Fin"
+      ],
+      "active_dataset": "elliptic",
+      "status": "COMPLETED"
+    },
+    {
+      "stage": 2,
+      "title": "Data Preprocessing and Feature Extraction",
+      "components": [
+        "Cleaning",
+        "Scaling",
+        "PCA"
+      ],
+      "parameters": "robust",
+      "pca_enabled": false,
+      "status": "COMPLETED"
+    },
+    {
+      "stage": 3,
+      "title": "Graph Construction",
+      "components": [
+        "Nodes",
+        "Edges",
+        "Transaction Relationships"
+      ],
+      "nodes": 203769,
+      "edges": 234355,
+      "status": "COMPLETED"
+    },
+    {
+      "stage": 4,
+      "title": "GNN-Based Fraud Detection",
+      "components": [
+        "GCN",
+        "GAT",
+        "GraphSAGE",
+        "Contrastive Learning",
+        "Focal Loss"
+      ],
+      "active_model": "GraphSAGE",
+      "status": "COMPLETED"
+    },
+    {
+      "stage": 5,
+      "title": "Final Fraud Prediction",
+      "components": [
+        "Fraud / Legitimate Classification",
+        "Calibrated Risk Score"
+      ],
+      "optimal_threshold": 0.46,
+      "metrics": {
+        "auc_roc": 0.5496,
+        "pr_auc": 0.0731,
+        "f1_score": 0.1283,
+        "recall": 0.9778,
+        "precision": 0.0686
+      },
+      "status": "COMPLETED"
+    },
+    {
+      "stage": 6,
+      "title": "Web Dashboard and Visualization",
+      "components": [
+        "Alerts",
+        "Graph Visualization",
+        "Analytics",
+        "Reports"
+      ],
+      "ui_endpoint": "http://127.0.0.1:8000",
+      "status": "READY"
+    }
+  ],
+  "predictions_summary": {
+    "optimal_threshold": 0.46,
+    "test_sample_count": 16670,
+    "predicted_fraud_count": 15429,
+    "predicted_legit_count": 1241,
+    "risk_score_tiers": {
+      "critical_high_risk_ge_70": 0,
+      "suspicious_elevated_40_to_70": 15819,
+      "clean_normal_lt_40": 851
+    },
+    "metrics": {
+      "auc_roc": 0.5496,
+      "pr_auc": 0.0731,
+      "f1_score": 0.1283,
+      "recall": 0.9778,
+      "precision": 0.0686
+    },
+    "confusion_matrix": {
+      "true_positive": 1059,
+      "false_positive": 14370,
+      "true_negative": 1217,
+      "false_negative": 24
+    }
+  }
+}

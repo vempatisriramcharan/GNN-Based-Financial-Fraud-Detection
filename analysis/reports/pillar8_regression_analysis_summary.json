@@ -1,0 +1,62 @@
+{
+  "Credit_Card_Fraud": {
+    "dataset": "Credit Card Fraud Detection",
+    "target": "Class",
+    "logistic_regression": {
+      "pseudo_r2_mcfadden": 0.6376,
+      "llr_p_value": 4.880685150964679e-77,
+      "significant_drivers_count": 3,
+      "summary_csv": "pillar8_credit_card_fraud_logistic_regression.csv"
+    },
+    "ols_regression": {
+      "target_variable": "scaled_amount",
+      "r_squared": 0.0,
+      "summary_csv": "pillar8_credit_card_fraud_ols_regression.csv"
+    }
+  },
+  "PaySim_Mobile_Money": {
+    "dataset": "PaySim Mobile Money",
+    "target": "isFraud",
+    "logistic_regression": {
+      "pseudo_r2_mcfadden": 0.4321,
+      "llr_p_value": 5.383756068822635e-106,
+      "significant_drivers_count": 6,
+      "summary_csv": "pillar8_paysim_mobile_money_logistic_regression.csv"
+    },
+    "ols_regression": {
+      "target_variable": "amount",
+      "r_squared": 0.0,
+      "summary_csv": "pillar8_paysim_mobile_money_ols_regression.csv"
+    }
+  },
+  "Elliptic_Bitcoin": {
+    "dataset": "Elliptic Bitcoin Network",
+    "target": "class",
+    "logistic_regression": {
+      "pseudo_r2_mcfadden": 0.1501,
+      "llr_p_value": 0.0,
+      "significant_drivers_count": 5,
+      "summary_csv": "pillar8_elliptic_bitcoin_logistic_regression.csv"
+    },
+    "ols_regression": {
+      "target_variable": "agg_feat_10",
+      "r_squared": 0.9928,
+      "summary_csv": "pillar8_elliptic_bitcoin_ols_regression.csv"
+    }
+  },
+  "DGraph_Fin": {
+    "dataset": "DGraph-Fin Dynamic Graph Metrics",
+    "target": "split_flag",
+    "logistic_regression": {
+      "pseudo_r2_mcfadden": 0.0,
+      "llr_p_value": 1.0,
+      "significant_drivers_count": 0,
+      "summary_csv": "pillar8_dgraph_fin_logistic_regression.csv"
+    },
+    "ols_regression": {
+      "target_variable": "normalized_time",
+      "r_squared": 0.0967,
+      "summary_csv": "pillar8_dgraph_fin_ols_regression.csv"
+    }
+  }
+}

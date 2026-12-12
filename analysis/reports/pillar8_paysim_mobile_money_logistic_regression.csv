@@ -1,0 +1,8 @@
+Predictor,Coefficient_Beta,Odds_Ratio,Std_Error,Wald_z,P_Value,95%_CI_Lower,95%_CI_Upper,Inference
+const,-58.3188,0.0,10.9108,-5.345,9.039868566456879e-08,0.0,0.0,Statistically Significant (p < 0.001) - Direct Driver
+errorBalanceDest,3.5586,35.114,0.4785,7.4378,1.0240548754506486e-13,13.7475,89.6888,Statistically Significant (p < 0.001) - Direct Driver
+amount_to_oldbalance_ratio,-1378.234,0.0,294.9565,-4.6727,2.9731092895633325e-06,0.0,0.0,Statistically Significant (p < 0.001) - Direct Driver
+hour_sin,0.9299,2.5342,0.1243,7.4819,7.325123152651112e-14,1.9864,3.2333,Statistically Significant (p < 0.001) - Direct Driver
+hour_cos,0.7672,2.1538,0.1161,6.6097,3.851811142775624e-11,1.7155,2.704,Statistically Significant (p < 0.001) - Direct Driver
+amount_log,1.8095,6.1072,0.1922,9.4148,4.739662058029052e-21,4.1903,8.9009,Statistically Significant (p < 0.001) - Direct Driver
+oldbalanceDest,-4.0117,0.0181,0.7117,-5.6371,1.729252562000369e-08,0.0045,0.073,Statistically Significant (p < 0.001) - Direct Driver

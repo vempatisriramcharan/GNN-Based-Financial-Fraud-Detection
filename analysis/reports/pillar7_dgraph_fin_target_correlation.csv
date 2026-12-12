@@ -1,0 +1,10 @@
+Feature,Correlation_With_Fraud
+normalized_time,0.6164402144889163
+node_growth_rate,0.02784625280123148
+edge_growth_rate,-0.013994266925585783
+node_count,-0.025650222707251272
+node_count_7d_ma,-0.040239729490619734
+node_count_30d_ma,-0.05584264774862193
+edge_count,-0.07469181296243026
+edge_count_7d_ma,-0.07925713060175113
+edge_count_30d_ma,-0.09819693843997365

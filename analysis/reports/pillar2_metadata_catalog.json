@@ -1,0 +1,1020 @@
+{
+  "generated_timestamp": "2026-11-15 18:33:14",
+  "catalog": {
+    "Credit_Card_Fraud": {
+      "name": "Credit Card Fraud Detection",
+      "target_variable": "Class",
+      "target_mapping": {
+        "0": "Legitimate",
+        "1": "Fraud"
+      },
+      "entity_type": "POS / E-Commerce Card Transactions",
+      "temporal_scope": "Chronological 48 Hours",
+      "attributes_count": 37,
+      "attributes": [
+        {
+          "name": "V1",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -56.4075,
+          "max": 2.4549,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V2",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -72.7157,
+          "max": 22.0577,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V3",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -33.681,
+          "max": 9.3826,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V4",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -5.6832,
+          "max": 16.8753,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V5",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -32.0921,
+          "max": 34.8017,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V6",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -26.1605,
+          "max": 21.3931,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V7",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -43.5572,
+          "max": 34.3032,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V8",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -73.2167,
+          "max": 19.5878,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V9",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -13.4341,
+          "max": 15.595,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V10",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -24.5883,
+          "max": 23.7451,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V11",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -4.7975,
+          "max": 12.0189,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V12",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -18.5537,
+          "max": 7.8484,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V13",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -5.7919,
+          "max": 4.569,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V14",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -19.2143,
+          "max": 10.5268,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V15",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -4.4989,
+          "max": 5.8257,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V16",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -14.1299,
+          "max": 7.0591,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V17",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -25.1628,
+          "max": 8.5382,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V18",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -9.4987,
+          "max": 4.7124,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V19",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -6.9383,
+          "max": 5.5721,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V20",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -23.6469,
+          "max": 38.1172,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V21",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -34.8304,
+          "max": 27.2028,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V22",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -9.4994,
+          "max": 10.5031,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V23",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -32.829,
+          "max": 22.5284,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V24",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.8248,
+          "max": 4.0163,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V25",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -8.6966,
+          "max": 7.5196,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V26",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.6046,
+          "max": 3.5173,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V27",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -22.5657,
+          "max": 12.1524,
+          "distinct_values": 193970
+        },
+        {
+          "name": "V28",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -11.7109,
+          "max": 33.8478,
+          "distinct_values": 193970
+        },
+        {
+          "name": "Amount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 18910.0,
+          "distinct_values": 27474
+        },
+        {
+          "name": "hour_of_day",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 23.0,
+          "distinct_values": 24
+        },
+        {
+          "name": "day_index",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "distinct_values": 2
+        },
+        {
+          "name": "hour_sin",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.0,
+          "max": 1.0,
+          "distinct_values": 21
+        },
+        {
+          "name": "hour_cos",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.0,
+          "max": 1.0,
+          "distinct_values": 22
+        },
+        {
+          "name": "amount_log",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 9.8475,
+          "distinct_values": 27474
+        },
+        {
+          "name": "scaled_amount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.3066,
+          "max": 262.2958,
+          "distinct_values": 27474
+        },
+        {
+          "name": "scaled_time",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.9972,
+          "max": 1.0333,
+          "distinct_values": 107107
+        },
+        {
+          "name": "scaled_amount_log",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.9058,
+          "max": 4.0404,
+          "distinct_values": 27474
+        }
+      ]
+    },
+    "PaySim_Mobile_Money": {
+      "name": "PaySim Mobile Money",
+      "target_variable": "isFraud",
+      "target_mapping": {
+        "0": "Legitimate",
+        "1": "Fraud"
+      },
+      "entity_type": "Mobile-Money Account Transfers & Cashouts",
+      "temporal_scope": "Chronological 744 Steps (30 Days)",
+      "attributes_count": 22,
+      "attributes": [
+        {
+          "name": "amount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 63294840.0,
+          "distinct_values": 99718
+        },
+        {
+          "name": "oldbalanceOrg",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 49585040.0,
+          "distinct_values": 38886
+        },
+        {
+          "name": "newbalanceOrig",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 39585040.0,
+          "distinct_values": 9957
+        },
+        {
+          "name": "oldbalanceDest",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 158315540.0,
+          "distinct_values": 85763
+        },
+        {
+          "name": "newbalanceDest",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 194661380.0,
+          "distinct_values": 99005
+        },
+        {
+          "name": "errorBalanceOrig",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -63294840.0,
+          "max": 0.01,
+          "distinct_values": 89740
+        },
+        {
+          "name": "errorBalanceDest",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -52965670.0,
+          "max": 10000000.0,
+          "distinct_values": 9675
+        },
+        {
+          "name": "amount_to_oldbalance_ratio",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 500000.0,
+          "distinct_values": 52615
+        },
+        {
+          "name": "hour_of_day",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 23.0,
+          "distinct_values": 24
+        },
+        {
+          "name": "day_of_week",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 6.0,
+          "distinct_values": 7
+        },
+        {
+          "name": "hour_sin",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.0,
+          "max": 1.0,
+          "distinct_values": 14
+        },
+        {
+          "name": "hour_cos",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.0,
+          "max": 1.0,
+          "distinct_values": 14
+        },
+        {
+          "name": "amount_log",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 17.9633,
+          "distinct_values": 98637
+        },
+        {
+          "name": "scaled_amount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.3832,
+          "max": 323.7696,
+          "distinct_values": 99714
+        },
+        {
+          "name": "scaled_oldbalanceOrg",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1325,
+          "max": 461.4285,
+          "distinct_values": 38886
+        },
+        {
+          "name": "scaled_newbalanceOrig",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 274.1102,
+          "distinct_values": 9957
+        },
+        {
+          "name": "scaled_oldbalanceDest",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1409,
+          "max": 167.6779,
+          "distinct_values": 85757
+        },
+        {
+          "name": "scaled_newbalanceDest",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1932,
+          "max": 174.8195,
+          "distinct_values": 98993
+        },
+        {
+          "name": "scaled_errorBalanceOrig",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -256.454,
+          "max": 0.2783,
+          "distinct_values": 89564
+        },
+        {
+          "name": "scaled_errorBalanceDest",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1801.7888,
+          "max": 340.0388,
+          "distinct_values": 9631
+        },
+        {
+          "name": "scaled_amount_to_oldbalance_ratio",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0346,
+          "max": 225292.16,
+          "distinct_values": 52579
+        },
+        {
+          "name": "scaled_amount_log",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -4.0867,
+          "max": 2.4545,
+          "distinct_values": 98637
+        }
+      ]
+    },
+    "Elliptic_Bitcoin": {
+      "name": "Elliptic Bitcoin Network",
+      "target_variable": "class",
+      "target_mapping": {
+        "0": "Licit (Normal)",
+        "1": "Illicit (Fraud)"
+      },
+      "entity_type": "Bitcoin Graph Transaction Nodes",
+      "temporal_scope": "49 Discrete Timesteps (~2 Weeks)",
+      "attributes_count": 39,
+      "attributes": [
+        {
+          "name": "graph_in_degree",
+          "dtype": "int32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 284.0,
+          "distinct_values": 96
+        },
+        {
+          "name": "graph_out_degree",
+          "dtype": "int32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 472.0,
+          "distinct_values": 37
+        },
+        {
+          "name": "graph_total_degree",
+          "dtype": "int32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 1.0,
+          "max": 473.0,
+          "distinct_values": 98
+        },
+        {
+          "name": "graph_degree_ratio",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 236.0,
+          "distinct_values": 142
+        },
+        {
+          "name": "local_feat_1",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.173,
+          "max": 19.6529,
+          "distinct_values": 23913
+        },
+        {
+          "name": "local_feat_2",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.2106,
+          "max": 11.35,
+          "distinct_values": 4703
+        },
+        {
+          "name": "local_feat_3",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.7564,
+          "max": 2.1286,
+          "distinct_values": 8
+        },
+        {
+          "name": "local_feat_4",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.122,
+          "max": 49.0276,
+          "distinct_values": 173
+        },
+        {
+          "name": "local_feat_5",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0637,
+          "max": 260.0907,
+          "distinct_values": 87
+        },
+        {
+          "name": "local_feat_6",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.113,
+          "max": 54.5652,
+          "distinct_values": 175
+        },
+        {
+          "name": "local_feat_7",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0616,
+          "max": 44.3657,
+          "distinct_values": 45
+        },
+        {
+          "name": "local_feat_8",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1636,
+          "max": 12.7435,
+          "distinct_values": 20516
+        },
+        {
+          "name": "local_feat_9",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1695,
+          "max": 14.0241,
+          "distinct_values": 21503
+        },
+        {
+          "name": "local_feat_10",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0497,
+          "max": 71.0347,
+          "distinct_values": 13608
+        },
+        {
+          "name": "local_feat_11",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1659,
+          "max": 12.7268,
+          "distinct_values": 23789
+        },
+        {
+          "name": "local_feat_12",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.5167,
+          "max": 2.4592,
+          "distinct_values": 6462
+        },
+        {
+          "name": "local_feat_13",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.4861,
+          "max": 2.4153,
+          "distinct_values": 2134
+        },
+        {
+          "name": "local_feat_14",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0632,
+          "max": 265.2632,
+          "distinct_values": 86
+        },
+        {
+          "name": "local_feat_15",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0133,
+          "max": 1.3721,
+          "distinct_values": 4
+        },
+        {
+          "name": "local_feat_16",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0574,
+          "max": 33.0378,
+          "distinct_values": 18547
+        },
+        {
+          "name": "local_feat_17",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1712,
+          "max": 14.4516,
+          "distinct_values": 19981
+        },
+        {
+          "name": "local_feat_18",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1729,
+          "max": 14.584,
+          "distinct_values": 20690
+        },
+        {
+          "name": "local_feat_19",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1763,
+          "max": 14.7587,
+          "distinct_values": 23951
+        },
+        {
+          "name": "local_feat_20",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.3737,
+          "max": 0.8871,
+          "distinct_values": 4201
+        },
+        {
+          "name": "agg_feat_1",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1711,
+          "max": 39.3855,
+          "distinct_values": 21660
+        },
+        {
+          "name": "agg_feat_2",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.2031,
+          "max": 31.8411,
+          "distinct_values": 20309
+        },
+        {
+          "name": "agg_feat_3",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1168,
+          "max": 40.5264,
+          "distinct_values": 13411
+        },
+        {
+          "name": "agg_feat_4",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1934,
+          "max": 38.5137,
+          "distinct_values": 22922
+        },
+        {
+          "name": "agg_feat_5",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.5661,
+          "max": 2.5368,
+          "distinct_values": 6299
+        },
+        {
+          "name": "agg_feat_6",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.57,
+          "max": 2.5323,
+          "distinct_values": 2223
+        },
+        {
+          "name": "agg_feat_7",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -7.4303,
+          "max": 0.2208,
+          "distinct_values": 3766
+        },
+        {
+          "name": "agg_feat_8",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -4.9696,
+          "max": 0.213,
+          "distinct_values": 2216
+        },
+        {
+          "name": "agg_feat_9",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.0835,
+          "max": 43.8802,
+          "distinct_values": 4523
+        },
+        {
+          "name": "agg_feat_10",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -5.8642,
+          "max": 0.2165,
+          "distinct_values": 6750
+        },
+        {
+          "name": "agg_feat_11",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.9592,
+          "max": 2.7816,
+          "distinct_values": 4241
+        },
+        {
+          "name": "agg_feat_12",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -2.9502,
+          "max": 2.7693,
+          "distinct_values": 2371
+        },
+        {
+          "name": "agg_feat_13",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1777,
+          "max": 6.1943,
+          "distinct_values": 3941
+        },
+        {
+          "name": "agg_feat_14",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.225,
+          "max": 8.2237,
+          "distinct_values": 5438
+        },
+        {
+          "name": "agg_feat_15",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -0.1345,
+          "max": 12.5084,
+          "distinct_values": 7216
+        }
+      ]
+    },
+    "DGraph_Fin": {
+      "name": "DGraph-Fin Dynamic Graph Metrics",
+      "target_variable": "split_flag",
+      "target_mapping": {
+        "0": "Train/Val Split",
+        "1": "Test Split"
+      },
+      "entity_type": "Financial Network Dynamic Temporal Aggregation",
+      "temporal_scope": "793 Daily Snapshots (~2.2 Years)",
+      "attributes_count": 9,
+      "attributes": [
+        {
+          "name": "edge_count",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 144482.0,
+          "distinct_values": 714
+        },
+        {
+          "name": "node_count",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 7485.0,
+          "distinct_values": 47
+        },
+        {
+          "name": "edge_count_7d_ma",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 2261.1428,
+          "max": 144482.0,
+          "distinct_values": 777
+        },
+        {
+          "name": "node_count_7d_ma",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.7143,
+          "max": 7485.0,
+          "distinct_values": 208
+        },
+        {
+          "name": "edge_count_30d_ma",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 3653.2666,
+          "max": 144482.0,
+          "distinct_values": 790
+        },
+        {
+          "name": "node_count_30d_ma",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 1.4333,
+          "max": 7485.0,
+          "distinct_values": 426
+        },
+        {
+          "name": "edge_growth_rate",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.0,
+          "max": 1.33,
+          "distinct_values": 792
+        },
+        {
+          "name": "node_growth_rate",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": -1.0,
+          "max": 31.0,
+          "distinct_values": 225
+        },
+        {
+          "name": "normalized_time",
+          "dtype": "float32",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "distinct_values": 793
+        }
+      ]
+    }
+  }
+}

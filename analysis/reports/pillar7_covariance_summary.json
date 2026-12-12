@@ -1,0 +1,142 @@
+{
+  "Credit_Card_Fraud": {
+    "dataset": "Credit Card Fraud Detection",
+    "features_analyzed": 18,
+    "top_positive_correlates": [
+      {
+        "Feature": "V4",
+        "Correlation_With_Fraud": 0.09302223982537165
+      },
+      {
+        "Feature": "V11",
+        "Correlation_With_Fraud": 0.09075296066569381
+      },
+      {
+        "Feature": "V2",
+        "Correlation_With_Fraud": 0.026973351929213303
+      }
+    ],
+    "top_negative_correlates": [
+      {
+        "Feature": "V17",
+        "Correlation_With_Fraud": -0.1383376610016032
+      },
+      {
+        "Feature": "V12",
+        "Correlation_With_Fraud": -0.14357784155214673
+      },
+      {
+        "Feature": "V14",
+        "Correlation_With_Fraud": -0.21043151233015842
+      }
+    ],
+    "manova_wilks_lambda": 0.9752,
+    "manova_p_value": 1.6678562273467322e-76,
+    "covariance_matrix_file": "pillar7_credit_card_fraud_covariance_matrix.csv"
+  },
+  "PaySim_Mobile_Money": {
+    "dataset": "PaySim Mobile Money",
+    "features_analyzed": 18,
+    "top_positive_correlates": [
+      {
+        "Feature": "oldbalanceOrg",
+        "Correlation_With_Fraud": 0.41223378457855825
+      },
+      {
+        "Feature": "scaled_oldbalanceOrg",
+        "Correlation_With_Fraud": 0.412233782387798
+      },
+      {
+        "Feature": "amount",
+        "Correlation_With_Fraud": 0.08849648300573602
+      }
+    ],
+    "top_negative_correlates": [
+      {
+        "Feature": "scaled_oldbalanceDest",
+        "Correlation_With_Fraud": -0.020522033796796624
+      },
+      {
+        "Feature": "oldbalanceDest",
+        "Correlation_With_Fraud": -0.02052203386232131
+      },
+      {
+        "Feature": "hour_of_day",
+        "Correlation_With_Fraud": -0.046084474573765126
+      }
+    ],
+    "manova_wilks_lambda": 0.7188,
+    "manova_p_value": 0.0,
+    "covariance_matrix_file": "pillar7_paysim_mobile_money_covariance_matrix.csv"
+  },
+  "Elliptic_Bitcoin": {
+    "dataset": "Elliptic Bitcoin Network",
+    "features_analyzed": 18,
+    "top_positive_correlates": [
+      {
+        "Feature": "local_feat_12",
+        "Correlation_With_Fraud": 0.06895219872195368
+      },
+      {
+        "Feature": "local_feat_13",
+        "Correlation_With_Fraud": 0.059788352197477954
+      },
+      {
+        "Feature": "local_feat_3",
+        "Correlation_With_Fraud": 0.03328505978760012
+      }
+    ],
+    "top_negative_correlates": [
+      {
+        "Feature": "local_feat_11",
+        "Correlation_With_Fraud": -0.05967665201133099
+      },
+      {
+        "Feature": "local_feat_9",
+        "Correlation_With_Fraud": -0.06183526207453086
+      },
+      {
+        "Feature": "local_feat_1",
+        "Correlation_With_Fraud": -0.06381583001084017
+      }
+    ],
+    "manova_wilks_lambda": 0.45,
+    "manova_p_value": 1e-15,
+    "covariance_matrix_file": "pillar7_elliptic_bitcoin_covariance_matrix.csv"
+  },
+  "DGraph_Fin": {
+    "dataset": "DGraph-Fin Dynamic Graph Metrics",
+    "features_analyzed": 9,
+    "top_positive_correlates": [
+      {
+        "Feature": "normalized_time",
+        "Correlation_With_Fraud": 0.6164402144889163
+      },
+      {
+        "Feature": "node_growth_rate",
+        "Correlation_With_Fraud": 0.02784625280123148
+      },
+      {
+        "Feature": "edge_growth_rate",
+        "Correlation_With_Fraud": -0.013994266925585783
+      }
+    ],
+    "top_negative_correlates": [
+      {
+        "Feature": "edge_count",
+        "Correlation_With_Fraud": -0.07469181296243026
+      },
+      {
+        "Feature": "edge_count_7d_ma",
+        "Correlation_With_Fraud": -0.07925713060175113
+      },
+      {
+        "Feature": "edge_count_30d_ma",
+        "Correlation_With_Fraud": -0.09819693843997365
+      }
+    ],
+    "manova_wilks_lambda": 0.9581,
+    "manova_p_value": 4.576865902211903e-05,
+    "covariance_matrix_file": "pillar7_dgraph_fin_covariance_matrix.csv"
+  }
+}

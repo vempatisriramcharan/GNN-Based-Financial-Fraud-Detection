@@ -1,0 +1,43 @@
+{
+  "dataset_sample_size": 14999,
+  "number_of_features": 12,
+  "target_column": "class",
+  "classes_tested": [
+    "0",
+    "1"
+  ],
+  "multivariate_statistics": {
+    "Wilks' lambda": {
+      "Value": 0.955975,
+      "F_Value": 12.0,
+      "Approx_F": 57.5117,
+      "Num_DF": 12.0,
+      "Den_DF": 14986.0,
+      "P_Value": 1.0140606747653837e-136
+    },
+    "Pillai's trace": {
+      "Value": 0.044025,
+      "F_Value": 12.0,
+      "Approx_F": 57.5117,
+      "Num_DF": 12.0,
+      "Den_DF": 14986.0,
+      "P_Value": 1.014060674765389e-136
+    },
+    "Hotelling-Lawley trace": {
+      "Value": 0.046052,
+      "F_Value": 12.0,
+      "Approx_F": 57.5117,
+      "Num_DF": 12.0,
+      "Den_DF": 14986.000000000531,
+      "P_Value": 1.014060674764834e-136
+    },
+    "Roy's greatest root": {
+      "Value": 0.046052,
+      "F_Value": 12.0,
+      "Approx_F": 57.5117,
+      "Num_DF": 12.0,
+      "Den_DF": 14986.0,
+      "P_Value": 1.014060674765389e-136
+    }
+  }
+}

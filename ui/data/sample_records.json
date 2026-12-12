@@ -1,0 +1,2726 @@
+[
+  {
+    "id": "CC-TX-10002",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 1541.2,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -35.9106,
+      "PC_2": -1.8436,
+      "PC_3": 2.198,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10175",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 678.13,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -15.6031,
+      "PC_2": -0.4941,
+      "PC_3": -1.6338,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10279",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 1477.36,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -34.4085,
+      "PC_2": -1.8792,
+      "PC_3": 1.647,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10319",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 639.47,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -14.6933,
+      "PC_2": -2.0794,
+      "PC_3": 3.7912,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10495",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 800.5,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -18.4823,
+      "PC_2": -0.1498,
+      "PC_3": -1.3536,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10630",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 45.19,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -0.7104,
+      "PC_2": -0.6156,
+      "PC_3": 0.1376,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10959",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 1395.96,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 98,
+    "key_metrics": {
+      "PC_1": -32.4932,
+      "PC_2": 0.055,
+      "PC_3": 3.4753,
+      "Class": 1
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "BLOCK & LOCK CARD"
+  },
+  {
+    "id": "CC-TX-10000",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 21.08,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.1431,
+      "PC_2": -0.1506,
+      "PC_3": -0.2558,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10001",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 19.09,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.0962,
+      "PC_2": 0.7335,
+      "PC_3": 0.9376,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10003",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 25.07,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.2369,
+      "PC_2": -0.8774,
+      "PC_3": 1.2623,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10004",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 47.32,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.7604,
+      "PC_2": -0.5064,
+      "PC_3": -4.0839,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10005",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 36.45,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.5047,
+      "PC_2": -0.0767,
+      "PC_3": -1.8651,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10006",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 33.28,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.4301,
+      "PC_2": 0.2895,
+      "PC_3": -1.293,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10007",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 21.13,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.1443,
+      "PC_2": 0.1344,
+      "PC_3": -1.5464,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10008",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 30.25,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.3588,
+      "PC_2": -0.8686,
+      "PC_3": 1.187,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10009",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 17.81,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.0661,
+      "PC_2": 0.1828,
+      "PC_3": -2.5959,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10010",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 23.6,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.2024,
+      "PC_2": -0.2959,
+      "PC_3": -0.0759,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10011",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 39.53,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.5771,
+      "PC_2": -1.2055,
+      "PC_3": -1.5567,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10012",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 39.62,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.5792,
+      "PC_2": -0.7801,
+      "PC_3": 1.8481,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10013",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 36.34,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.5022,
+      "PC_2": -0.6402,
+      "PC_3": 1.7569,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10014",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 33.47,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.4345,
+      "PC_2": -1.0083,
+      "PC_3": 1.648,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10015",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 22.93,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.1867,
+      "PC_2": -0.8209,
+      "PC_3": 1.3558,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10016",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 33.3,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.4305,
+      "PC_2": -0.9582,
+      "PC_3": 1.5726,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10017",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 21.9,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.1624,
+      "PC_2": -0.5134,
+      "PC_3": 0.8716,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10018",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 26.26,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.265,
+      "PC_2": -0.1749,
+      "PC_3": -0.6378,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10019",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 25.36,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.2438,
+      "PC_2": 0.3597,
+      "PC_3": -2.9291,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10020",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 24.38,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.2208,
+      "PC_2": -0.393,
+      "PC_3": 0.2717,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10021",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 15.04,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.0011,
+      "PC_2": -0.163,
+      "PC_3": 0.0301,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10022",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 20.49,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.1291,
+      "PC_2": -0.0321,
+      "PC_3": -1.7822,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10023",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 17.59,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.061,
+      "PC_2": -0.1,
+      "PC_3": -0.6413,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10024",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 19.25,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": 0.1,
+      "PC_2": -0.2749,
+      "PC_3": -0.5959,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "CC-TX-10025",
+    "dataset": "Credit Card Fraud",
+    "type": "POS / E-Commerce Card",
+    "amount": 41.02,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 3,
+    "key_metrics": {
+      "PC_1": -0.6123,
+      "PC_2": 0.4147,
+      "PC_3": -3.2017,
+      "Class": 0
+    },
+    "timestamp": "2026-11-15 14:22:08",
+    "recommendation": "AUTHORIZED"
+  },
+  {
+    "id": "PS-TRX-571.0-886",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 406864.16,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 406864.16,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 571
+    },
+    "timestamp": "Step 571 (Day 24)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-660.0-949",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 227994.78,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 227994.78,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 660
+    },
+    "timestamp": "Step 660 (Day 28)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-602.0-1183",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 366014.34,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 366014.34,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": -0.01,
+      "step": 602
+    },
+    "timestamp": "Step 602 (Day 26)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-34.0-2370",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 428239.03,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 428239.03,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 428239.03,
+      "step": 34
+    },
+    "timestamp": "Step 34 (Day 2)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-708.0-2823",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1494146.9,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 1494146.9,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 708
+    },
+    "timestamp": "Step 708 (Day 30)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-551.0-3092",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 759257.56,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 759257.56,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 551
+    },
+    "timestamp": "Step 551 (Day 23)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-425.0-3230",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 3401641.0,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 3401641.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": -0.01,
+      "step": 425
+    },
+    "timestamp": "Step 425 (Day 18)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-244.0-6619",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 4252657.0,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 4252657.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 244
+    },
+    "timestamp": "Step 244 (Day 11)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-730.0-6890",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 3191058.2,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 3191058.2,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.01,
+      "step": 730
+    },
+    "timestamp": "Step 730 (Day 31)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-595.0-7151",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 2209035.2,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 2209035.2,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 2209035.2,
+      "step": 595
+    },
+    "timestamp": "Step 595 (Day 25)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-161.0-7173",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1533798.5,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 1533798.5,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 161
+    },
+    "timestamp": "Step 161 (Day 7)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-650.0-7358",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 50523.78,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 50523.78,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 650
+    },
+    "timestamp": "Step 650 (Day 28)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-629.0-7482",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 547672.2,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 547672.2,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 547672.2,
+      "step": 629
+    },
+    "timestamp": "Step 629 (Day 27)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-332.0-8286",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 301579.4,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 301579.4,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 332
+    },
+    "timestamp": "Step 332 (Day 14)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-38.0-9255",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 7567170.5,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 7567170.5,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 7567170.5,
+      "step": 38
+    },
+    "timestamp": "Step 38 (Day 2)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-333.0-11631",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1861928.4,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 1861928.4,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 1861928.4,
+      "step": 333
+    },
+    "timestamp": "Step 333 (Day 14)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-490.0-12185",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 422648.88,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 422648.88,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 422648.88,
+      "step": 490
+    },
+    "timestamp": "Step 490 (Day 21)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-238.0-12757",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 65091.34,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 65091.34,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 65091.34,
+      "step": 238
+    },
+    "timestamp": "Step 238 (Day 10)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-547.0-13306",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 594471.06,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 594471.06,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 594471.06,
+      "step": 547
+    },
+    "timestamp": "Step 547 (Day 23)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-695.0-13462",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1305754.1,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 1305754.1,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 695
+    },
+    "timestamp": "Step 695 (Day 29)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-638.0-13754",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 249017.98,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 249017.98,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 249017.98,
+      "step": 638
+    },
+    "timestamp": "Step 638 (Day 27)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-636.0-15071",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 146095.73,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 146095.73,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 636
+    },
+    "timestamp": "Step 636 (Day 27)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-701.0-16286",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 74581.07,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 74581.07,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 74581.07,
+      "step": 701
+    },
+    "timestamp": "Step 701 (Day 30)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-25.0-16912",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 44829.81,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 44829.81,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 44829.81,
+      "step": 25
+    },
+    "timestamp": "Step 25 (Day 2)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-454.0-18431",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1172700.6,
+    "label": "FRAUD",
+    "is_fraud": true,
+    "risk_score": 95,
+    "key_metrics": {
+      "oldbalanceOrg": 1172700.6,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 454
+    },
+    "timestamp": "Step 454 (Day 19)",
+    "recommendation": "SUSPEND WIRE ACCOUNT"
+  },
+  {
+    "id": "PS-TRX-308.0-0",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 260485.23,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 32371.0,
+      "newbalanceOrig": 292856.22,
+      "errorBalanceDest": 520970.47,
+      "step": 308
+    },
+    "timestamp": "Step 308 (Day 13)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-16.0-1",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1387060.2,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 432673.78,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 353619.56,
+      "step": 16
+    },
+    "timestamp": "Step 16 (Day 1)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-254.0-2",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1140662.0,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 59947.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 254
+    },
+    "timestamp": "Step 254 (Day 11)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-380.0-3",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 169390.39,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 80047.1,
+      "newbalanceOrig": 249437.48,
+      "errorBalanceDest": 338780.78,
+      "step": 380
+    },
+    "timestamp": "Step 380 (Day 16)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-40.0-4",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 4867.26,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 5989226.0,
+      "newbalanceOrig": 5994093.5,
+      "errorBalanceDest": 9734.52,
+      "step": 40
+    },
+    "timestamp": "Step 40 (Day 2)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-186.0-5",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 149232.25,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 48976.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": -0.01,
+      "step": 186
+    },
+    "timestamp": "Step 186 (Day 8)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-231.0-6",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 110195.91,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 0.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.01,
+      "step": 231
+    },
+    "timestamp": "Step 231 (Day 10)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-201.0-7",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 52697.72,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 0.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 201
+    },
+    "timestamp": "Step 201 (Day 9)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-258.0-8",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 80358.7,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 102034.72,
+      "newbalanceOrig": 182393.42,
+      "errorBalanceDest": 160717.4,
+      "step": 258
+    },
+    "timestamp": "Step 258 (Day 11)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-371.0-9",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 213680.23,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 8436.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": -0.01,
+      "step": 371
+    },
+    "timestamp": "Step 371 (Day 16)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-140.0-10",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 2610.74,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 0.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 140
+    },
+    "timestamp": "Step 140 (Day 6)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-129.0-11",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 11787.91,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 11344.0,
+      "newbalanceOrig": 23131.91,
+      "errorBalanceDest": 11787.91,
+      "step": 129
+    },
+    "timestamp": "Step 129 (Day 6)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-331.0-12",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 13115.44,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 108437.86,
+      "newbalanceOrig": 95322.42,
+      "errorBalanceDest": 13115.44,
+      "step": 331
+    },
+    "timestamp": "Step 331 (Day 14)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-352.0-13",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 304561.16,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 4568304.0,
+      "newbalanceOrig": 4872865.0,
+      "errorBalanceDest": 609122.3,
+      "step": 352
+    },
+    "timestamp": "Step 352 (Day 15)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-187.0-14",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 359019.88,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 4390300.5,
+      "newbalanceOrig": 4749320.5,
+      "errorBalanceDest": 718039.8,
+      "step": 187
+    },
+    "timestamp": "Step 187 (Day 8)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-184.0-15",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 9414.91,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 0.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 9414.91,
+      "step": 184
+    },
+    "timestamp": "Step 184 (Day 8)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-41.0-16",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 552500.94,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 51518.0,
+      "newbalanceOrig": 604018.94,
+      "errorBalanceDest": 1105001.9,
+      "step": 41
+    },
+    "timestamp": "Step 41 (Day 2)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-614.0-17",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 1707.76,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 136379.5,
+      "newbalanceOrig": 134671.73,
+      "errorBalanceDest": 1707.76,
+      "step": 614
+    },
+    "timestamp": "Step 614 (Day 26)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-380.0-18",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 148504.6,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 112928.0,
+      "newbalanceOrig": 261432.6,
+      "errorBalanceDest": 148504.6,
+      "step": 380
+    },
+    "timestamp": "Step 380 (Day 16)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-335.0-19",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 95743.28,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 58525.06,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.01,
+      "step": 335
+    },
+    "timestamp": "Step 335 (Day 14)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-397.0-20",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 149954.27,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 13556.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 397
+    },
+    "timestamp": "Step 397 (Day 17)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-179.0-21",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 622586.94,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 21051.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 179
+    },
+    "timestamp": "Step 179 (Day 8)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-183.0-22",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 2990.25,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 938.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": 0.0,
+      "step": 183
+    },
+    "timestamp": "Step 183 (Day 8)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-373.0-23",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 142640.11,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 60276.0,
+      "newbalanceOrig": 0.0,
+      "errorBalanceDest": -0.01,
+      "step": 373
+    },
+    "timestamp": "Step 373 (Day 16)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "PS-TRX-324.0-24",
+    "dataset": "PaySim Mobile Money",
+    "type": "TRANSFER / CASH_OUT",
+    "amount": 25481.86,
+    "label": "LEGITIMATE",
+    "is_fraud": false,
+    "risk_score": 4,
+    "key_metrics": {
+      "oldbalanceOrg": 6404337.0,
+      "newbalanceOrig": 6429818.5,
+      "errorBalanceDest": 50963.72,
+      "step": 324
+    },
+    "timestamp": "Step 324 (Day 14)",
+    "recommendation": "SETTLED"
+  },
+  {
+    "id": "BTC-NODE-20003",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20004",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20018",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 69.72,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 48,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20036",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20041",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20053",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20057",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20071",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20074",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20082",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20084",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20115",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20125",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 2,
+      "degree_ratio": 2.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20126",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20135",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20136",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20137",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20166",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20172",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20176",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20188",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20190",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20202",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20219",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20221",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "ILLICIT (FRAUD)",
+    "is_fraud": true,
+    "risk_score": 92,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "BLACKLIST BITCOIN WALLET"
+  },
+  {
+    "id": "BTC-NODE-20000",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20001",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 4.47,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 2,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20002",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20005",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 104.52,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 72,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20006",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20007",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20008",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 36.37,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 25,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20009",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 2,
+      "degree_ratio": 2.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20010",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20011",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 11.72,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 6,
+      "out_degree": 2,
+      "degree_ratio": 0.29,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20012",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 5.92,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 4,
+      "degree_ratio": 4.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20013",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 26.22,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 17,
+      "out_degree": 1,
+      "degree_ratio": 0.06,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20014",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 4.47,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 2,
+      "out_degree": 1,
+      "degree_ratio": 0.33,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20015",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 7.37,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 4,
+      "out_degree": 1,
+      "degree_ratio": 0.2,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20016",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 23.32,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 14,
+      "out_degree": 2,
+      "degree_ratio": 0.13,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20017",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 4.47,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 3,
+      "degree_ratio": 3.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20019",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 4.47,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 3,
+      "degree_ratio": 3.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20020",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 69.72,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 48,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20021",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 4.47,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 2,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20022",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 1.57,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_ratio": 1.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20023",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 4.47,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 3,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20024",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 121.92,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 84,
+      "out_degree": 0,
+      "degree_ratio": 0.0,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20025",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 88.57,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 59,
+      "out_degree": 2,
+      "degree_ratio": 0.03,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20026",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 5.92,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 3,
+      "out_degree": 1,
+      "degree_ratio": 0.25,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "BTC-NODE-20027",
+    "dataset": "Elliptic Bitcoin",
+    "type": "UTXO Node Transaction",
+    "amount": 3.02,
+    "label": "LICIT (NORMAL)",
+    "is_fraud": false,
+    "risk_score": 8,
+    "key_metrics": {
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_ratio": 0.5,
+      "time_step": 35
+    },
+    "timestamp": "Timestep 35 (Epoch UTC)",
+    "recommendation": "CLEAN ON-CHAIN UTXO"
+  },
+  {
+    "id": "DGF-DAY-0",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 144482.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 144482,
+      "node_count": 7485,
+      "growth_rate": 0.0
+    },
+    "timestamp": "Day 0 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-1",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 3942.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 3942,
+      "node_count": 6,
+      "growth_rate": -0.973
+    },
+    "timestamp": "Day 1 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-2",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5048.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5048,
+      "node_count": 5,
+      "growth_rate": 0.281
+    },
+    "timestamp": "Day 2 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-3",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5524.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5524,
+      "node_count": 5,
+      "growth_rate": 0.094
+    },
+    "timestamp": "Day 3 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-4",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5193.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5193,
+      "node_count": 4,
+      "growth_rate": -0.06
+    },
+    "timestamp": "Day 4 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-5",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5292.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5292,
+      "node_count": 6,
+      "growth_rate": 0.019
+    },
+    "timestamp": "Day 5 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-6",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5620.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5620,
+      "node_count": 6,
+      "growth_rate": 0.062
+    },
+    "timestamp": "Day 6 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-7",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 6370.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 6370,
+      "node_count": 11,
+      "growth_rate": 0.133
+    },
+    "timestamp": "Day 7 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-8",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 6386.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 6386,
+      "node_count": 6,
+      "growth_rate": 0.003
+    },
+    "timestamp": "Day 8 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-9",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 6842.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 6842,
+      "node_count": 8,
+      "growth_rate": 0.071
+    },
+    "timestamp": "Day 9 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-10",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 6198.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 6198,
+      "node_count": 3,
+      "growth_rate": -0.094
+    },
+    "timestamp": "Day 10 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-11",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5966.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5966,
+      "node_count": 5,
+      "growth_rate": -0.037
+    },
+    "timestamp": "Day 11 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-12",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5277.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5277,
+      "node_count": 4,
+      "growth_rate": -0.115
+    },
+    "timestamp": "Day 12 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-13",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5357.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5357,
+      "node_count": 10,
+      "growth_rate": 0.015
+    },
+    "timestamp": "Day 13 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-14",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5785.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5785,
+      "node_count": 8,
+      "growth_rate": 0.08
+    },
+    "timestamp": "Day 14 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-15",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5934.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5934,
+      "node_count": 9,
+      "growth_rate": 0.026
+    },
+    "timestamp": "Day 15 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-16",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5738.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5738,
+      "node_count": 10,
+      "growth_rate": -0.033
+    },
+    "timestamp": "Day 16 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-17",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5507.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5507,
+      "node_count": 12,
+      "growth_rate": -0.04
+    },
+    "timestamp": "Day 17 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-18",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5253.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5253,
+      "node_count": 8,
+      "growth_rate": -0.046
+    },
+    "timestamp": "Day 18 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-19",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5058.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5058,
+      "node_count": 12,
+      "growth_rate": -0.037
+    },
+    "timestamp": "Day 19 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-20",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5314.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5314,
+      "node_count": 10,
+      "growth_rate": 0.051
+    },
+    "timestamp": "Day 20 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-21",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5513.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5513,
+      "node_count": 15,
+      "growth_rate": 0.037
+    },
+    "timestamp": "Day 21 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-22",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5534.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5534,
+      "node_count": 8,
+      "growth_rate": 0.004
+    },
+    "timestamp": "Day 22 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-23",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5063.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5063,
+      "node_count": 12,
+      "growth_rate": -0.085
+    },
+    "timestamp": "Day 23 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-24",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5293.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5293,
+      "node_count": 12,
+      "growth_rate": 0.045
+    },
+    "timestamp": "Day 24 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-25",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 5406.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 5406,
+      "node_count": 10,
+      "growth_rate": 0.021
+    },
+    "timestamp": "Day 25 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-26",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 4581.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 4581,
+      "node_count": 5,
+      "growth_rate": -0.153
+    },
+    "timestamp": "Day 26 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-27",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 4624.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 4624,
+      "node_count": 11,
+      "growth_rate": 0.009
+    },
+    "timestamp": "Day 27 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-28",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 4842.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 4842,
+      "node_count": 19,
+      "growth_rate": 0.047
+    },
+    "timestamp": "Day 28 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  },
+  {
+    "id": "DGF-DAY-29",
+    "dataset": "DGraph-Fin",
+    "type": "Network Snapshot Aggregate",
+    "amount": 4736.0,
+    "label": "TRAIN / VAL",
+    "is_fraud": false,
+    "risk_score": 15,
+    "key_metrics": {
+      "edge_count": 4736,
+      "node_count": 3,
+      "growth_rate": -0.022
+    },
+    "timestamp": "Day 29 / 793",
+    "recommendation": "TEMPORAL SNAPSHOT RECORDED"
+  }
+]

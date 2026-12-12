@@ -1,0 +1,43 @@
+{
+  "dataset_sample_size": 14999,
+  "number_of_features": 8,
+  "target_column": "anomaly_label",
+  "classes_tested": [
+    "0",
+    "1"
+  ],
+  "multivariate_statistics": {
+    "Wilks' lambda": {
+      "Value": -0.0,
+      "F_Value": 5.0,
+      "Approx_F": -2.531261480433433e+16,
+      "Num_DF": 5.0,
+      "Den_DF": 14993.0,
+      "P_Value": 1.0
+    },
+    "Pillai's trace": {
+      "Value": 2.415667,
+      "F_Value": 5.0,
+      "Approx_F": -5116.7535,
+      "Num_DF": 5.0,
+      "Den_DF": 14993.0,
+      "P_Value": 1.0
+    },
+    "Hotelling-Lawley trace": {
+      "Value": 3508842717074.282,
+      "F_Value": 5.0,
+      "Approx_F": 1.0521615771418942e+16,
+      "Num_DF": 5.0,
+      "Den_DF": 14992.999999999034,
+      "P_Value": 0.0
+    },
+    "Roy's greatest root": {
+      "Value": 3508842717077.688,
+      "F_Value": 5.0,
+      "Approx_F": 1.0521615771429154e+16,
+      "Num_DF": 5.0,
+      "Den_DF": 14993.0,
+      "P_Value": 0.0
+    }
+  }
+}

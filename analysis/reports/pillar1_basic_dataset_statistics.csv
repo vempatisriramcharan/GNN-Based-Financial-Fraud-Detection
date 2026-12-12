@@ -1,0 +1,5 @@
+Dataset Key,Dataset Name,Total Transactions,Total Features,Fraud Cases,Legitimate Cases,Fraud Rate (%),Imbalance Ratio,Total Nulls,Null Rate (%),Memory (MB)
+Credit_Card_Fraud,Credit Card Fraud Detection,198608,39,331,198277,0.1667,599:1,0,0.0,59.1
+PaySim_Mobile_Money,PaySim Mobile Money,100000,35,301,99699,0.301,331:1,0,0.0,26.7
+Elliptic_Bitcoin,Elliptic Bitcoin Network,24923,173,2457,22466,9.8584,9:1,0,0.0,32.25
+DGraph_Fin,DGraph-Fin Dynamic Graph Metrics,793,12,N/A,793,N/A,N/A (Temporal),0,0.0,0.05

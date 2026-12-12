@@ -1,0 +1,3 @@
+Feature,F_Statistic,P_Value,Is_Significant_0.001,Eta_Squared,Effect_Magnitude,SS_Between,SS_Within,DF_Between,DF_Within,Levene_W,Levene_P_Value
+timestamp,6472.8217,0.0,True,0.294489,Large (>= 0.14),145743971.08,349160208.7,1,15507,153.7841,3.7891684210981805e-35
+normalized_timestamp,6472.8237,0.0,True,0.294489,Large (>= 0.14),231.76,555.24,1,15507,153.7841,3.789163278972745e-35

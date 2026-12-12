@@ -1,0 +1,28 @@
+{
+  "n_original_features": 12,
+  "n_samples": 50000,
+  "selected_components_k": 7,
+  "variance_threshold": 0.95,
+  "components_for_80_pct": 5,
+  "components_for_90_pct": 6,
+  "components_for_95_pct": 7,
+  "components_for_99_pct": 8,
+  "pc1_explained_variance": 0.3274,
+  "pc2_explained_variance": 0.2364,
+  "pc3_explained_variance": 0.1191,
+  "cumulative_variance_selected_k": 0.9823,
+  "all_explained_variance_ratios": [
+    0.32741,
+    0.23642,
+    0.11914,
+    0.08463,
+    0.08259,
+    0.07646,
+    0.05569,
+    0.01767,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

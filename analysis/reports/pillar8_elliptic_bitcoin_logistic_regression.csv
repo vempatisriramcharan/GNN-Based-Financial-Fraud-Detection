@@ -1,0 +1,10 @@
+Predictor,Coefficient_Beta,Odds_Ratio,Std_Error,Wald_z,P_Value,95%_CI_Lower,95%_CI_Upper,Inference
+const,-4.7943,0.0083,0.1534,-31.2566,1.8148167447026386e-214,0.0061,0.0112,Statistically Significant (p < 0.001) - Direct Driver
+agg_feat_10,1.8345,6.2622,1.8563,0.9883,0.3230191696109439,0.1647,238.1298,Not Significant (p >= 0.05)
+agg_feat_8,-1.2536,0.2855,1.3306,-0.9421,0.3461197495169934,0.021,3.874,Not Significant (p >= 0.05)
+agg_feat_7,0.1473,1.1587,0.7168,0.2055,0.8371514034793072,0.2843,4.7219,Not Significant (p >= 0.05)
+agg_feat_2,1.9887,7.3059,0.3092,6.4316,1.263001757028051e-10,3.9854,13.3928,Statistically Significant (p < 0.001) - Direct Driver
+agg_feat_3,-5.8518,0.0029,0.6373,-9.1825,4.211844337816666e-20,0.0008,0.01,Statistically Significant (p < 0.001) - Direct Driver
+agg_feat_4,-3.6139,0.0269,0.2674,-13.5152,1.2712551275847478e-41,0.016,0.0455,Statistically Significant (p < 0.001) - Direct Driver
+agg_feat_14,-3.7988,0.0224,0.311,-12.2158,2.5600343591130816e-34,0.0122,0.0412,Statistically Significant (p < 0.001) - Direct Driver
+local_feat_12,0.2338,1.2634,0.0253,9.2363,2.5526515393741217e-20,1.2022,1.3276,Statistically Significant (p < 0.001) - Direct Driver

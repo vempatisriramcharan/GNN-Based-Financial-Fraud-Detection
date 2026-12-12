@@ -1,0 +1,535 @@
+{
+  "execution_time_seconds": 84.72,
+  "descriptive": {
+    "Credit_Card_Fraud": {
+      "dataset_name": "Credit Card Fraud Detection",
+      "sample_count": 50000,
+      "feature_count": 31,
+      "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_descriptive_stats.csv",
+      "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_descriptive_stats_by_class.csv",
+      "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_boxplots.png",
+      "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_correlation_matrix.png",
+      "top_features_summary": [
+        {
+          "Feature": "V1",
+          "Count": 50000,
+          "Mean": -0.02454,
+          "Median": -0.0,
+          "Mode": 2.0558,
+          "StdDev": 2.05392,
+          "Variance": 4.21857,
+          "Min": -56.40751,
+          "Max": 2.45493,
+          "Range": 58.86244,
+          "IQR": 2.2368,
+          "Skewness": -4.17358,
+          "Kurtosis": 51.537
+        },
+        {
+          "Feature": "V2",
+          "Count": 50000,
+          "Mean": 0.01474,
+          "Median": 0.07525,
+          "Mode": -0.32667,
+          "StdDev": 1.71774,
+          "Variance": 2.95063,
+          "Min": -72.71573,
+          "Max": 22.05773,
+          "Range": 94.77346,
+          "IQR": 1.42077,
+          "Skewness": -5.23054,
+          "Kurtosis": 141.43562
+        },
+        {
+          "Feature": "V3",
+          "Count": 50000,
+          "Mean": -0.04091,
+          "Median": 0.17127,
+          "Mode": -2.75204,
+          "StdDev": 1.67064,
+          "Variance": 2.79105,
+          "Min": -32.4542,
+          "Max": 4.01756,
+          "Range": 36.47176,
+          "IQR": 1.94507,
+          "Skewness": -3.64209,
+          "Kurtosis": 43.17102
+        },
+        {
+          "Feature": "V4",
+          "Count": 50000,
+          "Mean": 0.02219,
+          "Median": -0.01934,
+          "Mode": -0.84232,
+          "StdDev": 1.46804,
+          "Variance": 2.15513,
+          "Min": -5.02049,
+          "Max": 16.49122,
+          "Range": 21.5117,
+          "IQR": 1.59293,
+          "Skewness": 0.95827,
+          "Kurtosis": 4.2338
+        },
+        {
+          "Feature": "V5",
+          "Count": 50000,
+          "Mean": -0.01026,
+          "Median": -0.0559,
+          "Mode": 2.46307,
+          "StdDev": 1.41493,
+          "Variance": 2.00203,
+          "Min": -28.81558,
+          "Max": 34.80167,
+          "Range": 63.61724,
+          "IQR": 1.30495,
+          "Skewness": -1.03135,
+          "Kurtosis": 39.58831
+        }
+      ]
+    },
+    "PaySim_Mobile_Money": {
+      "dataset_name": "PaySim Mobile Money",
+      "sample_count": 50000,
+      "feature_count": 12,
+      "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_descriptive_stats.csv",
+      "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_descriptive_stats_by_class.csv",
+      "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_boxplots.png",
+      "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_correlation_matrix.png",
+      "top_features_summary": [
+        {
+          "Feature": "amount",
+          "Count": 50000,
+          "Mean": 320726.74668,
+          "Median": 171218.78,
+          "Mode": 10000000.0,
+          "StdDev": 898329.57551,
+          "Variance": 806996026231.6423,
+          "Min": 0.0,
+          "Max": 43886668.0,
+          "Range": 43886668.0,
+          "IQR": 223601.0375,
+          "Skewness": 17.94224,
+          "Kurtosis": 494.57317
+        },
+        {
+          "Feature": "oldbalanceOrg",
+          "Count": 50000,
+          "Mean": 49339.77121,
+          "Median": 325.5,
+          "Mode": 0.0,
+          "StdDev": 315872.19573,
+          "Variance": 99775244032.91264,
+          "Min": 0.0,
+          "Max": 49585040.0,
+          "Range": 49585040.0,
+          "IQR": 31311.0,
+          "Skewness": 91.21697,
+          "Kurtosis": 12752.38067
+        },
+        {
+          "Feature": "newbalanceOrig",
+          "Count": 50000,
+          "Mean": 16521.4013,
+          "Median": 0.0,
+          "Mode": 0.0,
+          "StdDev": 202870.75392,
+          "Variance": 41156542797.04208,
+          "Min": 0.0,
+          "Max": 39585040.0,
+          "Range": 39585040.0,
+          "IQR": 0.0,
+          "Skewness": 152.91637,
+          "Kurtosis": 29150.20676
+        },
+        {
+          "Feature": "oldbalanceDest",
+          "Count": 50000,
+          "Mean": 1706932.52344,
+          "Median": 556331.37,
+          "Mode": 0.0,
+          "StdDev": 4029061.45244,
+          "Variance": 16233336187526.926,
+          "Min": 0.0,
+          "Max": 158315540.0,
+          "Range": 158315540.0,
+          "IQR": 1621939.485,
+          "Skewness": 11.78152,
+          "Kurtosis": 264.13544
+        },
+        {
+          "Feature": "newbalanceDest",
+          "Count": 50000,
+          "Mean": 2056450.38315,
+          "Median": 825834.97,
+          "Mode": 0.0,
+          "StdDev": 4477183.6712,
+          "Variance": 20045173625627.504,
+          "Min": 0.0,
+          "Max": 158753090.0,
+          "Range": 158753090.0,
+          "IQR": 1813202.1675,
+          "Skewness": 11.40448,
+          "Kurtosis": 231.13337
+        }
+      ]
+    },
+    "Elliptic_Bitcoin": {
+      "dataset_name": "Elliptic Bitcoin",
+      "sample_count": 24923,
+      "feature_count": 29,
+      "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_descriptive_stats.csv",
+      "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_descriptive_stats_by_class.csv",
+      "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_boxplots.png",
+      "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_correlation_matrix.png",
+      "top_features_summary": [
+        {
+          "Feature": "graph_in_degree",
+          "Count": 24923,
+          "Mean": 1.77667,
+          "Median": 1.0,
+          "Mode": 1.0,
+          "StdDev": 6.35707,
+          "Variance": 40.41228,
+          "Min": 0.0,
+          "Max": 284.0,
+          "Range": 284.0,
+          "IQR": 1.0,
+          "Skewness": 19.30892,
+          "Kurtosis": 561.96512
+        },
+        {
+          "Feature": "graph_out_degree",
+          "Count": 24923,
+          "Mean": 1.10906,
+          "Median": 1.0,
+          "Mode": 1.0,
+          "StdDev": 3.84205,
+          "Variance": 14.76132,
+          "Min": 0.0,
+          "Max": 472.0,
+          "Range": 472.0,
+          "IQR": 1.0,
+          "Skewness": 92.20431,
+          "Kurtosis": 10330.18058
+        },
+        {
+          "Feature": "graph_total_degree",
+          "Count": 24923,
+          "Mean": 2.88573,
+          "Median": 2.0,
+          "Mode": 1.0,
+          "StdDev": 7.33674,
+          "Variance": 53.8278,
+          "Min": 1.0,
+          "Max": 473.0,
+          "Range": 472.0,
+          "IQR": 2.0,
+          "Skewness": 25.45911,
+          "Kurtosis": 1079.99797
+        },
+        {
+          "Feature": "graph_degree_ratio",
+          "Count": 24923,
+          "Mean": 0.76109,
+          "Median": 0.5,
+          "Mode": 1.0,
+          "StdDev": 2.21961,
+          "Variance": 4.92667,
+          "Min": 0.0,
+          "Max": 236.0,
+          "Range": 236.0,
+          "IQR": 1.0,
+          "Skewness": 62.59756,
+          "Kurtosis": 5833.24268
+        },
+        {
+          "Feature": "local_feat_1",
+          "Count": 24923,
+          "Mean": -0.09406,
+          "Median": -0.17038,
+          "Mode": -0.17298,
+          "StdDev": 0.39193,
+          "Variance": 0.15361,
+          "Min": -0.17298,
+          "Max": 19.65288,
+          "Range": 19.82586,
+          "IQR": 0.02195,
+          "Skewness": 17.96678,
+          "Kurtosis": 545.37836
+        }
+      ]
+    },
+    "DGraph_Fin": {
+      "dataset_name": "DGraph-Fin Temporal Distribution",
+      "sample_count": 15509,
+      "feature_count": 2,
+      "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_descriptive_stats.csv",
+      "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_descriptive_stats_by_class.csv",
+      "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_boxplots.png",
+      "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_correlation_matrix.png",
+      "top_features_summary": [
+        {
+          "Feature": "timestamp",
+          "Count": 15509,
+          "Mean": 133.71836,
+          "Median": 31.0,
+          "Mode": 0.0,
+          "StdDev": 178.64163,
+          "Variance": 31912.83078,
+          "Min": 0.0,
+          "Max": 793.0,
+          "Range": 793.0,
+          "IQR": 240.0,
+          "Skewness": 1.54759,
+          "Kurtosis": 2.22408
+        },
+        {
+          "Feature": "normalized_timestamp",
+          "Count": 15509,
+          "Mean": 0.16862,
+          "Median": 0.03909,
+          "Mode": 0.0,
+          "StdDev": 0.22527,
+          "Variance": 0.05075,
+          "Min": 0.0,
+          "Max": 1.0,
+          "Range": 1.0,
+          "IQR": 0.30265,
+          "Skewness": 1.54759,
+          "Kurtosis": 2.22408
+        }
+      ]
+    }
+  },
+  "inferential": {
+    "Credit_Card_Fraud": {
+      "dataset_name": "Credit Card Fraud Detection",
+      "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_anova_results.csv",
+      "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_anova_effect_sizes.png",
+      "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_manova_summary.json",
+      "top_discriminative_features": [
+        {
+          "Feature": "V14",
+          "F_Statistic": 18108.4862,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.265885,
+          "Effect_Magnitude": "Large (>= 0.14)"
+        },
+        {
+          "Feature": "V17",
+          "F_Statistic": 16410.1997,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.247111,
+          "Effect_Magnitude": "Large (>= 0.14)"
+        },
+        {
+          "Feature": "V12",
+          "F_Statistic": 12564.6241,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.200833,
+          "Effect_Magnitude": "Large (>= 0.14)"
+        },
+        {
+          "Feature": "V10",
+          "F_Statistic": 8631.8223,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.147226,
+          "Effect_Magnitude": "Large (>= 0.14)"
+        },
+        {
+          "Feature": "V16",
+          "F_Statistic": 6910.0104,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.121424,
+          "Effect_Magnitude": "Medium (>= 0.06)"
+        }
+      ],
+      "manova_wilks_lambda": {
+        "Value": 0.419896,
+        "F_Value": 12.0,
+        "Approx_F": 1725.3133,
+        "Num_DF": 12.0,
+        "Den_DF": 14986.0,
+        "P_Value": 0.0
+      }
+    },
+    "PaySim_Mobile_Money": {
+      "dataset_name": "PaySim Mobile Money",
+      "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_anova_results.csv",
+      "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_anova_effect_sizes.png",
+      "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_manova_summary.json",
+      "top_discriminative_features": [
+        {
+          "Feature": "oldbalanceOrg",
+          "F_Statistic": 7679.4475,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.133145,
+          "Effect_Magnitude": "Medium (>= 0.06)"
+        },
+        {
+          "Feature": "scaled_oldbalanceOrg",
+          "F_Statistic": 7679.4474,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.133145,
+          "Effect_Magnitude": "Medium (>= 0.06)"
+        },
+        {
+          "Feature": "newbalanceOrig",
+          "F_Statistic": 488.8022,
+          "P_Value": 8.551457490929373e-108,
+          "Eta_Squared": 0.009682,
+          "Effect_Magnitude": "Negligible (< 0.01)"
+        },
+        {
+          "Feature": "errorBalanceDest",
+          "F_Statistic": 414.2821,
+          "P_Value": 1.0103680048587761e-91,
+          "Eta_Squared": 0.008218,
+          "Effect_Magnitude": "Negligible (< 0.01)"
+        },
+        {
+          "Feature": "scaled_amount",
+          "F_Statistic": 393.6505,
+          "P_Value": 2.8814787141971815e-87,
+          "Eta_Squared": 0.007812,
+          "Effect_Magnitude": "Negligible (< 0.01)"
+        }
+      ],
+      "manova_wilks_lambda": {
+        "Value": 0.694375,
+        "F_Value": 8.0,
+        "Approx_F": 824.7209,
+        "Num_DF": 8.0,
+        "Den_DF": 14990.0,
+        "P_Value": 0.0
+      }
+    },
+    "Elliptic_Bitcoin": {
+      "dataset_name": "Elliptic Bitcoin",
+      "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_anova_results.csv",
+      "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_anova_effect_sizes.png",
+      "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_manova_summary.json",
+      "top_discriminative_features": [
+        {
+          "Feature": "agg_feat_10",
+          "F_Statistic": 707.703,
+          "P_Value": 8.877768525324655e-154,
+          "Eta_Squared": 0.027614,
+          "Effect_Magnitude": "Small (>= 0.01)"
+        },
+        {
+          "Feature": "agg_feat_8",
+          "F_Statistic": 689.0442,
+          "P_Value": 7.855712766570757e-150,
+          "Eta_Squared": 0.026905,
+          "Effect_Magnitude": "Small (>= 0.01)"
+        },
+        {
+          "Feature": "agg_feat_7",
+          "F_Statistic": 613.0074,
+          "P_Value": 1.0249740952958394e-133,
+          "Eta_Squared": 0.024007,
+          "Effect_Magnitude": "Small (>= 0.01)"
+        },
+        {
+          "Feature": "agg_feat_2",
+          "F_Statistic": 239.9751,
+          "P_Value": 7.103972877071498e-54,
+          "Eta_Squared": 0.009538,
+          "Effect_Magnitude": "Negligible (< 0.01)"
+        },
+        {
+          "Feature": "agg_feat_3",
+          "F_Statistic": 190.2923,
+          "P_Value": 3.954878132152795e-43,
+          "Eta_Squared": 0.007578,
+          "Effect_Magnitude": "Negligible (< 0.01)"
+        }
+      ],
+      "manova_wilks_lambda": {
+        "Value": 0.955975,
+        "F_Value": 12.0,
+        "Approx_F": 57.5117,
+        "Num_DF": 12.0,
+        "Den_DF": 14986.0,
+        "P_Value": 1.0140606747653837e-136
+      }
+    },
+    "DGraph_Fin": {
+      "dataset_name": "DGraph-Fin Temporal Distribution",
+      "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_anova_results.csv",
+      "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_anova_effect_sizes.png",
+      "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_manova_summary.json",
+      "top_discriminative_features": [
+        {
+          "Feature": "timestamp",
+          "F_Statistic": 6472.8217,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.294489,
+          "Effect_Magnitude": "Large (>= 0.14)"
+        },
+        {
+          "Feature": "normalized_timestamp",
+          "F_Statistic": 6472.8237,
+          "P_Value": 0.0,
+          "Eta_Squared": 0.294489,
+          "Effect_Magnitude": "Large (>= 0.14)"
+        }
+      ],
+      "manova_wilks_lambda": {
+        "Value": 0.705074,
+        "F_Value": 1.0,
+        "Approx_F": 6273.1037,
+        "Num_DF": 1.0,
+        "Den_DF": 14997.0,
+        "P_Value": 0.0
+      }
+    }
+  },
+  "pca": {
+    "Credit_Card_Fraud": {
+      "dataset_name": "Credit Card Fraud Detection",
+      "selected_k": 27,
+      "pc1_var": 0.0865,
+      "pc2_var": 0.0615,
+      "cum_var": 0.955,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_pca_scree_plot.png",
+      "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_pca_projection_2d_3d.png",
+      "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_pca_loadings.png",
+      "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_pca_metadata.json"
+    },
+    "PaySim_Mobile_Money": {
+      "dataset_name": "PaySim Mobile Money",
+      "selected_k": 7,
+      "pc1_var": 0.3274,
+      "pc2_var": 0.2364,
+      "cum_var": 0.9823,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_pca_scree_plot.png",
+      "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_pca_projection_2d_3d.png",
+      "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_pca_loadings.png",
+      "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_pca_metadata.json"
+    },
+    "Elliptic_Bitcoin": {
+      "dataset_name": "Elliptic Bitcoin",
+      "selected_k": 14,
+      "pc1_var": 0.16,
+      "pc2_var": 0.1281,
+      "cum_var": 0.9579,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_pca_scree_plot.png",
+      "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_pca_projection_2d_3d.png",
+      "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_pca_loadings.png",
+      "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_pca_metadata.json"
+    },
+    "DGraph_Fin": {
+      "dataset_name": "DGraph-Fin Temporal Distribution",
+      "selected_k": 2,
+      "pc1_var": 1.0,
+      "pc2_var": 0.0,
+      "cum_var": 1.0,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_pca_scree_plot.png",
+      "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_pca_projection_2d_3d.png",
+      "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_pca_loadings.png",
+      "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_pca_metadata.json"
+    }
+  }
+}

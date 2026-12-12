@@ -1,0 +1,6034 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-11-15T21:30:00Z",
+  "project_title": "Enterprise Financial Fraud Detection & Forensics",
+  "master_summary": {
+    "execution_time_seconds": 60.93,
+    "descriptive": {
+      "Credit_Card_Fraud": {
+        "dataset_name": "Credit Card Fraud Detection",
+        "sample_count": 50000,
+        "feature_count": 31,
+        "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_descriptive_stats.csv",
+        "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_descriptive_stats_by_class.csv",
+        "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_boxplots.png",
+        "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_correlation_matrix.png",
+        "top_features_summary": [
+          {
+            "Feature": "V1",
+            "Count": 50000,
+            "Mean": -0.02454,
+            "Median": -0.0,
+            "Mode": 2.0558,
+            "StdDev": 2.05392,
+            "Variance": 4.21857,
+            "Min": -56.40751,
+            "Max": 2.45493,
+            "Range": 58.86244,
+            "IQR": 2.2368,
+            "Skewness": -4.17358,
+            "Kurtosis": 51.537
+          },
+          {
+            "Feature": "V2",
+            "Count": 50000,
+            "Mean": 0.01474,
+            "Median": 0.07525,
+            "Mode": -0.32667,
+            "StdDev": 1.71774,
+            "Variance": 2.95063,
+            "Min": -72.71573,
+            "Max": 22.05773,
+            "Range": 94.77346,
+            "IQR": 1.42077,
+            "Skewness": -5.23054,
+            "Kurtosis": 141.43562
+          },
+          {
+            "Feature": "V3",
+            "Count": 50000,
+            "Mean": -0.04091,
+            "Median": 0.17127,
+            "Mode": -2.75204,
+            "StdDev": 1.67064,
+            "Variance": 2.79105,
+            "Min": -32.4542,
+            "Max": 4.01756,
+            "Range": 36.47176,
+            "IQR": 1.94507,
+            "Skewness": -3.64209,
+            "Kurtosis": 43.17102
+          },
+          {
+            "Feature": "V4",
+            "Count": 50000,
+            "Mean": 0.02219,
+            "Median": -0.01934,
+            "Mode": -0.84232,
+            "StdDev": 1.46804,
+            "Variance": 2.15513,
+            "Min": -5.02049,
+            "Max": 16.49122,
+            "Range": 21.5117,
+            "IQR": 1.59293,
+            "Skewness": 0.95827,
+            "Kurtosis": 4.2338
+          },
+          {
+            "Feature": "V5",
+            "Count": 50000,
+            "Mean": -0.01026,
+            "Median": -0.0559,
+            "Mode": 2.46307,
+            "StdDev": 1.41493,
+            "Variance": 2.00203,
+            "Min": -28.81558,
+            "Max": 34.80167,
+            "Range": 63.61724,
+            "IQR": 1.30495,
+            "Skewness": -1.03135,
+            "Kurtosis": 39.58831
+          }
+        ]
+      },
+      "PaySim_Mobile_Money": {
+        "dataset_name": "PaySim Mobile Money",
+        "sample_count": 50000,
+        "feature_count": 12,
+        "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_descriptive_stats.csv",
+        "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_descriptive_stats_by_class.csv",
+        "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_boxplots.png",
+        "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_correlation_matrix.png",
+        "top_features_summary": [
+          {
+            "Feature": "amount",
+            "Count": 50000,
+            "Mean": 320726.74668,
+            "Median": 171218.78,
+            "Mode": 10000000.0,
+            "StdDev": 898329.57551,
+            "Variance": 806996026231.6423,
+            "Min": 0.0,
+            "Max": 43886668.0,
+            "Range": 43886668.0,
+            "IQR": 223601.0375,
+            "Skewness": 17.94224,
+            "Kurtosis": 494.57317
+          },
+          {
+            "Feature": "oldbalanceOrg",
+            "Count": 50000,
+            "Mean": 49339.77121,
+            "Median": 325.5,
+            "Mode": 0.0,
+            "StdDev": 315872.19573,
+            "Variance": 99775244032.91264,
+            "Min": 0.0,
+            "Max": 49585040.0,
+            "Range": 49585040.0,
+            "IQR": 31311.0,
+            "Skewness": 91.21697,
+            "Kurtosis": 12752.38067
+          },
+          {
+            "Feature": "newbalanceOrig",
+            "Count": 50000,
+            "Mean": 16521.4013,
+            "Median": 0.0,
+            "Mode": 0.0,
+            "StdDev": 202870.75392,
+            "Variance": 41156542797.04208,
+            "Min": 0.0,
+            "Max": 39585040.0,
+            "Range": 39585040.0,
+            "IQR": 0.0,
+            "Skewness": 152.91637,
+            "Kurtosis": 29150.20676
+          },
+          {
+            "Feature": "oldbalanceDest",
+            "Count": 50000,
+            "Mean": 1706932.52344,
+            "Median": 556331.37,
+            "Mode": 0.0,
+            "StdDev": 4029061.45244,
+            "Variance": 16233336187526.926,
+            "Min": 0.0,
+            "Max": 158315540.0,
+            "Range": 158315540.0,
+            "IQR": 1621939.485,
+            "Skewness": 11.78152,
+            "Kurtosis": 264.13544
+          },
+          {
+            "Feature": "newbalanceDest",
+            "Count": 50000,
+            "Mean": 2056450.38315,
+            "Median": 825834.97,
+            "Mode": 0.0,
+            "StdDev": 4477183.6712,
+            "Variance": 20045173625627.504,
+            "Min": 0.0,
+            "Max": 158753090.0,
+            "Range": 158753090.0,
+            "IQR": 1813202.1675,
+            "Skewness": 11.40448,
+            "Kurtosis": 231.13337
+          }
+        ]
+      },
+      "Elliptic_Bitcoin": {
+        "dataset_name": "Elliptic Bitcoin",
+        "sample_count": 24923,
+        "feature_count": 29,
+        "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_descriptive_stats.csv",
+        "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_descriptive_stats_by_class.csv",
+        "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_boxplots.png",
+        "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_correlation_matrix.png",
+        "top_features_summary": [
+          {
+            "Feature": "graph_in_degree",
+            "Count": 24923,
+            "Mean": 1.77667,
+            "Median": 1.0,
+            "Mode": 1.0,
+            "StdDev": 6.35707,
+            "Variance": 40.41228,
+            "Min": 0.0,
+            "Max": 284.0,
+            "Range": 284.0,
+            "IQR": 1.0,
+            "Skewness": 19.30892,
+            "Kurtosis": 561.96512
+          },
+          {
+            "Feature": "graph_out_degree",
+            "Count": 24923,
+            "Mean": 1.10906,
+            "Median": 1.0,
+            "Mode": 1.0,
+            "StdDev": 3.84205,
+            "Variance": 14.76132,
+            "Min": 0.0,
+            "Max": 472.0,
+            "Range": 472.0,
+            "IQR": 1.0,
+            "Skewness": 92.20431,
+            "Kurtosis": 10330.18058
+          },
+          {
+            "Feature": "graph_total_degree",
+            "Count": 24923,
+            "Mean": 2.88573,
+            "Median": 2.0,
+            "Mode": 1.0,
+            "StdDev": 7.33674,
+            "Variance": 53.8278,
+            "Min": 1.0,
+            "Max": 473.0,
+            "Range": 472.0,
+            "IQR": 2.0,
+            "Skewness": 25.45911,
+            "Kurtosis": 1079.99797
+          },
+          {
+            "Feature": "graph_degree_ratio",
+            "Count": 24923,
+            "Mean": 0.76109,
+            "Median": 0.5,
+            "Mode": 1.0,
+            "StdDev": 2.21961,
+            "Variance": 4.92667,
+            "Min": 0.0,
+            "Max": 236.0,
+            "Range": 236.0,
+            "IQR": 1.0,
+            "Skewness": 62.59756,
+            "Kurtosis": 5833.24268
+          },
+          {
+            "Feature": "local_feat_1",
+            "Count": 24923,
+            "Mean": -0.09406,
+            "Median": -0.17038,
+            "Mode": -0.17298,
+            "StdDev": 0.39193,
+            "Variance": 0.15361,
+            "Min": -0.17298,
+            "Max": 19.65288,
+            "Range": 19.82586,
+            "IQR": 0.02195,
+            "Skewness": 17.96678,
+            "Kurtosis": 545.37836
+          }
+        ]
+      },
+      "DGraph_Fin": {
+        "dataset_name": "DGraph-Fin Temporal Distribution",
+        "sample_count": 15509,
+        "feature_count": 2,
+        "overall_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_descriptive_stats.csv",
+        "stratified_stats_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_descriptive_stats_by_class.csv",
+        "boxplot_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_boxplots.png",
+        "correlation_figure": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_correlation_matrix.png",
+        "top_features_summary": [
+          {
+            "Feature": "timestamp",
+            "Count": 15509,
+            "Mean": 133.71836,
+            "Median": 31.0,
+            "Mode": 0.0,
+            "StdDev": 178.64163,
+            "Variance": 31912.83078,
+            "Min": 0.0,
+            "Max": 793.0,
+            "Range": 793.0,
+            "IQR": 240.0,
+            "Skewness": 1.54759,
+            "Kurtosis": 2.22408
+          },
+          {
+            "Feature": "normalized_timestamp",
+            "Count": 15509,
+            "Mean": 0.16862,
+            "Median": 0.03909,
+            "Mode": 0.0,
+            "StdDev": 0.22527,
+            "Variance": 0.05075,
+            "Min": 0.0,
+            "Max": 1.0,
+            "Range": 1.0,
+            "IQR": 0.30265,
+            "Skewness": 1.54759,
+            "Kurtosis": 2.22408
+          }
+        ]
+      }
+    },
+    "inferential": {
+      "Credit_Card_Fraud": {
+        "dataset_name": "Credit Card Fraud Detection",
+        "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_anova_results.csv",
+        "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_anova_effect_sizes.png",
+        "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_manova_summary.json",
+        "top_discriminative_features": [
+          {
+            "Feature": "V14",
+            "F_Statistic": 18108.4862,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.265885,
+            "Effect_Magnitude": "Large (>= 0.14)"
+          },
+          {
+            "Feature": "V17",
+            "F_Statistic": 16410.1997,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.247111,
+            "Effect_Magnitude": "Large (>= 0.14)"
+          },
+          {
+            "Feature": "V12",
+            "F_Statistic": 12564.6241,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.200833,
+            "Effect_Magnitude": "Large (>= 0.14)"
+          },
+          {
+            "Feature": "V10",
+            "F_Statistic": 8631.8223,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.147226,
+            "Effect_Magnitude": "Large (>= 0.14)"
+          },
+          {
+            "Feature": "V16",
+            "F_Statistic": 6910.0104,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.121424,
+            "Effect_Magnitude": "Medium (>= 0.06)"
+          }
+        ],
+        "manova_wilks_lambda": {
+          "Value": 0.419896,
+          "F_Value": 12.0,
+          "Approx_F": 1725.3133,
+          "Num_DF": 12.0,
+          "Den_DF": 14986.0,
+          "P_Value": 0.0
+        }
+      },
+      "PaySim_Mobile_Money": {
+        "dataset_name": "PaySim Mobile Money",
+        "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_anova_results.csv",
+        "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_anova_effect_sizes.png",
+        "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_manova_summary.json",
+        "top_discriminative_features": [
+          {
+            "Feature": "oldbalanceOrg",
+            "F_Statistic": 7679.4475,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.133145,
+            "Effect_Magnitude": "Medium (>= 0.06)"
+          },
+          {
+            "Feature": "scaled_oldbalanceOrg",
+            "F_Statistic": 7679.4474,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.133145,
+            "Effect_Magnitude": "Medium (>= 0.06)"
+          },
+          {
+            "Feature": "newbalanceOrig",
+            "F_Statistic": 488.8022,
+            "P_Value": 8.551457490929373e-108,
+            "Eta_Squared": 0.009682,
+            "Effect_Magnitude": "Negligible (< 0.01)"
+          },
+          {
+            "Feature": "errorBalanceDest",
+            "F_Statistic": 414.2821,
+            "P_Value": 1.0103680048587761e-91,
+            "Eta_Squared": 0.008218,
+            "Effect_Magnitude": "Negligible (< 0.01)"
+          },
+          {
+            "Feature": "scaled_amount",
+            "F_Statistic": 393.6505,
+            "P_Value": 2.8814787141971815e-87,
+            "Eta_Squared": 0.007812,
+            "Effect_Magnitude": "Negligible (< 0.01)"
+          }
+        ],
+        "manova_wilks_lambda": {
+          "Value": 0.694375,
+          "F_Value": 8.0,
+          "Approx_F": 824.7209,
+          "Num_DF": 8.0,
+          "Den_DF": 14990.0,
+          "P_Value": 0.0
+        }
+      },
+      "Elliptic_Bitcoin": {
+        "dataset_name": "Elliptic Bitcoin",
+        "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_anova_results.csv",
+        "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_anova_effect_sizes.png",
+        "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_manova_summary.json",
+        "top_discriminative_features": [
+          {
+            "Feature": "agg_feat_10",
+            "F_Statistic": 707.703,
+            "P_Value": 8.877768525324655e-154,
+            "Eta_Squared": 0.027614,
+            "Effect_Magnitude": "Small (>= 0.01)"
+          },
+          {
+            "Feature": "agg_feat_8",
+            "F_Statistic": 689.0442,
+            "P_Value": 7.855712766570757e-150,
+            "Eta_Squared": 0.026905,
+            "Effect_Magnitude": "Small (>= 0.01)"
+          },
+          {
+            "Feature": "agg_feat_7",
+            "F_Statistic": 613.0074,
+            "P_Value": 1.0249740952958394e-133,
+            "Eta_Squared": 0.024007,
+            "Effect_Magnitude": "Small (>= 0.01)"
+          },
+          {
+            "Feature": "agg_feat_2",
+            "F_Statistic": 239.9751,
+            "P_Value": 7.103972877071498e-54,
+            "Eta_Squared": 0.009538,
+            "Effect_Magnitude": "Negligible (< 0.01)"
+          },
+          {
+            "Feature": "agg_feat_3",
+            "F_Statistic": 190.2923,
+            "P_Value": 3.954878132152795e-43,
+            "Eta_Squared": 0.007578,
+            "Effect_Magnitude": "Negligible (< 0.01)"
+          }
+        ],
+        "manova_wilks_lambda": {
+          "Value": 0.955975,
+          "F_Value": 12.0,
+          "Approx_F": 57.5117,
+          "Num_DF": 12.0,
+          "Den_DF": 14986.0,
+          "P_Value": 1.0140606747653837e-136
+        }
+      },
+      "DGraph_Fin": {
+        "dataset_name": "DGraph-Fin Temporal Distribution",
+        "anova_csv": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_anova_results.csv",
+        "anova_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_anova_effect_sizes.png",
+        "manova_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_manova_summary.json",
+        "top_discriminative_features": [
+          {
+            "Feature": "timestamp",
+            "F_Statistic": 6472.8217,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.294489,
+            "Effect_Magnitude": "Large (>= 0.14)"
+          },
+          {
+            "Feature": "normalized_timestamp",
+            "F_Statistic": 6472.8237,
+            "P_Value": 0.0,
+            "Eta_Squared": 0.294489,
+            "Effect_Magnitude": "Large (>= 0.14)"
+          }
+        ],
+        "manova_wilks_lambda": {
+          "Value": 0.705074,
+          "F_Value": 1.0,
+          "Approx_F": 6273.1037,
+          "Num_DF": 1.0,
+          "Den_DF": 14997.0,
+          "P_Value": 0.0
+        }
+      }
+    },
+    "pca": {
+      "Credit_Card_Fraud": {
+        "dataset_name": "Credit Card Fraud Detection",
+        "selected_k": 27,
+        "pc1_var": 0.0865,
+        "pc2_var": 0.0615,
+        "cum_var": 0.955,
+        "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_pca_scree_plot.png",
+        "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_pca_projection_2d_3d.png",
+        "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\credit_card_fraud_detection_pca_loadings.png",
+        "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\credit_card_fraud_detection_pca_metadata.json"
+      },
+      "PaySim_Mobile_Money": {
+        "dataset_name": "PaySim Mobile Money",
+        "selected_k": 7,
+        "pc1_var": 0.3274,
+        "pc2_var": 0.2364,
+        "cum_var": 0.9823,
+        "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_pca_scree_plot.png",
+        "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_pca_projection_2d_3d.png",
+        "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\paysim_mobile_money_pca_loadings.png",
+        "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\paysim_mobile_money_pca_metadata.json"
+      },
+      "Elliptic_Bitcoin": {
+        "dataset_name": "Elliptic Bitcoin",
+        "selected_k": 14,
+        "pc1_var": 0.16,
+        "pc2_var": 0.1281,
+        "cum_var": 0.9579,
+        "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_pca_scree_plot.png",
+        "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_pca_projection_2d_3d.png",
+        "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\elliptic_bitcoin_pca_loadings.png",
+        "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\elliptic_bitcoin_pca_metadata.json"
+      },
+      "DGraph_Fin": {
+        "dataset_name": "DGraph-Fin Temporal Distribution",
+        "selected_k": 2,
+        "pc1_var": 1.0,
+        "pc2_var": 0.0,
+        "cum_var": 1.0,
+        "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_pca_scree_plot.png",
+        "projection_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_pca_projection_2d_3d.png",
+        "loadings_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\dgraph-fin_temporal_distribution_pca_loadings.png",
+        "metadata_json": "E:\\ITP (2)\\ITP\\analysis\\reports\\dgraph-fin_temporal_distribution_pca_metadata.json"
+      }
+    }
+  },
+  "metadata_catalog": {
+    "generated_timestamp": "2026-11-15 18:33:14",
+    "catalog": {
+      "Credit_Card_Fraud": {
+        "name": "Credit Card Fraud Detection",
+        "target_variable": "Class",
+        "target_mapping": {
+          "0": "Legitimate",
+          "1": "Fraud"
+        },
+        "entity_type": "POS / E-Commerce Card Transactions",
+        "temporal_scope": "Chronological 48 Hours",
+        "attributes_count": 37,
+        "attributes": [
+          {
+            "name": "V1",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -56.4075,
+            "max": 2.4549,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V2",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -72.7157,
+            "max": 22.0577,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V3",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -33.681,
+            "max": 9.3826,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V4",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -5.6832,
+            "max": 16.8753,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V5",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -32.0921,
+            "max": 34.8017,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V6",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -26.1605,
+            "max": 21.3931,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V7",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -43.5572,
+            "max": 34.3032,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V8",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -73.2167,
+            "max": 19.5878,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V9",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -13.4341,
+            "max": 15.595,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V10",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -24.5883,
+            "max": 23.7451,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V11",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -4.7975,
+            "max": 12.0189,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V12",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -18.5537,
+            "max": 7.8484,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V13",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -5.7919,
+            "max": 4.569,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V14",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -19.2143,
+            "max": 10.5268,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V15",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -4.4989,
+            "max": 5.8257,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V16",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -14.1299,
+            "max": 7.0591,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V17",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -25.1628,
+            "max": 8.5382,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V18",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -9.4987,
+            "max": 4.7124,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V19",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -6.9383,
+            "max": 5.5721,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V20",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -23.6469,
+            "max": 38.1172,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V21",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -34.8304,
+            "max": 27.2028,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V22",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -9.4994,
+            "max": 10.5031,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V23",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -32.829,
+            "max": 22.5284,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V24",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.8248,
+            "max": 4.0163,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V25",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -8.6966,
+            "max": 7.5196,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V26",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.6046,
+            "max": 3.5173,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V27",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -22.5657,
+            "max": 12.1524,
+            "distinct_values": 193970
+          },
+          {
+            "name": "V28",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -11.7109,
+            "max": 33.8478,
+            "distinct_values": 193970
+          },
+          {
+            "name": "Amount",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 18910.0,
+            "distinct_values": 27474
+          },
+          {
+            "name": "hour_of_day",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 23.0,
+            "distinct_values": 24
+          },
+          {
+            "name": "day_index",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "distinct_values": 2
+          },
+          {
+            "name": "hour_sin",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "distinct_values": 21
+          },
+          {
+            "name": "hour_cos",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "distinct_values": 22
+          },
+          {
+            "name": "amount_log",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 9.8475,
+            "distinct_values": 27474
+          },
+          {
+            "name": "scaled_amount",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.3066,
+            "max": 262.2958,
+            "distinct_values": 27474
+          },
+          {
+            "name": "scaled_time",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.9972,
+            "max": 1.0333,
+            "distinct_values": 107107
+          },
+          {
+            "name": "scaled_amount_log",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.9058,
+            "max": 4.0404,
+            "distinct_values": 27474
+          }
+        ]
+      },
+      "PaySim_Mobile_Money": {
+        "name": "PaySim Mobile Money",
+        "target_variable": "isFraud",
+        "target_mapping": {
+          "0": "Legitimate",
+          "1": "Fraud"
+        },
+        "entity_type": "Mobile-Money Account Transfers & Cashouts",
+        "temporal_scope": "Chronological 744 Steps (30 Days)",
+        "attributes_count": 22,
+        "attributes": [
+          {
+            "name": "amount",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 63294840.0,
+            "distinct_values": 99718
+          },
+          {
+            "name": "oldbalanceOrg",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 49585040.0,
+            "distinct_values": 38886
+          },
+          {
+            "name": "newbalanceOrig",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 39585040.0,
+            "distinct_values": 9957
+          },
+          {
+            "name": "oldbalanceDest",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 158315540.0,
+            "distinct_values": 85763
+          },
+          {
+            "name": "newbalanceDest",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 194661380.0,
+            "distinct_values": 99005
+          },
+          {
+            "name": "errorBalanceOrig",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -63294840.0,
+            "max": 0.01,
+            "distinct_values": 89740
+          },
+          {
+            "name": "errorBalanceDest",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -52965670.0,
+            "max": 10000000.0,
+            "distinct_values": 9675
+          },
+          {
+            "name": "amount_to_oldbalance_ratio",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 500000.0,
+            "distinct_values": 52615
+          },
+          {
+            "name": "hour_of_day",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 23.0,
+            "distinct_values": 24
+          },
+          {
+            "name": "day_of_week",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 6.0,
+            "distinct_values": 7
+          },
+          {
+            "name": "hour_sin",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "distinct_values": 14
+          },
+          {
+            "name": "hour_cos",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "distinct_values": 14
+          },
+          {
+            "name": "amount_log",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 17.9633,
+            "distinct_values": 98637
+          },
+          {
+            "name": "scaled_amount",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.3832,
+            "max": 323.7696,
+            "distinct_values": 99714
+          },
+          {
+            "name": "scaled_oldbalanceOrg",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1325,
+            "max": 461.4285,
+            "distinct_values": 38886
+          },
+          {
+            "name": "scaled_newbalanceOrig",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 274.1102,
+            "distinct_values": 9957
+          },
+          {
+            "name": "scaled_oldbalanceDest",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1409,
+            "max": 167.6779,
+            "distinct_values": 85757
+          },
+          {
+            "name": "scaled_newbalanceDest",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1932,
+            "max": 174.8195,
+            "distinct_values": 98993
+          },
+          {
+            "name": "scaled_errorBalanceOrig",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -256.454,
+            "max": 0.2783,
+            "distinct_values": 89564
+          },
+          {
+            "name": "scaled_errorBalanceDest",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1801.7888,
+            "max": 340.0388,
+            "distinct_values": 9631
+          },
+          {
+            "name": "scaled_amount_to_oldbalance_ratio",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0346,
+            "max": 225292.16,
+            "distinct_values": 52579
+          },
+          {
+            "name": "scaled_amount_log",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -4.0867,
+            "max": 2.4545,
+            "distinct_values": 98637
+          }
+        ]
+      },
+      "Elliptic_Bitcoin": {
+        "name": "Elliptic Bitcoin Network",
+        "target_variable": "class",
+        "target_mapping": {
+          "0": "Licit (Normal)",
+          "1": "Illicit (Fraud)"
+        },
+        "entity_type": "Bitcoin Graph Transaction Nodes",
+        "temporal_scope": "49 Discrete Timesteps (~2 Weeks)",
+        "attributes_count": 39,
+        "attributes": [
+          {
+            "name": "graph_in_degree",
+            "dtype": "int32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 284.0,
+            "distinct_values": 96
+          },
+          {
+            "name": "graph_out_degree",
+            "dtype": "int32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 472.0,
+            "distinct_values": 37
+          },
+          {
+            "name": "graph_total_degree",
+            "dtype": "int32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 1.0,
+            "max": 473.0,
+            "distinct_values": 98
+          },
+          {
+            "name": "graph_degree_ratio",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 236.0,
+            "distinct_values": 142
+          },
+          {
+            "name": "local_feat_1",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.173,
+            "max": 19.6529,
+            "distinct_values": 23913
+          },
+          {
+            "name": "local_feat_2",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.2106,
+            "max": 11.35,
+            "distinct_values": 4703
+          },
+          {
+            "name": "local_feat_3",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.7564,
+            "max": 2.1286,
+            "distinct_values": 8
+          },
+          {
+            "name": "local_feat_4",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.122,
+            "max": 49.0276,
+            "distinct_values": 173
+          },
+          {
+            "name": "local_feat_5",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0637,
+            "max": 260.0907,
+            "distinct_values": 87
+          },
+          {
+            "name": "local_feat_6",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.113,
+            "max": 54.5652,
+            "distinct_values": 175
+          },
+          {
+            "name": "local_feat_7",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0616,
+            "max": 44.3657,
+            "distinct_values": 45
+          },
+          {
+            "name": "local_feat_8",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1636,
+            "max": 12.7435,
+            "distinct_values": 20516
+          },
+          {
+            "name": "local_feat_9",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1695,
+            "max": 14.0241,
+            "distinct_values": 21503
+          },
+          {
+            "name": "local_feat_10",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0497,
+            "max": 71.0347,
+            "distinct_values": 13608
+          },
+          {
+            "name": "local_feat_11",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1659,
+            "max": 12.7268,
+            "distinct_values": 23789
+          },
+          {
+            "name": "local_feat_12",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.5167,
+            "max": 2.4592,
+            "distinct_values": 6462
+          },
+          {
+            "name": "local_feat_13",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.4861,
+            "max": 2.4153,
+            "distinct_values": 2134
+          },
+          {
+            "name": "local_feat_14",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0632,
+            "max": 265.2632,
+            "distinct_values": 86
+          },
+          {
+            "name": "local_feat_15",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0133,
+            "max": 1.3721,
+            "distinct_values": 4
+          },
+          {
+            "name": "local_feat_16",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0574,
+            "max": 33.0378,
+            "distinct_values": 18547
+          },
+          {
+            "name": "local_feat_17",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1712,
+            "max": 14.4516,
+            "distinct_values": 19981
+          },
+          {
+            "name": "local_feat_18",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1729,
+            "max": 14.584,
+            "distinct_values": 20690
+          },
+          {
+            "name": "local_feat_19",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1763,
+            "max": 14.7587,
+            "distinct_values": 23951
+          },
+          {
+            "name": "local_feat_20",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.3737,
+            "max": 0.8871,
+            "distinct_values": 4201
+          },
+          {
+            "name": "agg_feat_1",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1711,
+            "max": 39.3855,
+            "distinct_values": 21660
+          },
+          {
+            "name": "agg_feat_2",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.2031,
+            "max": 31.8411,
+            "distinct_values": 20309
+          },
+          {
+            "name": "agg_feat_3",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1168,
+            "max": 40.5264,
+            "distinct_values": 13411
+          },
+          {
+            "name": "agg_feat_4",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1934,
+            "max": 38.5137,
+            "distinct_values": 22922
+          },
+          {
+            "name": "agg_feat_5",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.5661,
+            "max": 2.5368,
+            "distinct_values": 6299
+          },
+          {
+            "name": "agg_feat_6",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.57,
+            "max": 2.5323,
+            "distinct_values": 2223
+          },
+          {
+            "name": "agg_feat_7",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -7.4303,
+            "max": 0.2208,
+            "distinct_values": 3766
+          },
+          {
+            "name": "agg_feat_8",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -4.9696,
+            "max": 0.213,
+            "distinct_values": 2216
+          },
+          {
+            "name": "agg_feat_9",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.0835,
+            "max": 43.8802,
+            "distinct_values": 4523
+          },
+          {
+            "name": "agg_feat_10",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -5.8642,
+            "max": 0.2165,
+            "distinct_values": 6750
+          },
+          {
+            "name": "agg_feat_11",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.9592,
+            "max": 2.7816,
+            "distinct_values": 4241
+          },
+          {
+            "name": "agg_feat_12",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -2.9502,
+            "max": 2.7693,
+            "distinct_values": 2371
+          },
+          {
+            "name": "agg_feat_13",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1777,
+            "max": 6.1943,
+            "distinct_values": 3941
+          },
+          {
+            "name": "agg_feat_14",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.225,
+            "max": 8.2237,
+            "distinct_values": 5438
+          },
+          {
+            "name": "agg_feat_15",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -0.1345,
+            "max": 12.5084,
+            "distinct_values": 7216
+          }
+        ]
+      },
+      "DGraph_Fin": {
+        "name": "DGraph-Fin Dynamic Graph Metrics",
+        "target_variable": "split_flag",
+        "target_mapping": {
+          "0": "Train/Val Split",
+          "1": "Test Split"
+        },
+        "entity_type": "Financial Network Dynamic Temporal Aggregation",
+        "temporal_scope": "793 Daily Snapshots (~2.2 Years)",
+        "attributes_count": 9,
+        "attributes": [
+          {
+            "name": "edge_count",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 144482.0,
+            "distinct_values": 714
+          },
+          {
+            "name": "node_count",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 7485.0,
+            "distinct_values": 47
+          },
+          {
+            "name": "edge_count_7d_ma",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 2261.1428,
+            "max": 144482.0,
+            "distinct_values": 777
+          },
+          {
+            "name": "node_count_7d_ma",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.7143,
+            "max": 7485.0,
+            "distinct_values": 208
+          },
+          {
+            "name": "edge_count_30d_ma",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 3653.2666,
+            "max": 144482.0,
+            "distinct_values": 790
+          },
+          {
+            "name": "node_count_30d_ma",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 1.4333,
+            "max": 7485.0,
+            "distinct_values": 426
+          },
+          {
+            "name": "edge_growth_rate",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.0,
+            "max": 1.33,
+            "distinct_values": 792
+          },
+          {
+            "name": "node_growth_rate",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": -1.0,
+            "max": 31.0,
+            "distinct_values": 225
+          },
+          {
+            "name": "normalized_time",
+            "dtype": "float32",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "distinct_values": 793
+          }
+        ]
+      }
+    }
+  },
+  "preprocessing_summary": {
+    "execution_start": "2026-10-01 15:16:57",
+    "datasets_processed": {
+      "Credit_Card_Fraud": {
+        "status": "SUCCESS",
+        "metadata": {
+          "dataset_name": "Credit Card Fraud Detection Dataset",
+          "source_file": "d:\\ITP\\Datasets\\Credit Card Fraud Detection Dataset\\creditcard.csv",
+          "processing_timestamp": "2026-10-01 15:17:28",
+          "elapsed_seconds": 31.17,
+          "initial_rows": 284807,
+          "initial_columns": 31,
+          "duplicates_removed": 1081,
+          "processed_total_rows": 283726,
+          "processed_total_columns": 39,
+          "feature_list": [
+            "Time",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount",
+            "hour_of_day",
+            "day_index",
+            "hour_sin",
+            "hour_cos",
+            "amount_log",
+            "scaled_amount",
+            "scaled_time",
+            "scaled_amount_log",
+            "Class"
+          ],
+          "target_column": "Class",
+          "splits": {
+            "train": {
+              "rows": 198608,
+              "fraud_count": 331,
+              "legit_count": 198277,
+              "fraud_percentage": 0.16665995327479255
+            },
+            "val": {
+              "rows": 42559,
+              "fraud_count": 71,
+              "legit_count": 42488,
+              "fraud_percentage": 0.1668272280833666
+            },
+            "test": {
+              "rows": 42559,
+              "fraud_count": 71,
+              "legit_count": 42488,
+              "fraud_percentage": 0.1668272280833666
+            }
+          },
+          "scaler_parameters": {
+            "amount_robust_center": 22.08,
+            "amount_robust_scale": 72.00999999999999,
+            "time_robust_center": 84857.0,
+            "time_robust_scale": 85098.5,
+            "amount_log_standard_mean": 3.1561644947206124,
+            "amount_log_standard_var": 2.7427475395986014
+          }
+        }
+      },
+      "PaySim_Mobile_Money": {
+        "status": "SUCCESS",
+        "metadata": {
+          "dataset_name": "PaySim \u2014 Mobile-money fraud Dataset",
+          "source_file": "d:\\ITP\\Datasets\\PaySim \u2014 Mobile-money fraud Dataset\\PS_20174392719_1491204439457_log.csv",
+          "processing_timestamp": "2026-10-01 15:17:57",
+          "elapsed_seconds": 28.76,
+          "initial_rows": 6362620,
+          "initial_columns": 11,
+          "processed_columns": [
+            "step",
+            "amount",
+            "oldbalanceOrg",
+            "newbalanceOrig",
+            "oldbalanceDest",
+            "newbalanceDest",
+            "isFlaggedFraud",
+            "errorBalanceOrig",
+            "errorBalanceDest",
+            "is_zero_oldbalanceOrig",
+            "is_zero_newbalanceOrig",
+            "is_zero_oldbalanceDest",
+            "is_zero_newbalanceDest",
+            "amount_to_oldbalance_ratio",
+            "is_dest_merchant",
+            "hour_of_day",
+            "day_of_week",
+            "hour_sin",
+            "hour_cos",
+            "amount_log",
+            "type_CASH_IN",
+            "type_CASH_OUT",
+            "type_DEBIT",
+            "type_PAYMENT",
+            "type_TRANSFER",
+            "scaled_amount",
+            "scaled_oldbalanceOrg",
+            "scaled_newbalanceOrig",
+            "scaled_oldbalanceDest",
+            "scaled_newbalanceDest",
+            "scaled_errorBalanceOrig",
+            "scaled_errorBalanceDest",
+            "scaled_amount_to_oldbalance_ratio",
+            "scaled_amount_log",
+            "isFraud"
+          ],
+          "target_column": "isFraud",
+          "full_dataset_splits": {
+            "train": {
+              "rows": 4453834,
+              "fraud_count": 5749,
+              "legit_count": 4448085,
+              "fraud_percentage": 0.1290797995614565
+            },
+            "val": {
+              "rows": 954393,
+              "fraud_count": 1232,
+              "legit_count": 953161,
+              "fraud_percentage": 0.1290872837499856
+            },
+            "test": {
+              "rows": 954393,
+              "fraud_count": 1232,
+              "legit_count": 953161,
+              "fraud_percentage": 0.1290872837499856
+            }
+          },
+          "transfer_cashout_subset_splits": {
+            "train": {
+              "rows": 1938970,
+              "fraud_count": 5749,
+              "fraud_percentage": 0.29649762502772087
+            },
+            "val": {
+              "rows": 416134,
+              "fraud_count": 1232,
+              "fraud_percentage": 0.29605848116231787
+            },
+            "test": {
+              "rows": 415305,
+              "fraud_count": 1232,
+              "fraud_percentage": 0.29664945040392005
+            }
+          },
+          "engineered_features": [
+            "errorBalanceOrig",
+            "errorBalanceDest",
+            "is_zero_oldbalanceOrig",
+            "is_zero_newbalanceOrig",
+            "is_zero_oldbalanceDest",
+            "is_zero_newbalanceDest",
+            "amount_to_oldbalance_ratio",
+            "is_dest_merchant",
+            "hour_of_day",
+            "day_of_week",
+            "hour_sin",
+            "hour_cos",
+            "amount_log",
+            "type_CASH_IN",
+            "type_CASH_OUT",
+            "type_DEBIT",
+            "type_PAYMENT",
+            "type_TRANSFER"
+          ]
+        }
+      },
+      "Elliptic_Bitcoin": {
+        "status": "SUCCESS",
+        "metadata": {
+          "dataset_name": "Elliptic Bitcoin Transaction Dataset",
+          "sources": {
+            "classes": "d:\\ITP\\Datasets\\Elliptic Bitcoin Dataset\\elliptic_txs_classes.csv",
+            "edges": "d:\\ITP\\Datasets\\Elliptic Bitcoin Dataset\\elliptic_txs_edgelist.csv",
+            "features": "d:\\ITP\\Datasets\\Elliptic Bitcoin Dataset\\elliptic_txs_features.csv"
+          },
+          "processing_timestamp": "2026-10-01 15:18:16",
+          "elapsed_seconds": 19.01,
+          "total_nodes": 203769,
+          "total_edges": 234355,
+          "num_time_steps": 49,
+          "time_step_range": [
+            1,
+            49
+          ],
+          "class_breakdown": {
+            "illicit_count": 4545,
+            "licit_count": 42019,
+            "unknown_count": 157205,
+            "total_labeled": 46564
+          },
+          "benchmark_splits": {
+            "train_steps_1_to_27": {
+              "nodes": 24923,
+              "illicit": 2457,
+              "licit": 22466,
+              "illicit_pct": 9.858363760381977
+            },
+            "val_steps_28_to_34": {
+              "nodes": 4971,
+              "illicit": 1005,
+              "licit": 3966,
+              "illicit_pct": 20.217260108630054
+            },
+            "test_steps_35_to_49": {
+              "nodes": 16670,
+              "illicit": 1083,
+              "licit": 15587,
+              "illicit_pct": 6.496700659868027
+            }
+          },
+          "engineered_graph_features": [
+            "graph_in_degree",
+            "graph_out_degree",
+            "graph_total_degree",
+            "graph_degree_ratio",
+            "node_idx"
+          ]
+        }
+      },
+      "DGraph_Fin": {
+        "status": "SUCCESS",
+        "metadata": {
+          "dataset_name": "DGraph-Fin Advanced GNN Dataset",
+          "sources": {
+            "daily_temporal": "d:\\ITP\\Datasets\\DGraph-Fin Advanced GNN dataset\\dgraphfin_daily_temporal_distribution.csv",
+            "node_timestamps": "d:\\ITP\\Datasets\\DGraph-Fin Advanced GNN dataset\\dgraphfin_valid_node_timestamps.csv",
+            "edge_timestamps": "d:\\ITP\\Datasets\\DGraph-Fin Advanced GNN dataset\\dgraphfin_edge_timestamps_full.csv"
+          },
+          "processing_timestamp": "2026-10-01 15:18:18",
+          "elapsed_seconds": 2.01,
+          "total_days": 793,
+          "max_day_timestamp": 793,
+          "total_nodes": 15509,
+          "total_edges": 4300999,
+          "temporal_cutoffs": {
+            "train_days": [
+              0,
+              555
+            ],
+            "val_days": [
+              556,
+              674
+            ],
+            "test_days": [
+              675,
+              793
+            ]
+          },
+          "edge_split_counts": {
+            "train": 3250295,
+            "val": 521087,
+            "test": 529617
+          },
+          "node_split_counts": {
+            "train": 14812,
+            "val": 311,
+            "test": 386
+          },
+          "engineered_metrics": [
+            "edge_count_7d_ma",
+            "node_count_7d_ma",
+            "edge_count_30d_ma",
+            "node_count_30d_ma",
+            "edge_growth_rate",
+            "node_growth_rate",
+            "normalized_time",
+            "temporal_split"
+          ]
+        }
+      }
+    },
+    "execution_end": "2026-10-01 15:18:18",
+    "total_elapsed_seconds": 81.27
+  },
+  "methodology_framework": {
+    "title": "Advanced Financial Fraud Detection Methodological Framework",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Tabular-to-Graph Topological Construction",
+        "methods": [
+          "k-Nearest Neighbors (k-NN) manifold in latent PCA metric space (k=5)",
+          "Temporal sliding window sequence link generation",
+          "Bipartite account flow multigraph mapping (Originator -> Beneficiary)",
+          "Edge homophily ratio optimization (>95%) to prevent over-smoothing"
+        ]
+      },
+      {
+        "stage": 2,
+        "name": "Graph Neural Network (GNN) Message Passing",
+        "architectures": [
+          "GraphSAGE: Inductive mean neighborhood aggregation with residual connections",
+          "GAT / GATv2: Multi-head attention (K=4 heads) weighting risk affinity",
+          "GCN: First-order spectral Chebyshev graph convolution with D^(-1/2) A D^(-1/2)"
+        ]
+      },
+      {
+        "stage": 3,
+        "name": "Complementary Hybrid Architectures",
+        "models": [
+          "GNN-Tree Hybrid: Concatenates GNN structural embeddings with tabular features for GBDT",
+          "Temporal GNN: Gated spatial-temporal recurrent network (GRU/LSTM)",
+          "Graph Autoencoder (GAE): Dual topological and attribute reconstruction for unsupervised anomalies",
+          "CARE-GNN: Camouflage-resistant neighbor similarity gating and pruning",
+          "GNNExplainer: Post-hoc subgraph mutual information maximization for compliance audits",
+          "Rule-GNN Cascade: High-speed heuristic CEP filter cascading ambiguous cases to GNN"
+        ]
+      },
+      {
+        "stage": 4,
+        "name": "Imbalance Optimization & Dynamic Thresholding",
+        "techniques": [
+          "Focal Loss (gamma=2.0, alpha=0.75) down-weighting easy normal transactions",
+          "Weighted Binary Cross-Entropy with pos_weight = N_neg / N_pos",
+          "Validation dynamic threshold sweep (tau*) maximizing operational F1 and minimizing risk cost"
+        ]
+      }
+    ]
+  },
+  "noise_reduction_summary": {
+    "Credit_Card_Fraud": {
+      "dataset": "Credit Card Fraud Detection",
+      "original_features": 37,
+      "pcs_for_80pct": 22,
+      "pcs_for_90pct": 26,
+      "pcs_for_95pct": 29,
+      "compression_ratio_95pct": "21.6% noise/dim reduction",
+      "isolation_forest_outliers_detected": 200,
+      "isolation_forest_outlier_pct": 1.0,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_credit_card_fraud_noise_reduction_scree.png"
+    },
+    "PaySim_Mobile_Money": {
+      "dataset": "PaySim Mobile Money",
+      "original_features": 22,
+      "pcs_for_80pct": 6,
+      "pcs_for_90pct": 7,
+      "pcs_for_95pct": 8,
+      "compression_ratio_95pct": "63.6% noise/dim reduction",
+      "isolation_forest_outliers_detected": 200,
+      "isolation_forest_outlier_pct": 1.0,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_paysim_mobile_money_noise_reduction_scree.png"
+    },
+    "Elliptic_Bitcoin": {
+      "dataset": "Elliptic Bitcoin Network",
+      "original_features": 39,
+      "pcs_for_80pct": 12,
+      "pcs_for_90pct": 16,
+      "pcs_for_95pct": 19,
+      "compression_ratio_95pct": "51.3% noise/dim reduction",
+      "isolation_forest_outliers_detected": 200,
+      "isolation_forest_outlier_pct": 1.0,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_elliptic_bitcoin_noise_reduction_scree.png"
+    },
+    "DGraph_Fin": {
+      "dataset": "DGraph-Fin Dynamic Graph Metrics",
+      "original_features": 9,
+      "pcs_for_80pct": 3,
+      "pcs_for_90pct": 4,
+      "pcs_for_95pct": 5,
+      "compression_ratio_95pct": "44.4% noise/dim reduction",
+      "isolation_forest_outliers_detected": 8,
+      "isolation_forest_outlier_pct": 1.01,
+      "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_dgraph_fin_noise_reduction_scree.png"
+    }
+  },
+  "covariance_summary": {
+    "Credit_Card_Fraud": {
+      "dataset": "Credit Card Fraud Detection",
+      "features_analyzed": 18,
+      "top_positive_correlates": [
+        {
+          "Feature": "V4",
+          "Correlation_With_Fraud": 0.09302223982537165
+        },
+        {
+          "Feature": "V11",
+          "Correlation_With_Fraud": 0.09075296066569381
+        },
+        {
+          "Feature": "V2",
+          "Correlation_With_Fraud": 0.026973351929213303
+        }
+      ],
+      "top_negative_correlates": [
+        {
+          "Feature": "V17",
+          "Correlation_With_Fraud": -0.1383376610016032
+        },
+        {
+          "Feature": "V12",
+          "Correlation_With_Fraud": -0.14357784155214673
+        },
+        {
+          "Feature": "V14",
+          "Correlation_With_Fraud": -0.21043151233015842
+        }
+      ],
+      "manova_wilks_lambda": 0.9752,
+      "manova_p_value": 1.6678562273467322e-76,
+      "covariance_matrix_file": "pillar7_credit_card_fraud_covariance_matrix.csv"
+    },
+    "PaySim_Mobile_Money": {
+      "dataset": "PaySim Mobile Money",
+      "features_analyzed": 18,
+      "top_positive_correlates": [
+        {
+          "Feature": "oldbalanceOrg",
+          "Correlation_With_Fraud": 0.41223378457855825
+        },
+        {
+          "Feature": "scaled_oldbalanceOrg",
+          "Correlation_With_Fraud": 0.412233782387798
+        },
+        {
+          "Feature": "amount",
+          "Correlation_With_Fraud": 0.08849648300573602
+        }
+      ],
+      "top_negative_correlates": [
+        {
+          "Feature": "scaled_oldbalanceDest",
+          "Correlation_With_Fraud": -0.020522033796796624
+        },
+        {
+          "Feature": "oldbalanceDest",
+          "Correlation_With_Fraud": -0.02052203386232131
+        },
+        {
+          "Feature": "hour_of_day",
+          "Correlation_With_Fraud": -0.046084474573765126
+        }
+      ],
+      "manova_wilks_lambda": 0.7188,
+      "manova_p_value": 0.0,
+      "covariance_matrix_file": "pillar7_paysim_mobile_money_covariance_matrix.csv"
+    },
+    "Elliptic_Bitcoin": {
+      "dataset": "Elliptic Bitcoin Network",
+      "features_analyzed": 18,
+      "top_positive_correlates": [
+        {
+          "Feature": "local_feat_12",
+          "Correlation_With_Fraud": 0.06895219872195368
+        },
+        {
+          "Feature": "local_feat_13",
+          "Correlation_With_Fraud": 0.059788352197477954
+        },
+        {
+          "Feature": "local_feat_3",
+          "Correlation_With_Fraud": 0.03328505978760012
+        }
+      ],
+      "top_negative_correlates": [
+        {
+          "Feature": "local_feat_11",
+          "Correlation_With_Fraud": -0.05967665201133099
+        },
+        {
+          "Feature": "local_feat_9",
+          "Correlation_With_Fraud": -0.06183526207453086
+        },
+        {
+          "Feature": "local_feat_1",
+          "Correlation_With_Fraud": -0.06381583001084017
+        }
+      ],
+      "manova_wilks_lambda": 0.45,
+      "manova_p_value": 1e-15,
+      "covariance_matrix_file": "pillar7_elliptic_bitcoin_covariance_matrix.csv"
+    },
+    "DGraph_Fin": {
+      "dataset": "DGraph-Fin Dynamic Graph Metrics",
+      "features_analyzed": 9,
+      "top_positive_correlates": [
+        {
+          "Feature": "normalized_time",
+          "Correlation_With_Fraud": 0.6164402144889163
+        },
+        {
+          "Feature": "node_growth_rate",
+          "Correlation_With_Fraud": 0.02784625280123148
+        },
+        {
+          "Feature": "edge_growth_rate",
+          "Correlation_With_Fraud": -0.013994266925585783
+        }
+      ],
+      "top_negative_correlates": [
+        {
+          "Feature": "edge_count",
+          "Correlation_With_Fraud": -0.07469181296243026
+        },
+        {
+          "Feature": "edge_count_7d_ma",
+          "Correlation_With_Fraud": -0.07925713060175113
+        },
+        {
+          "Feature": "edge_count_30d_ma",
+          "Correlation_With_Fraud": -0.09819693843997365
+        }
+      ],
+      "manova_wilks_lambda": 0.9581,
+      "manova_p_value": 4.576865902211903e-05,
+      "covariance_matrix_file": "pillar7_dgraph_fin_covariance_matrix.csv"
+    }
+  },
+  "regression_summary": {
+    "Credit_Card_Fraud": {
+      "dataset": "Credit Card Fraud Detection",
+      "target": "Class",
+      "logistic_regression": {
+        "pseudo_r2_mcfadden": 0.6376,
+        "llr_p_value": 4.880685150964679e-77,
+        "significant_drivers_count": 3,
+        "summary_csv": "pillar8_credit_card_fraud_logistic_regression.csv"
+      },
+      "ols_regression": {
+        "target_variable": "scaled_amount",
+        "r_squared": 0.0,
+        "summary_csv": "pillar8_credit_card_fraud_ols_regression.csv"
+      }
+    },
+    "PaySim_Mobile_Money": {
+      "dataset": "PaySim Mobile Money",
+      "target": "isFraud",
+      "logistic_regression": {
+        "pseudo_r2_mcfadden": 0.4321,
+        "llr_p_value": 5.383756068822635e-106,
+        "significant_drivers_count": 6,
+        "summary_csv": "pillar8_paysim_mobile_money_logistic_regression.csv"
+      },
+      "ols_regression": {
+        "target_variable": "amount",
+        "r_squared": 0.0,
+        "summary_csv": "pillar8_paysim_mobile_money_ols_regression.csv"
+      }
+    },
+    "Elliptic_Bitcoin": {
+      "dataset": "Elliptic Bitcoin Network",
+      "target": "class",
+      "logistic_regression": {
+        "pseudo_r2_mcfadden": 0.1501,
+        "llr_p_value": 0.0,
+        "significant_drivers_count": 5,
+        "summary_csv": "pillar8_elliptic_bitcoin_logistic_regression.csv"
+      },
+      "ols_regression": {
+        "target_variable": "agg_feat_10",
+        "r_squared": 0.9928,
+        "summary_csv": "pillar8_elliptic_bitcoin_ols_regression.csv"
+      }
+    },
+    "DGraph_Fin": {
+      "dataset": "DGraph-Fin Dynamic Graph Metrics",
+      "target": "split_flag",
+      "logistic_regression": {
+        "pseudo_r2_mcfadden": 0.0,
+        "llr_p_value": 1.0,
+        "significant_drivers_count": 0,
+        "summary_csv": "pillar8_dgraph_fin_logistic_regression.csv"
+      },
+      "ols_regression": {
+        "target_variable": "normalized_time",
+        "r_squared": 0.0967,
+        "summary_csv": "pillar8_dgraph_fin_ols_regression.csv"
+      }
+    }
+  },
+  "pillar1_stats": [
+    {
+      "Dataset Key": "Credit_Card_Fraud",
+      "Dataset Name": "Credit Card Fraud Detection",
+      "Total Transactions": 198608,
+      "Total Features": 39,
+      "Fraud Cases": 331.0,
+      "Legitimate Cases": 198277,
+      "Fraud Rate (%)": 0.1667,
+      "Imbalance Ratio": "599:1",
+      "Total Nulls": 0,
+      "Null Rate (%)": 0.0,
+      "Memory (MB)": 59.1
+    },
+    {
+      "Dataset Key": "PaySim_Mobile_Money",
+      "Dataset Name": "PaySim Mobile Money",
+      "Total Transactions": 100000,
+      "Total Features": 35,
+      "Fraud Cases": 301.0,
+      "Legitimate Cases": 99699,
+      "Fraud Rate (%)": 0.301,
+      "Imbalance Ratio": "331:1",
+      "Total Nulls": 0,
+      "Null Rate (%)": 0.0,
+      "Memory (MB)": 26.7
+    },
+    {
+      "Dataset Key": "Elliptic_Bitcoin",
+      "Dataset Name": "Elliptic Bitcoin Network",
+      "Total Transactions": 24923,
+      "Total Features": 173,
+      "Fraud Cases": 2457.0,
+      "Legitimate Cases": 22466,
+      "Fraud Rate (%)": 9.8584,
+      "Imbalance Ratio": "9:1",
+      "Total Nulls": 0,
+      "Null Rate (%)": 0.0,
+      "Memory (MB)": 32.25
+    },
+    {
+      "Dataset Key": "DGraph_Fin",
+      "Dataset Name": "DGraph-Fin Dynamic Graph Metrics",
+      "Total Transactions": 793,
+      "Total Features": 12,
+      "Fraud Cases": NaN,
+      "Legitimate Cases": 793,
+      "Fraud Rate (%)": NaN,
+      "Imbalance Ratio": "N/A (Temporal)",
+      "Total Nulls": 0,
+      "Null Rate (%)": 0.0,
+      "Memory (MB)": 0.05
+    }
+  ],
+  "pillar4_preprocessing": [
+    {
+      "Dataset": "Credit Card Fraud",
+      "Temporal Splitting": "70% Chronological Train, 15% Val, 15% Test",
+      "Imputation Strategy": "Zero-leakage training median replacement",
+      "Outlier Treatment": "Winsorization capping at 1.5 * IQR bounds",
+      "Scaling Algorithm": "RobustScaler (centered on median, scaled by IQR) + StandardScaler",
+      "Non-linear Transforms": "Log1p transformation on Transaction Amount: log(1 + amount)",
+      "Temporal Features": "Cyclical sine/cosine of hour of day: sin(2pi*h/24), cos(2pi*h/24)"
+    },
+    {
+      "Dataset": "PaySim Mobile Money",
+      "Temporal Splitting": "70% Chronological Step Train, 15% Val, 15% Test",
+      "Imputation Strategy": "Balance error dynamics derivation, zero-leakage median",
+      "Outlier Treatment": "Percentile clipping on balance drain ratios",
+      "Scaling Algorithm": "RobustScaler on raw amounts and balance dynamics",
+      "Non-linear Transforms": "Amount-to-balance ratio, log-scaled amount",
+      "Temporal Features": "Step-to-hour/day mapping, cyclical sine/cosine encoders"
+    },
+    {
+      "Dataset": "Elliptic Bitcoin",
+      "Temporal Splitting": "Chronological Timestep Splitting (1-34 Train, 35-41 Val, 42-49 Test)",
+      "Imputation Strategy": "Graph node aggregation preservation (93 local + 72 neighbor)",
+      "Outlier Treatment": "Degree distribution log scaling",
+      "Scaling Algorithm": "StandardScaler fitted on training timesteps",
+      "Non-linear Transforms": "Degree ratio: in_degree / (total_degree + 1)",
+      "Temporal Features": "Native 49 temporal snapshot progression"
+    },
+    {
+      "Dataset": "DGraph-Fin",
+      "Temporal Splitting": "Dynamic edge timestamp progression (70/15/15)",
+      "Imputation Strategy": "Temporal decay weighting on user relation graphs",
+      "Outlier Treatment": "Normalization of high-frequency degree hubs",
+      "Scaling Algorithm": "StandardScaler on continuous node attributes",
+      "Non-linear Transforms": "Decay recency weights",
+      "Temporal Features": "Normalized day-level interaction index"
+    }
+  ],
+  "anova": {
+    "credit_card": [
+      {
+        "Feature": "V14",
+        "F_Statistic": 18108.4862,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.265885,
+        "Effect_Magnitude": "Large (>= 0.14)",
+        "SS_Between": 16761.86,
+        "SS_Within": 46279.93,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 5748.793,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V17",
+        "F_Statistic": 16410.1997,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.247111,
+        "Effect_Magnitude": "Large (>= 0.14)",
+        "SS_Between": 14476.63,
+        "SS_Within": 44106.86,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 21876.7911,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V12",
+        "F_Statistic": 12564.6241,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.200833,
+        "Effect_Magnitude": "Large (>= 0.14)",
+        "SS_Between": 12897.01,
+        "SS_Within": 51320.66,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 5859.1144,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V10",
+        "F_Statistic": 8631.8223,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.147226,
+        "Effect_Magnitude": "Large (>= 0.14)",
+        "SS_Between": 10270.43,
+        "SS_Within": 59489.28,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 3760.0567,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V16",
+        "F_Statistic": 6910.0104,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.121424,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 5556.63,
+        "SS_Within": 40205.53,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 5914.2,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V3",
+        "F_Statistic": 6573.6201,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.1162,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 16215.69,
+        "SS_Within": 123334.18,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 3731.0809,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V7",
+        "F_Statistic": 5801.6902,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.103974,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 9307.26,
+        "SS_Within": 80208.46,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 5087.7224,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V11",
+        "F_Statistic": 4612.5673,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.084463,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 4857.06,
+        "SS_Within": 52648.14,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 1736.5904,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V4",
+        "F_Statistic": 3411.1032,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.063867,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 6881.99,
+        "SS_Within": 100872.26,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 657.7428,
+        "Levene_P_Value": 3.975337637699606e-144
+      },
+      {
+        "Feature": "V18",
+        "F_Statistic": 2154.9714,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.04132,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 1584.16,
+        "SS_Within": 36754.52,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 3248.5954,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V9",
+        "F_Statistic": 1838.5235,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.035468,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 2201.54,
+        "SS_Within": 59870.24,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 694.4412,
+        "Levene_P_Value": 5.3104696694698845e-152
+      },
+      {
+        "Feature": "V1",
+        "F_Statistic": 1727.3529,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.033395,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 7043.76,
+        "SS_Within": 203880.75,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 1402.6376,
+        "Levene_P_Value": 8.898968353833778e-303
+      },
+      {
+        "Feature": "V5",
+        "F_Statistic": 1520.4525,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.029513,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 2954.22,
+        "SS_Within": 97145.51,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 2157.9107,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "V2",
+        "F_Statistic": 1433.5453,
+        "P_Value": 2.6200660522298e-309,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.027873,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 4112.04,
+        "SS_Within": 143416.29,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 552.252,
+        "Levene_P_Value": 1.8617838314932704e-121
+      },
+      {
+        "Feature": "V6",
+        "F_Statistic": 403.1681,
+        "P_Value": 2.5358690193702447e-89,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.007999,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 705.9,
+        "SS_Within": 87541.22,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 50.2268,
+        "Levene_P_Value": 1.3877110326822446e-12
+      }
+    ],
+    "paysim": [
+      {
+        "Feature": "oldbalanceOrg",
+        "F_Statistic": 7679.4475,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.133145,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 664214054525601.0,
+        "SS_Within": 4324448371875996.0,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 6300.6528,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "scaled_oldbalanceOrg",
+        "F_Statistic": 7679.4474,
+        "P_Value": 0.0,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.133145,
+        "Effect_Magnitude": "Medium (>= 0.06)",
+        "SS_Between": 57552.61,
+        "SS_Within": 374703.42,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 6300.6527,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "newbalanceOrig",
+        "F_Statistic": 488.8022,
+        "P_Value": 8.551457490929373e-108,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.009682,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 19923034607981.12,
+        "SS_Within": 2037862948701326.5,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 488.8022,
+        "Levene_P_Value": 8.551457490928421e-108
+      },
+      {
+        "Feature": "errorBalanceDest",
+        "F_Statistic": 414.2821,
+        "P_Value": 1.0103680048587761e-91,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.008218,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 149406522593229.8,
+        "SS_Within": 1.8031257130727584e+16,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 359.3119,
+        "Levene_P_Value": 7.585617916611355e-80
+      },
+      {
+        "Feature": "scaled_amount",
+        "F_Statistic": 393.6505,
+        "P_Value": 2.881478714197181e-87,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.007812,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 8267.0,
+        "SS_Within": 1050000.72,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 327.3471,
+        "Levene_P_Value": 6.218566409423419e-73
+      },
+      {
+        "Feature": "amount",
+        "F_Statistic": 393.6505,
+        "P_Value": 2.8814738789036634e-87,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.007812,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 315199096510661.44,
+        "SS_Within": 4.003379521904522e+16,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 327.3471,
+        "Levene_P_Value": 6.218554324885486e-73
+      },
+      {
+        "Feature": "scaled_amount_log",
+        "F_Statistic": 176.419,
+        "P_Value": 3.4319449792920932e-40,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.003516,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 35.3,
+        "SS_Within": 10005.57,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 52.5216,
+        "Levene_P_Value": 4.3166829150682244e-13
+      },
+      {
+        "Feature": "hour_of_day",
+        "F_Statistic": 160.0438,
+        "P_Value": 1.2596996317883774e-36,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.003191,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 2556.73,
+        "SS_Within": 798728.51,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 161.6385,
+        "Levene_P_Value": 5.6620130681405575e-37
+      },
+      {
+        "Feature": "errorBalanceOrig",
+        "F_Statistic": 16.2211,
+        "P_Value": 5.644570117115662e-05,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.000324,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 12637886659535.51,
+        "SS_Within": 3.895350334253499e+16,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 10.9647,
+        "Levene_P_Value": 0.0009292786976838
+      },
+      {
+        "Feature": "oldbalanceDest",
+        "F_Statistic": 14.3124,
+        "P_Value": 0.0001550235835864,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.000286,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 232275821941007.6,
+        "SS_Within": 8.114183002182177e+17,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 11.3218,
+        "Levene_P_Value": 0.0007666197372394
+      },
+      {
+        "Feature": "newbalanceDest",
+        "F_Statistic": 4.7039,
+        "P_Value": 0.0300993391644355,
+        "Is_Significant_0.001": false,
+        "Eta_Squared": 9.4e-05,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 94283064995568.78,
+        "SS_Within": 1.002144353042754e+18,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 1.5189,
+        "Levene_P_Value": 0.2177902908764886
+      },
+      {
+        "Feature": "amount_to_oldbalance_ratio",
+        "F_Statistic": 0.2316,
+        "P_Value": 0.6303698684845819,
+        "Is_Significant_0.001": false,
+        "Eta_Squared": 5e-06,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 4001885.81,
+        "SS_Within": 864070798495.28,
+        "DF_Between": 1,
+        "DF_Within": 49998,
+        "Levene_W": 0.2343,
+        "Levene_P_Value": 0.6283574044657924
+      }
+    ],
+    "elliptic": [
+      {
+        "Feature": "agg_feat_10",
+        "F_Statistic": 707.703,
+        "P_Value": 8.877768525324655e-154,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.027614,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 212.23,
+        "SS_Within": 7473.58,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 563.0877,
+        "Levene_P_Value": 4.156344966861516e-123
+      },
+      {
+        "Feature": "agg_feat_8",
+        "F_Statistic": 689.0442,
+        "P_Value": 7.855712766570757e-150,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.026905,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 195.59,
+        "SS_Within": 7073.84,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 492.8078,
+        "Levene_P_Value": 3.903426678706973e-108
+      },
+      {
+        "Feature": "agg_feat_7",
+        "F_Statistic": 613.0074,
+        "P_Value": 1.0249740952958394e-133,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.024007,
+        "Effect_Magnitude": "Small (>= 0.01)",
+        "SS_Between": 260.59,
+        "SS_Within": 10593.91,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 404.0184,
+        "Levene_P_Value": 3.743127872505582e-89
+      },
+      {
+        "Feature": "agg_feat_2",
+        "F_Statistic": 239.9751,
+        "P_Value": 7.103972877071497e-54,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.009538,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 235.19,
+        "SS_Within": 24424.13,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 235.1487,
+        "Levene_P_Value": 7.834014197540051e-53
+      },
+      {
+        "Feature": "agg_feat_3",
+        "F_Statistic": 190.2923,
+        "P_Value": 3.954878132152795e-43,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.007578,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 428.31,
+        "SS_Within": 56091.58,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 190.3028,
+        "Levene_P_Value": 3.934274366015101e-43
+      },
+      {
+        "Feature": "agg_feat_4",
+        "F_Statistic": 164.6961,
+        "P_Value": 1.4021260127711028e-37,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.006565,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 101.04,
+        "SS_Within": 15289.58,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 160.4887,
+        "Levene_P_Value": 1.1481557043518925e-36
+      },
+      {
+        "Feature": "local_feat_12",
+        "F_Statistic": 134.2914,
+        "P_Value": 5.664845686373067e-31,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.00536,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 303.27,
+        "SS_Within": 56278.85,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 1904.1497,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "local_feat_1",
+        "F_Statistic": 99.6172,
+        "P_Value": 2.0459794160867685e-23,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.003981,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 15.24,
+        "SS_Within": 3813.07,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 98.8807,
+        "Levene_P_Value": 2.9632867003874955e-23
+      },
+      {
+        "Feature": "local_feat_13",
+        "F_Statistic": 99.2939,
+        "P_Value": 2.4071686981606777e-23,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.003969,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 232.91,
+        "SS_Within": 58456.42,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 2001.9462,
+        "Levene_P_Value": 0.0
+      },
+      {
+        "Feature": "local_feat_9",
+        "F_Statistic": 94.1697,
+        "P_Value": 3.170593970580803e-22,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.003765,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 12.11,
+        "SS_Within": 3204.15,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 93.7649,
+        "Levene_P_Value": 3.8871706695970105e-22
+      },
+      {
+        "Feature": "local_feat_11",
+        "F_Statistic": 88.858,
+        "P_Value": 4.598934857262805e-21,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.003553,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 7.11,
+        "SS_Within": 1993.42,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 88.9678,
+        "Levene_P_Value": 4.3513783571327905e-21
+      },
+      {
+        "Feature": "local_feat_8",
+        "F_Statistic": 67.8002,
+        "P_Value": 1.897092425528606e-16,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.002713,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 5.18,
+        "SS_Within": 1903.82,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 68.5403,
+        "Levene_P_Value": 1.3047668771081192e-16
+      },
+      {
+        "Feature": "agg_feat_1",
+        "F_Statistic": 57.1613,
+        "P_Value": 4.1531861953882876e-14,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.002288,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 30.02,
+        "SS_Within": 13085.9,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 57.6435,
+        "Levene_P_Value": 3.252107090221887e-14
+      },
+      {
+        "Feature": "agg_feat_9",
+        "F_Statistic": 48.1022,
+        "P_Value": 4.14448952198272e-12,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.001926,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 203.13,
+        "SS_Within": 105238.72,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 48.1022,
+        "Levene_P_Value": 4.144489521982682e-12
+      },
+      {
+        "Feature": "graph_total_degree",
+        "F_Statistic": 39.9344,
+        "P_Value": 2.6708352391151526e-10,
+        "Is_Significant_0.001": true,
+        "Eta_Squared": 0.0016,
+        "Effect_Magnitude": "Negligible (< 0.01)",
+        "SS_Between": 2146.23,
+        "SS_Within": 1339350.33,
+        "DF_Between": 1,
+        "DF_Within": 24921,
+        "Levene_W": 21.0363,
+        "Levene_P_Value": 4.528480927715876e-06
+      }
+    ]
+  },
+  "regressions": {
+    "credit_card": [
+      {
+        "Predictor": "const",
+        "Coefficient_Beta": -8.1799,
+        "Odds_Ratio": 0.0003,
+        "Std_Error": 0.3629,
+        "Wald_z": -22.5433,
+        "P_Value": 1.5611162037222391e-112,
+        "95%_CI_Lower": 0.0001,
+        "95%_CI_Upper": 0.0006,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "V17",
+        "Coefficient_Beta": -0.1926,
+        "Odds_Ratio": 0.8248,
+        "Std_Error": 0.1321,
+        "Wald_z": -1.4578,
+        "P_Value": 0.1449005694322742,
+        "95%_CI_Lower": 0.6367,
+        "95%_CI_Upper": 1.0686,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "V14",
+        "Coefficient_Beta": -0.6958,
+        "Odds_Ratio": 0.4987,
+        "Std_Error": 0.1299,
+        "Wald_z": -5.3549,
+        "P_Value": 8.561581237777023e-08,
+        "95%_CI_Lower": 0.3866,
+        "95%_CI_Upper": 0.6433,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "V12",
+        "Coefficient_Beta": -0.8707,
+        "Odds_Ratio": 0.4187,
+        "Std_Error": 0.1858,
+        "Wald_z": -4.6856,
+        "P_Value": 2.7909953906244992e-06,
+        "95%_CI_Lower": 0.2909,
+        "95%_CI_Upper": 0.6026,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "V10",
+        "Coefficient_Beta": -0.4405,
+        "Odds_Ratio": 0.6437,
+        "Std_Error": 0.1345,
+        "Wald_z": -3.2748,
+        "P_Value": 0.0010574783642574,
+        "95%_CI_Lower": 0.4946,
+        "95%_CI_Upper": 0.8379,
+        "Inference": "Statistically Significant (p < 0.05)"
+      },
+      {
+        "Predictor": "V16",
+        "Coefficient_Beta": -0.0659,
+        "Odds_Ratio": 0.9362,
+        "Std_Error": 0.2437,
+        "Wald_z": -0.2704,
+        "P_Value": 0.7868641282422243,
+        "95%_CI_Lower": 0.5807,
+        "95%_CI_Upper": 1.5095,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "V3",
+        "Coefficient_Beta": -0.2147,
+        "Odds_Ratio": 0.8067,
+        "Std_Error": 0.2532,
+        "Wald_z": -0.8482,
+        "P_Value": 0.3963094503838997,
+        "95%_CI_Lower": 0.4912,
+        "95%_CI_Upper": 1.3251,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "V7",
+        "Coefficient_Beta": 0.1351,
+        "Odds_Ratio": 1.1447,
+        "Std_Error": 0.1128,
+        "Wald_z": 1.1985,
+        "P_Value": 0.2307292649107746,
+        "95%_CI_Lower": 0.9177,
+        "95%_CI_Upper": 1.4278,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "V11",
+        "Coefficient_Beta": 0.2531,
+        "Odds_Ratio": 1.288,
+        "Std_Error": 0.2387,
+        "Wald_z": 1.0601,
+        "P_Value": 0.2891042207560728,
+        "95%_CI_Lower": 0.8067,
+        "95%_CI_Upper": 2.0565,
+        "Inference": "Not Significant (p >= 0.05)"
+      }
+    ],
+    "paysim": [
+      {
+        "Predictor": "const",
+        "Coefficient_Beta": -58.3188,
+        "Odds_Ratio": 0.0,
+        "Std_Error": 10.9108,
+        "Wald_z": -5.345,
+        "P_Value": 9.039868566456881e-08,
+        "95%_CI_Lower": 0.0,
+        "95%_CI_Upper": 0.0,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "errorBalanceDest",
+        "Coefficient_Beta": 3.5586,
+        "Odds_Ratio": 35.114,
+        "Std_Error": 0.4785,
+        "Wald_z": 7.4378,
+        "P_Value": 1.0240548754506487e-13,
+        "95%_CI_Lower": 13.7475,
+        "95%_CI_Upper": 89.6888,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "amount_to_oldbalance_ratio",
+        "Coefficient_Beta": -1378.234,
+        "Odds_Ratio": 0.0,
+        "Std_Error": 294.9565,
+        "Wald_z": -4.6727,
+        "P_Value": 2.9731092895633325e-06,
+        "95%_CI_Lower": 0.0,
+        "95%_CI_Upper": 0.0,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "hour_sin",
+        "Coefficient_Beta": 0.9299,
+        "Odds_Ratio": 2.5342,
+        "Std_Error": 0.1243,
+        "Wald_z": 7.4819,
+        "P_Value": 7.325123152651113e-14,
+        "95%_CI_Lower": 1.9864,
+        "95%_CI_Upper": 3.2333,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "hour_cos",
+        "Coefficient_Beta": 0.7672,
+        "Odds_Ratio": 2.1538,
+        "Std_Error": 0.1161,
+        "Wald_z": 6.6097,
+        "P_Value": 3.851811142775624e-11,
+        "95%_CI_Lower": 1.7155,
+        "95%_CI_Upper": 2.704,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "amount_log",
+        "Coefficient_Beta": 1.8095,
+        "Odds_Ratio": 6.1072,
+        "Std_Error": 0.1922,
+        "Wald_z": 9.4148,
+        "P_Value": 4.739662058029052e-21,
+        "95%_CI_Lower": 4.1903,
+        "95%_CI_Upper": 8.9009,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "oldbalanceDest",
+        "Coefficient_Beta": -4.0117,
+        "Odds_Ratio": 0.0181,
+        "Std_Error": 0.7117,
+        "Wald_z": -5.6371,
+        "P_Value": 1.729252562000369e-08,
+        "95%_CI_Lower": 0.0045,
+        "95%_CI_Upper": 0.073,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      }
+    ],
+    "elliptic": [
+      {
+        "Predictor": "const",
+        "Coefficient_Beta": -4.7943,
+        "Odds_Ratio": 0.0083,
+        "Std_Error": 0.1534,
+        "Wald_z": -31.2566,
+        "P_Value": 1.8148167447026382e-214,
+        "95%_CI_Lower": 0.0061,
+        "95%_CI_Upper": 0.0112,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "agg_feat_10",
+        "Coefficient_Beta": 1.8345,
+        "Odds_Ratio": 6.2622,
+        "Std_Error": 1.8563,
+        "Wald_z": 0.9883,
+        "P_Value": 0.3230191696109439,
+        "95%_CI_Lower": 0.1647,
+        "95%_CI_Upper": 238.1298,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "agg_feat_8",
+        "Coefficient_Beta": -1.2536,
+        "Odds_Ratio": 0.2855,
+        "Std_Error": 1.3306,
+        "Wald_z": -0.9421,
+        "P_Value": 0.3461197495169934,
+        "95%_CI_Lower": 0.021,
+        "95%_CI_Upper": 3.874,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "agg_feat_7",
+        "Coefficient_Beta": 0.1473,
+        "Odds_Ratio": 1.1587,
+        "Std_Error": 0.7168,
+        "Wald_z": 0.2055,
+        "P_Value": 0.8371514034793072,
+        "95%_CI_Lower": 0.2843,
+        "95%_CI_Upper": 4.7219,
+        "Inference": "Not Significant (p >= 0.05)"
+      },
+      {
+        "Predictor": "agg_feat_2",
+        "Coefficient_Beta": 1.9887,
+        "Odds_Ratio": 7.3059,
+        "Std_Error": 0.3092,
+        "Wald_z": 6.4316,
+        "P_Value": 1.2630017570280509e-10,
+        "95%_CI_Lower": 3.9854,
+        "95%_CI_Upper": 13.3928,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "agg_feat_3",
+        "Coefficient_Beta": -5.8518,
+        "Odds_Ratio": 0.0029,
+        "Std_Error": 0.6373,
+        "Wald_z": -9.1825,
+        "P_Value": 4.2118443378166664e-20,
+        "95%_CI_Lower": 0.0008,
+        "95%_CI_Upper": 0.01,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "agg_feat_4",
+        "Coefficient_Beta": -3.6139,
+        "Odds_Ratio": 0.0269,
+        "Std_Error": 0.2674,
+        "Wald_z": -13.5152,
+        "P_Value": 1.2712551275847478e-41,
+        "95%_CI_Lower": 0.016,
+        "95%_CI_Upper": 0.0455,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "agg_feat_14",
+        "Coefficient_Beta": -3.7988,
+        "Odds_Ratio": 0.0224,
+        "Std_Error": 0.311,
+        "Wald_z": -12.2158,
+        "P_Value": 2.560034359113081e-34,
+        "95%_CI_Lower": 0.0122,
+        "95%_CI_Upper": 0.0412,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      },
+      {
+        "Predictor": "local_feat_12",
+        "Coefficient_Beta": 0.2338,
+        "Odds_Ratio": 1.2634,
+        "Std_Error": 0.0253,
+        "Wald_z": 9.2363,
+        "P_Value": 2.5526515393741214e-20,
+        "95%_CI_Lower": 1.2022,
+        "95%_CI_Upper": 1.3276,
+        "Inference": "Statistically Significant (p < 0.001) - Direct Driver"
+      }
+    ]
+  },
+  "correlations": {
+    "credit_card": [
+      {
+        "Feature": "V4",
+        "Correlation_With_Fraud": 0.0930222398253716
+      },
+      {
+        "Feature": "V11",
+        "Correlation_With_Fraud": 0.0907529606656938
+      },
+      {
+        "Feature": "V2",
+        "Correlation_With_Fraud": 0.0269733519292133
+      },
+      {
+        "Feature": "V15",
+        "Correlation_With_Fraud": 0.0063204132615154
+      },
+      {
+        "Feature": "V5",
+        "Correlation_With_Fraud": 0.0017132653388262
+      },
+      {
+        "Feature": "V8",
+        "Correlation_With_Fraud": -0.0016402128097522
+      },
+      {
+        "Feature": "V13",
+        "Correlation_With_Fraud": -0.0211322685967192
+      },
+      {
+        "Feature": "V18",
+        "Correlation_With_Fraud": -0.0330703006516419
+      },
+      {
+        "Feature": "V6",
+        "Correlation_With_Fraud": -0.0337865643146065
+      },
+      {
+        "Feature": "V1",
+        "Correlation_With_Fraud": -0.0430671274547379
+      },
+      {
+        "Feature": "V7",
+        "Correlation_With_Fraud": -0.0493660056995185
+      },
+      {
+        "Feature": "V9",
+        "Correlation_With_Fraud": -0.0535047612352456
+      },
+      {
+        "Feature": "V3",
+        "Correlation_With_Fraud": -0.0786858803701373
+      },
+      {
+        "Feature": "V16",
+        "Correlation_With_Fraud": -0.0833350322843951
+      },
+      {
+        "Feature": "V10",
+        "Correlation_With_Fraud": -0.0916032168336321
+      },
+      {
+        "Feature": "V17",
+        "Correlation_With_Fraud": -0.1383376610016032
+      },
+      {
+        "Feature": "V12",
+        "Correlation_With_Fraud": -0.1435778415521467
+      },
+      {
+        "Feature": "V14",
+        "Correlation_With_Fraud": -0.2104315123301584
+      }
+    ],
+    "paysim": [
+      {
+        "Feature": "oldbalanceOrg",
+        "Correlation_With_Fraud": 0.4122337845785582
+      },
+      {
+        "Feature": "scaled_oldbalanceOrg",
+        "Correlation_With_Fraud": 0.412233782387798
+      },
+      {
+        "Feature": "amount",
+        "Correlation_With_Fraud": 0.088496483005736
+      },
+      {
+        "Feature": "scaled_amount",
+        "Correlation_With_Fraud": 0.0884964823177207
+      },
+      {
+        "Feature": "errorBalanceDest",
+        "Correlation_With_Fraud": 0.074436368271217
+      },
+      {
+        "Feature": "amount_log",
+        "Correlation_With_Fraud": 0.0685175460939525
+      },
+      {
+        "Feature": "newbalanceOrig",
+        "Correlation_With_Fraud": 0.0634812433112792
+      },
+      {
+        "Feature": "scaled_newbalanceOrig",
+        "Correlation_With_Fraud": 0.0634812430508211
+      },
+      {
+        "Feature": "hour_sin",
+        "Correlation_With_Fraud": 0.0465603981710987
+      },
+      {
+        "Feature": "hour_cos",
+        "Correlation_With_Fraud": 0.0215259365377146
+      },
+      {
+        "Feature": "errorBalanceOrig",
+        "Correlation_With_Fraud": 0.0210991877939762
+      },
+      {
+        "Feature": "day_of_week",
+        "Correlation_With_Fraud": 0.0055388653148037
+      },
+      {
+        "Feature": "amount_to_oldbalance_ratio",
+        "Correlation_With_Fraud": -0.0020663530786368
+      },
+      {
+        "Feature": "newbalanceDest",
+        "Correlation_With_Fraud": -0.014633745930706
+      },
+      {
+        "Feature": "scaled_newbalanceDest",
+        "Correlation_With_Fraud": -0.0146337460732307
+      },
+      {
+        "Feature": "scaled_oldbalanceDest",
+        "Correlation_With_Fraud": -0.0205220337967966
+      },
+      {
+        "Feature": "oldbalanceDest",
+        "Correlation_With_Fraud": -0.0205220338623213
+      },
+      {
+        "Feature": "hour_of_day",
+        "Correlation_With_Fraud": -0.0460844745737651
+      }
+    ],
+    "elliptic": [
+      {
+        "Feature": "local_feat_12",
+        "Correlation_With_Fraud": 0.0689521987219536
+      },
+      {
+        "Feature": "local_feat_13",
+        "Correlation_With_Fraud": 0.0597883521974779
+      },
+      {
+        "Feature": "local_feat_3",
+        "Correlation_With_Fraud": 0.0332850597876001
+      },
+      {
+        "Feature": "local_feat_14",
+        "Correlation_With_Fraud": -0.0149173327610424
+      },
+      {
+        "Feature": "local_feat_5",
+        "Correlation_With_Fraud": -0.0149187574907961
+      },
+      {
+        "Feature": "local_feat_2",
+        "Correlation_With_Fraud": -0.0254247528863892
+      },
+      {
+        "Feature": "local_feat_7",
+        "Correlation_With_Fraud": -0.0266238414766184
+      },
+      {
+        "Feature": "graph_out_degree",
+        "Correlation_With_Fraud": -0.0281521514681077
+      },
+      {
+        "Feature": "graph_degree_ratio",
+        "Correlation_With_Fraud": -0.0337926062942982
+      },
+      {
+        "Feature": "graph_in_degree",
+        "Correlation_With_Fraud": -0.0349791126507286
+      },
+      {
+        "Feature": "local_feat_10",
+        "Correlation_With_Fraud": -0.0370318417829545
+      },
+      {
+        "Feature": "local_feat_6",
+        "Correlation_With_Fraud": -0.0410275406780068
+      },
+      {
+        "Feature": "local_feat_4",
+        "Correlation_With_Fraud": -0.0420558816533693
+      },
+      {
+        "Feature": "graph_total_degree",
+        "Correlation_With_Fraud": -0.045417584996366
+      },
+      {
+        "Feature": "local_feat_8",
+        "Correlation_With_Fraud": -0.0524564161223271
+      },
+      {
+        "Feature": "local_feat_11",
+        "Correlation_With_Fraud": -0.0596766520113309
+      },
+      {
+        "Feature": "local_feat_9",
+        "Correlation_With_Fraud": -0.0618352620745308
+      },
+      {
+        "Feature": "local_feat_1",
+        "Correlation_With_Fraud": -0.0638158300108401
+      }
+    ]
+  },
+  "figures": [
+    {
+      "filename": "credit_card_fraud_detection_pca_projection_2d_3d.png",
+      "title": "Credit Card Fraud Detection Pca Projection 2D 3D",
+      "dataset": "Credit Card Fraud",
+      "category": "2D & 3D Projections",
+      "size_kb": 457.4,
+      "url": "/figures/credit_card_fraud_detection_pca_projection_2d_3d.png"
+    },
+    {
+      "filename": "credit_card_fraud_boxplots.png",
+      "title": "Credit Card Fraud Boxplots",
+      "dataset": "Credit Card Fraud",
+      "category": "Boxplots & Outliers",
+      "size_kb": 229.9,
+      "url": "/figures/credit_card_fraud_boxplots.png"
+    },
+    {
+      "filename": "credit_card_fraud_detection_boxplots.png",
+      "title": "Credit Card Fraud Detection Boxplots",
+      "dataset": "Credit Card Fraud",
+      "category": "Boxplots & Outliers",
+      "size_kb": 368.8,
+      "url": "/figures/credit_card_fraud_detection_boxplots.png"
+    },
+    {
+      "filename": "credit_card_fraud_correlation_matrix.png",
+      "title": "Credit Card Fraud Correlation Matrix",
+      "dataset": "Credit Card Fraud",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 146.2,
+      "url": "/figures/credit_card_fraud_correlation_matrix.png"
+    },
+    {
+      "filename": "credit_card_fraud_detection_correlation_matrix.png",
+      "title": "Credit Card Fraud Detection Correlation Matrix",
+      "dataset": "Credit Card Fraud",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 79.5,
+      "url": "/figures/credit_card_fraud_detection_correlation_matrix.png"
+    },
+    {
+      "filename": "pillar7_credit_card_fraud_correlation_heatmap.png",
+      "title": "Pillar7 Credit Card Fraud Correlation Heatmap",
+      "dataset": "Credit Card Fraud",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 52.3,
+      "url": "/figures/pillar7_credit_card_fraud_correlation_heatmap.png"
+    },
+    {
+      "filename": "credit_card_fraud_anova_effect_sizes.png",
+      "title": "Credit Card Fraud Anova Effect Sizes",
+      "dataset": "Credit Card Fraud",
+      "category": "Inferential & ANOVA",
+      "size_kb": 105.8,
+      "url": "/figures/credit_card_fraud_anova_effect_sizes.png"
+    },
+    {
+      "filename": "credit_card_fraud_detection_anova_effect_sizes.png",
+      "title": "Credit Card Fraud Detection Anova Effect Sizes",
+      "dataset": "Credit Card Fraud",
+      "category": "Inferential & ANOVA",
+      "size_kb": 121.3,
+      "url": "/figures/credit_card_fraud_detection_anova_effect_sizes.png"
+    },
+    {
+      "filename": "credit_card_fraud_detection_pca_loadings.png",
+      "title": "Credit Card Fraud Detection Pca Loadings",
+      "dataset": "Credit Card Fraud",
+      "category": "PCA Feature Loadings",
+      "size_kb": 138.6,
+      "url": "/figures/credit_card_fraud_detection_pca_loadings.png"
+    },
+    {
+      "filename": "credit_card_fraud_detection_pca_scree_plot.png",
+      "title": "Credit Card Fraud Detection Pca Scree Plot",
+      "dataset": "Credit Card Fraud",
+      "category": "PCA Scree & Variance",
+      "size_kb": 164.0,
+      "url": "/figures/credit_card_fraud_detection_pca_scree_plot.png"
+    },
+    {
+      "filename": "pillar6_credit_card_fraud_noise_reduction_scree.png",
+      "title": "Pillar6 Credit Card Fraud Noise Reduction Scree",
+      "dataset": "Credit Card Fraud",
+      "category": "PCA Scree & Variance",
+      "size_kb": 53.6,
+      "url": "/figures/pillar6_credit_card_fraud_noise_reduction_scree.png"
+    },
+    {
+      "filename": "dgraph-fin_advanced_pca_projection_2d_3d.png",
+      "title": "Dgraph-Fin Advanced Pca Projection 2D 3D",
+      "dataset": "DGraph-Fin",
+      "category": "2D & 3D Projections",
+      "size_kb": 346.0,
+      "url": "/figures/dgraph-fin_advanced_pca_projection_2d_3d.png"
+    },
+    {
+      "filename": "dgraph-fin_temporal_distribution_pca_projection_2d_3d.png",
+      "title": "Dgraph-Fin Temporal Distribution Pca Projection 2D 3D",
+      "dataset": "DGraph-Fin",
+      "category": "2D & 3D Projections",
+      "size_kb": 304.3,
+      "url": "/figures/dgraph-fin_temporal_distribution_pca_projection_2d_3d.png"
+    },
+    {
+      "filename": "dgraph-fin_advanced_boxplots.png",
+      "title": "Dgraph-Fin Advanced Boxplots",
+      "dataset": "DGraph-Fin",
+      "category": "Boxplots & Outliers",
+      "size_kb": 258.2,
+      "url": "/figures/dgraph-fin_advanced_boxplots.png"
+    },
+    {
+      "filename": "dgraph-fin_temporal_distribution_boxplots.png",
+      "title": "Dgraph-Fin Temporal Distribution Boxplots",
+      "dataset": "DGraph-Fin",
+      "category": "Boxplots & Outliers",
+      "size_kb": 76.4,
+      "url": "/figures/dgraph-fin_temporal_distribution_boxplots.png"
+    },
+    {
+      "filename": "dgraph-fin_advanced_correlation_matrix.png",
+      "title": "Dgraph-Fin Advanced Correlation Matrix",
+      "dataset": "DGraph-Fin",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 210.1,
+      "url": "/figures/dgraph-fin_advanced_correlation_matrix.png"
+    },
+    {
+      "filename": "dgraph-fin_temporal_distribution_correlation_matrix.png",
+      "title": "Dgraph-Fin Temporal Distribution Correlation Matrix",
+      "dataset": "DGraph-Fin",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 73.9,
+      "url": "/figures/dgraph-fin_temporal_distribution_correlation_matrix.png"
+    },
+    {
+      "filename": "pillar7_dgraph_fin_correlation_heatmap.png",
+      "title": "Pillar7 Dgraph Fin Correlation Heatmap",
+      "dataset": "DGraph-Fin",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 67.6,
+      "url": "/figures/pillar7_dgraph_fin_correlation_heatmap.png"
+    },
+    {
+      "filename": "dgraph-fin_advanced_anova_effect_sizes.png",
+      "title": "Dgraph-Fin Advanced Anova Effect Sizes",
+      "dataset": "DGraph-Fin",
+      "category": "Inferential & ANOVA",
+      "size_kb": 120.9,
+      "url": "/figures/dgraph-fin_advanced_anova_effect_sizes.png"
+    },
+    {
+      "filename": "dgraph-fin_temporal_distribution_anova_effect_sizes.png",
+      "title": "Dgraph-Fin Temporal Distribution Anova Effect Sizes",
+      "dataset": "DGraph-Fin",
+      "category": "Inferential & ANOVA",
+      "size_kb": 94.0,
+      "url": "/figures/dgraph-fin_temporal_distribution_anova_effect_sizes.png"
+    },
+    {
+      "filename": "dgraph-fin_advanced_pca_loadings.png",
+      "title": "Dgraph-Fin Advanced Pca Loadings",
+      "dataset": "DGraph-Fin",
+      "category": "PCA Feature Loadings",
+      "size_kb": 111.4,
+      "url": "/figures/dgraph-fin_advanced_pca_loadings.png"
+    },
+    {
+      "filename": "dgraph-fin_temporal_distribution_pca_loadings.png",
+      "title": "Dgraph-Fin Temporal Distribution Pca Loadings",
+      "dataset": "DGraph-Fin",
+      "category": "PCA Feature Loadings",
+      "size_kb": 53.3,
+      "url": "/figures/dgraph-fin_temporal_distribution_pca_loadings.png"
+    },
+    {
+      "filename": "dgraph-fin_advanced_pca_scree_plot.png",
+      "title": "Dgraph-Fin Advanced Pca Scree Plot",
+      "dataset": "DGraph-Fin",
+      "category": "PCA Scree & Variance",
+      "size_kb": 134.3,
+      "url": "/figures/dgraph-fin_advanced_pca_scree_plot.png"
+    },
+    {
+      "filename": "dgraph-fin_temporal_distribution_pca_scree_plot.png",
+      "title": "Dgraph-Fin Temporal Distribution Pca Scree Plot",
+      "dataset": "DGraph-Fin",
+      "category": "PCA Scree & Variance",
+      "size_kb": 114.2,
+      "url": "/figures/dgraph-fin_temporal_distribution_pca_scree_plot.png"
+    },
+    {
+      "filename": "pillar6_dgraph_fin_noise_reduction_scree.png",
+      "title": "Pillar6 Dgraph Fin Noise Reduction Scree",
+      "dataset": "DGraph-Fin",
+      "category": "PCA Scree & Variance",
+      "size_kb": 54.6,
+      "url": "/figures/pillar6_dgraph_fin_noise_reduction_scree.png"
+    },
+    {
+      "filename": "elliptic_bitcoin_pca_projection_2d_3d.png",
+      "title": "Elliptic Bitcoin Pca Projection 2D 3D",
+      "dataset": "Elliptic Bitcoin",
+      "category": "2D & 3D Projections",
+      "size_kb": 379.5,
+      "url": "/figures/elliptic_bitcoin_pca_projection_2d_3d.png"
+    },
+    {
+      "filename": "elliptic_bitcoin_boxplots.png",
+      "title": "Elliptic Bitcoin Boxplots",
+      "dataset": "Elliptic Bitcoin",
+      "category": "Boxplots & Outliers",
+      "size_kb": 307.0,
+      "url": "/figures/elliptic_bitcoin_boxplots.png"
+    },
+    {
+      "filename": "elliptic_bitcoin_correlation_matrix.png",
+      "title": "Elliptic Bitcoin Correlation Matrix",
+      "dataset": "Elliptic Bitcoin",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 143.1,
+      "url": "/figures/elliptic_bitcoin_correlation_matrix.png"
+    },
+    {
+      "filename": "pillar7_elliptic_bitcoin_correlation_heatmap.png",
+      "title": "Pillar7 Elliptic Bitcoin Correlation Heatmap",
+      "dataset": "Elliptic Bitcoin",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 84.5,
+      "url": "/figures/pillar7_elliptic_bitcoin_correlation_heatmap.png"
+    },
+    {
+      "filename": "elliptic_bitcoin_anova_effect_sizes.png",
+      "title": "Elliptic Bitcoin Anova Effect Sizes",
+      "dataset": "Elliptic Bitcoin",
+      "category": "Inferential & ANOVA",
+      "size_kb": 143.1,
+      "url": "/figures/elliptic_bitcoin_anova_effect_sizes.png"
+    },
+    {
+      "filename": "elliptic_bitcoin_pca_loadings.png",
+      "title": "Elliptic Bitcoin Pca Loadings",
+      "dataset": "Elliptic Bitcoin",
+      "category": "PCA Feature Loadings",
+      "size_kb": 158.4,
+      "url": "/figures/elliptic_bitcoin_pca_loadings.png"
+    },
+    {
+      "filename": "elliptic_bitcoin_pca_scree_plot.png",
+      "title": "Elliptic Bitcoin Pca Scree Plot",
+      "dataset": "Elliptic Bitcoin",
+      "category": "PCA Scree & Variance",
+      "size_kb": 165.8,
+      "url": "/figures/elliptic_bitcoin_pca_scree_plot.png"
+    },
+    {
+      "filename": "pillar6_elliptic_bitcoin_noise_reduction_scree.png",
+      "title": "Pillar6 Elliptic Bitcoin Noise Reduction Scree",
+      "dataset": "Elliptic Bitcoin",
+      "category": "PCA Scree & Variance",
+      "size_kb": 51.5,
+      "url": "/figures/pillar6_elliptic_bitcoin_noise_reduction_scree.png"
+    },
+    {
+      "filename": "paysim_mobile_money_pca_projection_2d_3d.png",
+      "title": "Paysim Mobile Money Pca Projection 2D 3D",
+      "dataset": "PaySim Mobile Money",
+      "category": "2D & 3D Projections",
+      "size_kb": 330.5,
+      "url": "/figures/paysim_mobile_money_pca_projection_2d_3d.png"
+    },
+    {
+      "filename": "paysim_mobile_money_boxplots.png",
+      "title": "Paysim Mobile Money Boxplots",
+      "dataset": "PaySim Mobile Money",
+      "category": "Boxplots & Outliers",
+      "size_kb": 320.2,
+      "url": "/figures/paysim_mobile_money_boxplots.png"
+    },
+    {
+      "filename": "paysim_mobile_money_correlation_matrix.png",
+      "title": "Paysim Mobile Money Correlation Matrix",
+      "dataset": "PaySim Mobile Money",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 290.8,
+      "url": "/figures/paysim_mobile_money_correlation_matrix.png"
+    },
+    {
+      "filename": "pillar7_paysim_mobile_money_correlation_heatmap.png",
+      "title": "Pillar7 Paysim Mobile Money Correlation Heatmap",
+      "dataset": "PaySim Mobile Money",
+      "category": "Covariance & Heatmaps",
+      "size_kb": 99.1,
+      "url": "/figures/pillar7_paysim_mobile_money_correlation_heatmap.png"
+    },
+    {
+      "filename": "paysim_mobile_money_anova_effect_sizes.png",
+      "title": "Paysim Mobile Money Anova Effect Sizes",
+      "dataset": "PaySim Mobile Money",
+      "category": "Inferential & ANOVA",
+      "size_kb": 139.3,
+      "url": "/figures/paysim_mobile_money_anova_effect_sizes.png"
+    },
+    {
+      "filename": "paysim_mobile_money_pca_loadings.png",
+      "title": "Paysim Mobile Money Pca Loadings",
+      "dataset": "PaySim Mobile Money",
+      "category": "PCA Feature Loadings",
+      "size_kb": 144.6,
+      "url": "/figures/paysim_mobile_money_pca_loadings.png"
+    },
+    {
+      "filename": "paysim_mobile_money_pca_scree_plot.png",
+      "title": "Paysim Mobile Money Pca Scree Plot",
+      "dataset": "PaySim Mobile Money",
+      "category": "PCA Scree & Variance",
+      "size_kb": 145.4,
+      "url": "/figures/paysim_mobile_money_pca_scree_plot.png"
+    },
+    {
+      "filename": "pillar6_paysim_mobile_money_noise_reduction_scree.png",
+      "title": "Pillar6 Paysim Mobile Money Noise Reduction Scree",
+      "dataset": "PaySim Mobile Money",
+      "category": "PCA Scree & Variance",
+      "size_kb": 49.6,
+      "url": "/figures/pillar6_paysim_mobile_money_noise_reduction_scree.png"
+    }
+  ],
+  "gnn_benchmark_experiments": {
+    "timestamp": "2026-11-16 12:43:21",
+    "dataset": "Elliptic Bitcoin Transaction Graph",
+    "benchmark_splits": {
+      "train": {
+        "nodes": 24923,
+        "fraud": 2457
+      },
+      "val": {
+        "nodes": 4971,
+        "fraud": 1005
+      },
+      "test": {
+        "nodes": 16670,
+        "fraud": 1083
+      }
+    },
+    "models": {
+      "logistic_regression": {
+        "model_name": "Logistic Regression",
+        "category": "Tabular Baseline",
+        "training_duration_seconds": 1.75,
+        "optimal_threshold": 0.92,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.92,
+          "auc_roc": 0.8506,
+          "pr_auc": 0.1976,
+          "f1_score": 0.2634,
+          "precision": 0.1541,
+          "recall": 0.9067,
+          "specificity": 0.6542,
+          "confusion_matrix": {
+            "true_positive": 982,
+            "false_positive": 5390,
+            "true_negative": 10197,
+            "false_negative": 101
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0706
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0735
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0768
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0803
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0841
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.0882
+            },
+            {
+              "recall": 0.9972,
+              "precision": 0.0928
+            },
+            {
+              "recall": 0.9954,
+              "precision": 0.0978
+            },
+            {
+              "recall": 0.9917,
+              "precision": 0.1032
+            },
+            {
+              "recall": 0.9871,
+              "precision": 0.1092
+            },
+            {
+              "recall": 0.9843,
+              "precision": 0.1162
+            },
+            {
+              "recall": 0.9732,
+              "precision": 0.1232
+            },
+            {
+              "recall": 0.9603,
+              "precision": 0.131
+            },
+            {
+              "recall": 0.9464,
+              "precision": 0.14
+            },
+            {
+              "recall": 0.9206,
+              "precision": 0.1487
+            },
+            {
+              "recall": 0.8957,
+              "precision": 0.1594
+            },
+            {
+              "recall": 0.8735,
+              "precision": 0.1729
+            },
+            {
+              "recall": 0.8319,
+              "precision": 0.1857
+            },
+            {
+              "recall": 0.7913,
+              "precision": 0.2026
+            },
+            {
+              "recall": 0.7285,
+              "precision": 0.2186
+            },
+            {
+              "recall": 0.6297,
+              "precision": 0.2284
+            },
+            {
+              "recall": 0.5245,
+              "precision": 0.2408
+            },
+            {
+              "recall": 0.4044,
+              "precision": 0.2529
+            },
+            {
+              "recall": 0.1976,
+              "precision": 0.1967
+            },
+            {
+              "recall": 0.0231,
+              "precision": 0.0712
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.92,
+          "auc_roc": 0.9293,
+          "pr_auc": 0.6571,
+          "f1_score": 0.7232,
+          "precision": 0.6012,
+          "recall": 0.9075,
+          "specificity": 0.8475,
+          "confusion_matrix": {
+            "true_positive": 912,
+            "false_positive": 605,
+            "true_negative": 3361,
+            "false_negative": 93
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2263
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.236
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2466
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2582
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2713
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2858
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3014
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.3186
+            },
+            {
+              "recall": 0.997,
+              "precision": 0.3376
+            },
+            {
+              "recall": 0.997,
+              "precision": 0.3598
+            },
+            {
+              "recall": 0.995,
+              "precision": 0.3843
+            },
+            {
+              "recall": 0.993,
+              "precision": 0.4126
+            },
+            {
+              "recall": 0.9881,
+              "precision": 0.4441
+            },
+            {
+              "recall": 0.9811,
+              "precision": 0.4803
+            },
+            {
+              "recall": 0.9701,
+              "precision": 0.5214
+            },
+            {
+              "recall": 0.9512,
+              "precision": 0.5667
+            },
+            {
+              "recall": 0.9035,
+              "precision": 0.6037
+            },
+            {
+              "recall": 0.8388,
+              "precision": 0.6382
+            },
+            {
+              "recall": 0.7463,
+              "precision": 0.6591
+            },
+            {
+              "recall": 0.6498,
+              "precision": 0.6838
+            },
+            {
+              "recall": 0.5502,
+              "precision": 0.7163
+            },
+            {
+              "recall": 0.4219,
+              "precision": 0.7199
+            },
+            {
+              "recall": 0.3015,
+              "precision": 0.7463
+            },
+            {
+              "recall": 0.1532,
+              "precision": 0.6906
+            },
+            {
+              "recall": 0.008,
+              "precision": 0.2051
+            }
+          ]
+        },
+        "history": {}
+      },
+      "random_forest": {
+        "model_name": "Random Forest",
+        "category": "Tabular Baseline",
+        "training_duration_seconds": 1.05,
+        "optimal_threshold": 0.49,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.49,
+          "auc_roc": 0.9334,
+          "pr_auc": 0.7657,
+          "f1_score": 0.7156,
+          "precision": 0.7722,
+          "recall": 0.6667,
+          "specificity": 0.9863,
+          "confusion_matrix": {
+            "true_positive": 722,
+            "false_positive": 213,
+            "true_negative": 15374,
+            "false_negative": 361
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0767
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.0866
+            },
+            {
+              "recall": 0.9945,
+              "precision": 0.0916
+            },
+            {
+              "recall": 0.9926,
+              "precision": 0.1033
+            },
+            {
+              "recall": 0.988,
+              "precision": 0.1073
+            },
+            {
+              "recall": 0.9843,
+              "precision": 0.119
+            },
+            {
+              "recall": 0.9788,
+              "precision": 0.1245
+            },
+            {
+              "recall": 0.9732,
+              "precision": 0.131
+            },
+            {
+              "recall": 0.9695,
+              "precision": 0.1424
+            },
+            {
+              "recall": 0.9631,
+              "precision": 0.1529
+            },
+            {
+              "recall": 0.9548,
+              "precision": 0.1618
+            },
+            {
+              "recall": 0.9418,
+              "precision": 0.1728
+            },
+            {
+              "recall": 0.9224,
+              "precision": 0.1833
+            },
+            {
+              "recall": 0.9049,
+              "precision": 0.1961
+            },
+            {
+              "recall": 0.8772,
+              "precision": 0.2081
+            },
+            {
+              "recall": 0.8569,
+              "precision": 0.2254
+            },
+            {
+              "recall": 0.8319,
+              "precision": 0.2445
+            },
+            {
+              "recall": 0.8061,
+              "precision": 0.2671
+            },
+            {
+              "recall": 0.7867,
+              "precision": 0.2985
+            },
+            {
+              "recall": 0.7673,
+              "precision": 0.3411
+            },
+            {
+              "recall": 0.7507,
+              "precision": 0.4041
+            },
+            {
+              "recall": 0.7442,
+              "precision": 0.5056
+            },
+            {
+              "recall": 0.7267,
+              "precision": 0.6653
+            },
+            {
+              "recall": 0.6048,
+              "precision": 0.8936
+            },
+            {
+              "recall": 0.0277,
+              "precision": 1.0
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.49,
+          "auc_roc": 0.9953,
+          "pr_auc": 0.9858,
+          "f1_score": 0.9655,
+          "precision": 0.9855,
+          "recall": 0.9463,
+          "specificity": 0.9965,
+          "confusion_matrix": {
+            "true_positive": 951,
+            "false_positive": 14,
+            "true_negative": 3952,
+            "false_negative": 54
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2382
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2458
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2544
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2878
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2986
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3128
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.346
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3618
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3855
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.4065
+            },
+            {
+              "recall": 0.998,
+              "precision": 0.4329
+            },
+            {
+              "recall": 0.998,
+              "precision": 0.4588
+            },
+            {
+              "recall": 0.998,
+              "precision": 0.4909
+            },
+            {
+              "recall": 0.998,
+              "precision": 0.5287
+            },
+            {
+              "recall": 0.996,
+              "precision": 0.5697
+            },
+            {
+              "recall": 0.993,
+              "precision": 0.6115
+            },
+            {
+              "recall": 0.992,
+              "precision": 0.6611
+            },
+            {
+              "recall": 0.9831,
+              "precision": 0.7139
+            },
+            {
+              "recall": 0.9781,
+              "precision": 0.7789
+            },
+            {
+              "recall": 0.9741,
+              "precision": 0.8588
+            },
+            {
+              "recall": 0.9592,
+              "precision": 0.947
+            },
+            {
+              "recall": 0.7711,
+              "precision": 0.9898
+            },
+            {
+              "recall": 0.5592,
+              "precision": 0.9965
+            },
+            {
+              "recall": 0.3383,
+              "precision": 1.0
+            },
+            {
+              "recall": 0.0886,
+              "precision": 1.0
+            }
+          ]
+        },
+        "history": {}
+      },
+      "gradient_boosting": {
+        "model_name": "Gradient Boosted Trees (XGB/HGB)",
+        "category": "Tabular Baseline",
+        "training_duration_seconds": 17.79,
+        "optimal_threshold": 0.67,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.67,
+          "auc_roc": 0.9396,
+          "pr_auc": 0.7798,
+          "f1_score": 0.7535,
+          "precision": 0.8556,
+          "recall": 0.6731,
+          "specificity": 0.9921,
+          "confusion_matrix": {
+            "true_positive": 729,
+            "false_positive": 123,
+            "true_negative": 15464,
+            "false_negative": 354
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0698
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0737
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0778
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0822
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0867
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0913
+            },
+            {
+              "recall": 0.9991,
+              "precision": 0.0962
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.1017
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.108
+            },
+            {
+              "recall": 0.9972,
+              "precision": 0.115
+            },
+            {
+              "recall": 0.9935,
+              "precision": 0.1226
+            },
+            {
+              "recall": 0.9898,
+              "precision": 0.1314
+            },
+            {
+              "recall": 0.9806,
+              "precision": 0.1408
+            },
+            {
+              "recall": 0.9741,
+              "precision": 0.1523
+            },
+            {
+              "recall": 0.9584,
+              "precision": 0.1646
+            },
+            {
+              "recall": 0.9354,
+              "precision": 0.178
+            },
+            {
+              "recall": 0.904,
+              "precision": 0.1931
+            },
+            {
+              "recall": 0.8717,
+              "precision": 0.2122
+            },
+            {
+              "recall": 0.8412,
+              "precision": 0.2378
+            },
+            {
+              "recall": 0.8153,
+              "precision": 0.2751
+            },
+            {
+              "recall": 0.7913,
+              "precision": 0.3309
+            },
+            {
+              "recall": 0.7692,
+              "precision": 0.4222
+            },
+            {
+              "recall": 0.7424,
+              "precision": 0.5929
+            },
+            {
+              "recall": 0.6436,
+              "precision": 0.9419
+            },
+            {
+              "recall": 0.0102,
+              "precision": 1.0
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.67,
+          "auc_roc": 0.9956,
+          "pr_auc": 0.9852,
+          "f1_score": 0.9499,
+          "precision": 0.9769,
+          "recall": 0.9244,
+          "specificity": 0.9945,
+          "confusion_matrix": {
+            "true_positive": 929,
+            "false_positive": 22,
+            "true_negative": 3944,
+            "false_negative": 76
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2147
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2241
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2342
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2452
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2573
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2707
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.285
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3009
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3186
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3386
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3613
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.3871
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.417
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.4519
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.4934
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.5433
+            },
+            {
+              "recall": 0.997,
+              "precision": 0.6029
+            },
+            {
+              "recall": 0.991,
+              "precision": 0.6762
+            },
+            {
+              "recall": 0.9801,
+              "precision": 0.7665
+            },
+            {
+              "recall": 0.9632,
+              "precision": 0.8856
+            },
+            {
+              "recall": 0.8905,
+              "precision": 0.989
+            },
+            {
+              "recall": 0.6945,
+              "precision": 0.9971
+            },
+            {
+              "recall": 0.4806,
+              "precision": 0.9979
+            },
+            {
+              "recall": 0.2577,
+              "precision": 0.9962
+            },
+            {
+              "recall": 0.0318,
+              "precision": 1.0
+            }
+          ]
+        },
+        "history": {}
+      },
+      "gcn_baseline": {
+        "model_name": "GCN Baseline",
+        "category": "Graph Neural Network",
+        "training_duration_seconds": 17.92,
+        "optimal_threshold": 0.55,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.55,
+          "auc_roc": 0.821,
+          "pr_auc": 0.2682,
+          "f1_score": 0.2222,
+          "precision": 0.1277,
+          "recall": 0.856,
+          "specificity": 0.5937,
+          "confusion_matrix": {
+            "true_positive": 927,
+            "false_positive": 6333,
+            "true_negative": 9254,
+            "false_negative": 156
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.0675
+            },
+            {
+              "recall": 0.9972,
+              "precision": 0.0704
+            },
+            {
+              "recall": 0.9926,
+              "precision": 0.0733
+            },
+            {
+              "recall": 0.9898,
+              "precision": 0.0765
+            },
+            {
+              "recall": 0.9871,
+              "precision": 0.0801
+            },
+            {
+              "recall": 0.9861,
+              "precision": 0.0843
+            },
+            {
+              "recall": 0.9815,
+              "precision": 0.0885
+            },
+            {
+              "recall": 0.9769,
+              "precision": 0.0933
+            },
+            {
+              "recall": 0.9668,
+              "precision": 0.0981
+            },
+            {
+              "recall": 0.9548,
+              "precision": 0.1033
+            },
+            {
+              "recall": 0.94,
+              "precision": 0.109
+            },
+            {
+              "recall": 0.9178,
+              "precision": 0.1146
+            },
+            {
+              "recall": 0.8929,
+              "precision": 0.1207
+            },
+            {
+              "recall": 0.8615,
+              "precision": 0.127
+            },
+            {
+              "recall": 0.8347,
+              "precision": 0.1353
+            },
+            {
+              "recall": 0.7996,
+              "precision": 0.144
+            },
+            {
+              "recall": 0.7738,
+              "precision": 0.1567
+            },
+            {
+              "recall": 0.7295,
+              "precision": 0.1688
+            },
+            {
+              "recall": 0.6814,
+              "precision": 0.1839
+            },
+            {
+              "recall": 0.6187,
+              "precision": 0.2002
+            },
+            {
+              "recall": 0.5466,
+              "precision": 0.2209
+            },
+            {
+              "recall": 0.4589,
+              "precision": 0.2468
+            },
+            {
+              "recall": 0.3629,
+              "precision": 0.2918
+            },
+            {
+              "recall": 0.2373,
+              "precision": 0.3774
+            },
+            {
+              "recall": 0.0083,
+              "precision": 0.6
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.55,
+          "auc_roc": 0.8556,
+          "pr_auc": 0.6367,
+          "f1_score": 0.5763,
+          "precision": 0.4213,
+          "recall": 0.9114,
+          "specificity": 0.6828,
+          "confusion_matrix": {
+            "true_positive": 916,
+            "false_positive": 1258,
+            "true_negative": 2708,
+            "false_negative": 89
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2103
+            },
+            {
+              "recall": 0.997,
+              "precision": 0.2194
+            },
+            {
+              "recall": 0.997,
+              "precision": 0.2294
+            },
+            {
+              "recall": 0.996,
+              "precision": 0.24
+            },
+            {
+              "recall": 0.994,
+              "precision": 0.2515
+            },
+            {
+              "recall": 0.992,
+              "precision": 0.2642
+            },
+            {
+              "recall": 0.99,
+              "precision": 0.2782
+            },
+            {
+              "recall": 0.9881,
+              "precision": 0.294
+            },
+            {
+              "recall": 0.9861,
+              "precision": 0.3116
+            },
+            {
+              "recall": 0.9801,
+              "precision": 0.3303
+            },
+            {
+              "recall": 0.9751,
+              "precision": 0.352
+            },
+            {
+              "recall": 0.9672,
+              "precision": 0.3759
+            },
+            {
+              "recall": 0.9552,
+              "precision": 0.402
+            },
+            {
+              "recall": 0.9154,
+              "precision": 0.4201
+            },
+            {
+              "recall": 0.8348,
+              "precision": 0.4212
+            },
+            {
+              "recall": 0.7343,
+              "precision": 0.4114
+            },
+            {
+              "recall": 0.6547,
+              "precision": 0.4123
+            },
+            {
+              "recall": 0.6109,
+              "precision": 0.4392
+            },
+            {
+              "recall": 0.5811,
+              "precision": 0.4867
+            },
+            {
+              "recall": 0.5413,
+              "precision": 0.5429
+            },
+            {
+              "recall": 0.4846,
+              "precision": 0.6057
+            },
+            {
+              "recall": 0.4279,
+              "precision": 0.7096
+            },
+            {
+              "recall": 0.3373,
+              "precision": 0.8309
+            },
+            {
+              "recall": 0.1891,
+              "precision": 0.9048
+            },
+            {
+              "recall": 0.01,
+              "precision": 0.9091
+            }
+          ]
+        },
+        "history": {
+          "epochs": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "train_loss": [
+            1.2967,
+            1.1752,
+            1.103,
+            1.0445,
+            0.9831,
+            0.929,
+            0.8806,
+            0.8345,
+            0.7928,
+            0.7495,
+            0.717,
+            0.6941,
+            0.6687,
+            0.6525,
+            0.6296
+          ],
+          "val_loss": [
+            1.7509,
+            1.7468,
+            1.7431,
+            1.7376,
+            1.7296,
+            1.7185,
+            1.6969,
+            1.6585,
+            1.5977,
+            1.5132,
+            1.4174,
+            1.3281,
+            1.2561,
+            1.2015,
+            1.1586
+          ]
+        }
+      },
+      "gat_baseline": {
+        "model_name": "GAT Baseline",
+        "category": "Graph Neural Network",
+        "training_duration_seconds": 25.2,
+        "optimal_threshold": 0.95,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.95,
+          "auc_roc": 0.8275,
+          "pr_auc": 0.2296,
+          "f1_score": 0.2963,
+          "precision": 0.1894,
+          "recall": 0.6805,
+          "specificity": 0.7976,
+          "confusion_matrix": {
+            "true_positive": 737,
+            "false_positive": 3155,
+            "true_negative": 12432,
+            "false_negative": 346
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 0.9991,
+              "precision": 0.0676
+            },
+            {
+              "recall": 0.9991,
+              "precision": 0.0705
+            },
+            {
+              "recall": 0.9991,
+              "precision": 0.0737
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.0772
+            },
+            {
+              "recall": 0.9963,
+              "precision": 0.0809
+            },
+            {
+              "recall": 0.9945,
+              "precision": 0.0849
+            },
+            {
+              "recall": 0.9889,
+              "precision": 0.0891
+            },
+            {
+              "recall": 0.9797,
+              "precision": 0.0935
+            },
+            {
+              "recall": 0.9741,
+              "precision": 0.0987
+            },
+            {
+              "recall": 0.9584,
+              "precision": 0.1036
+            },
+            {
+              "recall": 0.9409,
+              "precision": 0.1089
+            },
+            {
+              "recall": 0.9169,
+              "precision": 0.1143
+            },
+            {
+              "recall": 0.8929,
+              "precision": 0.1205
+            },
+            {
+              "recall": 0.8707,
+              "precision": 0.1282
+            },
+            {
+              "recall": 0.8449,
+              "precision": 0.1367
+            },
+            {
+              "recall": 0.819,
+              "precision": 0.1472
+            },
+            {
+              "recall": 0.7802,
+              "precision": 0.1576
+            },
+            {
+              "recall": 0.7488,
+              "precision": 0.1727
+            },
+            {
+              "recall": 0.6934,
+              "precision": 0.1863
+            },
+            {
+              "recall": 0.6399,
+              "precision": 0.2061
+            },
+            {
+              "recall": 0.5882,
+              "precision": 0.2365
+            },
+            {
+              "recall": 0.4995,
+              "precision": 0.2673
+            },
+            {
+              "recall": 0.3749,
+              "precision": 0.2992
+            },
+            {
+              "recall": 0.1865,
+              "precision": 0.2928
+            },
+            {
+              "recall": 0.0037,
+              "precision": 0.2222
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.95,
+          "auc_roc": 0.8184,
+          "pr_auc": 0.5612,
+          "f1_score": 0.5462,
+          "precision": 0.531,
+          "recall": 0.5622,
+          "specificity": 0.8742,
+          "confusion_matrix": {
+            "true_positive": 565,
+            "false_positive": 499,
+            "true_negative": 3467,
+            "false_negative": 440
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2106
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2197
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.23
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2408
+            },
+            {
+              "recall": 0.996,
+              "precision": 0.252
+            },
+            {
+              "recall": 0.995,
+              "precision": 0.265
+            },
+            {
+              "recall": 0.991,
+              "precision": 0.2785
+            },
+            {
+              "recall": 0.9871,
+              "precision": 0.2937
+            },
+            {
+              "recall": 0.9821,
+              "precision": 0.3104
+            },
+            {
+              "recall": 0.9781,
+              "precision": 0.3296
+            },
+            {
+              "recall": 0.9582,
+              "precision": 0.3459
+            },
+            {
+              "recall": 0.8866,
+              "precision": 0.3445
+            },
+            {
+              "recall": 0.806,
+              "precision": 0.3392
+            },
+            {
+              "recall": 0.7363,
+              "precision": 0.3379
+            },
+            {
+              "recall": 0.6706,
+              "precision": 0.3384
+            },
+            {
+              "recall": 0.6338,
+              "precision": 0.3551
+            },
+            {
+              "recall": 0.6159,
+              "precision": 0.3878
+            },
+            {
+              "recall": 0.607,
+              "precision": 0.4363
+            },
+            {
+              "recall": 0.5811,
+              "precision": 0.4867
+            },
+            {
+              "recall": 0.5532,
+              "precision": 0.5549
+            },
+            {
+              "recall": 0.5015,
+              "precision": 0.6269
+            },
+            {
+              "recall": 0.4269,
+              "precision": 0.7079
+            },
+            {
+              "recall": 0.3075,
+              "precision": 0.7574
+            },
+            {
+              "recall": 0.1483,
+              "precision": 0.7129
+            },
+            {
+              "recall": 0.009,
+              "precision": 0.9
+            }
+          ]
+        },
+        "history": {
+          "epochs": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "train_loss": [
+            1.3082,
+            1.2076,
+            1.1553,
+            1.0849,
+            1.0326,
+            1.0006,
+            0.9555,
+            0.9211,
+            0.8982,
+            0.8664,
+            0.8456,
+            0.8432,
+            0.817,
+            0.8176,
+            0.7957
+          ],
+          "val_loss": [
+            1.6633,
+            1.6191,
+            1.5674,
+            1.5085,
+            1.466,
+            1.4335,
+            1.4154,
+            1.398,
+            1.3812,
+            1.365,
+            1.3497,
+            1.3411,
+            1.3277,
+            1.3126,
+            1.2957
+          ]
+        }
+      },
+      "graphsage_bce": {
+        "model_name": "GraphSAGE (Standard BCE)",
+        "category": "Graph Neural Network",
+        "training_duration_seconds": 20.48,
+        "optimal_threshold": 0.72,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.72,
+          "auc_roc": 0.8823,
+          "pr_auc": 0.5261,
+          "f1_score": 0.4211,
+          "precision": 0.3005,
+          "recall": 0.7036,
+          "specificity": 0.8862,
+          "confusion_matrix": {
+            "true_positive": 762,
+            "false_positive": 1774,
+            "true_negative": 13813,
+            "false_negative": 321
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0677
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0706
+            },
+            {
+              "recall": 0.9972,
+              "precision": 0.0736
+            },
+            {
+              "recall": 0.9954,
+              "precision": 0.077
+            },
+            {
+              "recall": 0.9954,
+              "precision": 0.0808
+            },
+            {
+              "recall": 0.9945,
+              "precision": 0.085
+            },
+            {
+              "recall": 0.9908,
+              "precision": 0.0894
+            },
+            {
+              "recall": 0.9852,
+              "precision": 0.0941
+            },
+            {
+              "recall": 0.9815,
+              "precision": 0.0996
+            },
+            {
+              "recall": 0.9705,
+              "precision": 0.105
+            },
+            {
+              "recall": 0.9538,
+              "precision": 0.1106
+            },
+            {
+              "recall": 0.9428,
+              "precision": 0.1177
+            },
+            {
+              "recall": 0.9271,
+              "precision": 0.1253
+            },
+            {
+              "recall": 0.9132,
+              "precision": 0.1347
+            },
+            {
+              "recall": 0.892,
+              "precision": 0.1447
+            },
+            {
+              "recall": 0.8596,
+              "precision": 0.1549
+            },
+            {
+              "recall": 0.8283,
+              "precision": 0.1679
+            },
+            {
+              "recall": 0.7959,
+              "precision": 0.1843
+            },
+            {
+              "recall": 0.7692,
+              "precision": 0.2078
+            },
+            {
+              "recall": 0.747,
+              "precision": 0.242
+            },
+            {
+              "recall": 0.7101,
+              "precision": 0.2874
+            },
+            {
+              "recall": 0.6593,
+              "precision": 0.3554
+            },
+            {
+              "recall": 0.5716,
+              "precision": 0.4613
+            },
+            {
+              "recall": 0.4164,
+              "precision": 0.6681
+            },
+            {
+              "recall": 0.0083,
+              "precision": 1.0
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.72,
+          "auc_roc": 0.9338,
+          "pr_auc": 0.7661,
+          "f1_score": 0.721,
+          "precision": 0.6173,
+          "recall": 0.8667,
+          "specificity": 0.8638,
+          "confusion_matrix": {
+            "true_positive": 871,
+            "false_positive": 540,
+            "true_negative": 3426,
+            "false_negative": 134
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2106
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2202
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2299
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2408
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2528
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2661
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2808
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2973
+            },
+            {
+              "recall": 0.998,
+              "precision": 0.3155
+            },
+            {
+              "recall": 0.995,
+              "precision": 0.3355
+            },
+            {
+              "recall": 0.992,
+              "precision": 0.3582
+            },
+            {
+              "recall": 0.9881,
+              "precision": 0.3841
+            },
+            {
+              "recall": 0.9831,
+              "precision": 0.4139
+            },
+            {
+              "recall": 0.9751,
+              "precision": 0.4477
+            },
+            {
+              "recall": 0.9662,
+              "precision": 0.4877
+            },
+            {
+              "recall": 0.9473,
+              "precision": 0.531
+            },
+            {
+              "recall": 0.9114,
+              "precision": 0.5743
+            },
+            {
+              "recall": 0.8607,
+              "precision": 0.6192
+            },
+            {
+              "recall": 0.7662,
+              "precision": 0.6422
+            },
+            {
+              "recall": 0.6726,
+              "precision": 0.6753
+            },
+            {
+              "recall": 0.5841,
+              "precision": 0.731
+            },
+            {
+              "recall": 0.5085,
+              "precision": 0.8446
+            },
+            {
+              "recall": 0.3463,
+              "precision": 0.855
+            },
+            {
+              "recall": 0.1821,
+              "precision": 0.8798
+            },
+            {
+              "recall": 0.01,
+              "precision": 1.0
+            }
+          ]
+        },
+        "history": {
+          "epochs": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "train_loss": [
+            1.1995,
+            1.0982,
+            1.0055,
+            0.9234,
+            0.86,
+            0.8045,
+            0.7482,
+            0.7073,
+            0.6677,
+            0.6236,
+            0.5946,
+            0.5546,
+            0.515,
+            0.4794,
+            0.4513
+          ],
+          "val_loss": [
+            1.7852,
+            1.786,
+            1.7457,
+            1.6404,
+            1.5327,
+            1.4436,
+            1.3617,
+            1.2853,
+            1.2179,
+            1.1556,
+            1.0958,
+            1.036,
+            0.979,
+            0.9223,
+            0.8675
+          ]
+        }
+      },
+      "graphsage_focal": {
+        "model_name": "GraphSAGE + Focal Loss",
+        "category": "Graph Neural Network",
+        "training_duration_seconds": 20.48,
+        "optimal_threshold": 0.49,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.49,
+          "auc_roc": 0.8513,
+          "pr_auc": 0.383,
+          "f1_score": 0.2962,
+          "precision": 0.1824,
+          "recall": 0.7886,
+          "specificity": 0.7543,
+          "confusion_matrix": {
+            "true_positive": 854,
+            "false_positive": 3829,
+            "true_negative": 11758,
+            "false_negative": 229
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0677
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.0706
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.0737
+            },
+            {
+              "recall": 0.9963,
+              "precision": 0.077
+            },
+            {
+              "recall": 0.9954,
+              "precision": 0.0808
+            },
+            {
+              "recall": 0.9935,
+              "precision": 0.0849
+            },
+            {
+              "recall": 0.9898,
+              "precision": 0.0892
+            },
+            {
+              "recall": 0.9861,
+              "precision": 0.0941
+            },
+            {
+              "recall": 0.9741,
+              "precision": 0.0987
+            },
+            {
+              "recall": 0.9557,
+              "precision": 0.1033
+            },
+            {
+              "recall": 0.9428,
+              "precision": 0.1092
+            },
+            {
+              "recall": 0.9234,
+              "precision": 0.1151
+            },
+            {
+              "recall": 0.9021,
+              "precision": 0.1218
+            },
+            {
+              "recall": 0.8846,
+              "precision": 0.1302
+            },
+            {
+              "recall": 0.8698,
+              "precision": 0.1408
+            },
+            {
+              "recall": 0.8476,
+              "precision": 0.1523
+            },
+            {
+              "recall": 0.8135,
+              "precision": 0.1644
+            },
+            {
+              "recall": 0.7886,
+              "precision": 0.182
+            },
+            {
+              "recall": 0.7516,
+              "precision": 0.2022
+            },
+            {
+              "recall": 0.6944,
+              "precision": 0.2241
+            },
+            {
+              "recall": 0.6233,
+              "precision": 0.2516
+            },
+            {
+              "recall": 0.5272,
+              "precision": 0.2834
+            },
+            {
+              "recall": 0.4367,
+              "precision": 0.3506
+            },
+            {
+              "recall": 0.3084,
+              "precision": 0.4905
+            },
+            {
+              "recall": 0.012,
+              "precision": 0.8667
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.49,
+          "auc_roc": 0.9071,
+          "pr_auc": 0.7054,
+          "f1_score": 0.6555,
+          "precision": 0.5169,
+          "recall": 0.8955,
+          "specificity": 0.7879,
+          "confusion_matrix": {
+            "true_positive": 900,
+            "false_positive": 841,
+            "true_negative": 3125,
+            "false_negative": 105
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2106
+            },
+            {
+              "recall": 1.0,
+              "precision": 0.2197
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2299
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2408
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2528
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.266
+            },
+            {
+              "recall": 0.999,
+              "precision": 0.2808
+            },
+            {
+              "recall": 0.995,
+              "precision": 0.296
+            },
+            {
+              "recall": 0.994,
+              "precision": 0.3142
+            },
+            {
+              "recall": 0.993,
+              "precision": 0.3347
+            },
+            {
+              "recall": 0.991,
+              "precision": 0.3578
+            },
+            {
+              "recall": 0.9841,
+              "precision": 0.3824
+            },
+            {
+              "recall": 0.9811,
+              "precision": 0.4129
+            },
+            {
+              "recall": 0.9682,
+              "precision": 0.4443
+            },
+            {
+              "recall": 0.9502,
+              "precision": 0.4794
+            },
+            {
+              "recall": 0.9114,
+              "precision": 0.5106
+            },
+            {
+              "recall": 0.8438,
+              "precision": 0.5313
+            },
+            {
+              "recall": 0.7552,
+              "precision": 0.5429
+            },
+            {
+              "recall": 0.6448,
+              "precision": 0.54
+            },
+            {
+              "recall": 0.594,
+              "precision": 0.5958
+            },
+            {
+              "recall": 0.5383,
+              "precision": 0.6729
+            },
+            {
+              "recall": 0.4687,
+              "precision": 0.7772
+            },
+            {
+              "recall": 0.3483,
+              "precision": 0.8578
+            },
+            {
+              "recall": 0.1801,
+              "precision": 0.866
+            },
+            {
+              "recall": 0.0109,
+              "precision": 1.0
+            }
+          ]
+        },
+        "history": {
+          "epochs": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "train_loss": [
+            0.0479,
+            0.0387,
+            0.0347,
+            0.0327,
+            0.0307,
+            0.029,
+            0.0276,
+            0.0265,
+            0.0255,
+            0.0246,
+            0.0238,
+            0.023,
+            0.0224,
+            0.0215,
+            0.021
+          ],
+          "val_loss": [
+            0.058,
+            0.0611,
+            0.0636,
+            0.0625,
+            0.0586,
+            0.0546,
+            0.0513,
+            0.0489,
+            0.0472,
+            0.0459,
+            0.0448,
+            0.0438,
+            0.0428,
+            0.0417,
+            0.0407
+          ]
+        }
+      },
+      "graphsage_proposed": {
+        "model_name": "GraphSAGE + Contrastive + Focal (Proposed)",
+        "category": "Graph Neural Network",
+        "training_duration_seconds": 26.94,
+        "optimal_threshold": 0.44,
+        "test_metrics": {
+          "split": "test",
+          "threshold": 0.44,
+          "auc_roc": 0.6989,
+          "pr_auc": 0.1291,
+          "f1_score": 0.165,
+          "precision": 0.0909,
+          "recall": 0.8938,
+          "specificity": 0.3789,
+          "confusion_matrix": {
+            "true_positive": 968,
+            "false_positive": 9681,
+            "true_negative": 5906,
+            "false_negative": 115
+          },
+          "class_distribution": {
+            "fraud_count": 1083,
+            "licit_count": 15587,
+            "fraud_percentage": 6.5
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.065
+            },
+            {
+              "recall": 0.9982,
+              "precision": 0.0675
+            },
+            {
+              "recall": 0.9898,
+              "precision": 0.0698
+            },
+            {
+              "recall": 0.9825,
+              "precision": 0.0724
+            },
+            {
+              "recall": 0.9778,
+              "precision": 0.0755
+            },
+            {
+              "recall": 0.9732,
+              "precision": 0.0789
+            },
+            {
+              "recall": 0.9584,
+              "precision": 0.0818
+            },
+            {
+              "recall": 0.9446,
+              "precision": 0.085
+            },
+            {
+              "recall": 0.9197,
+              "precision": 0.0876
+            },
+            {
+              "recall": 0.8947,
+              "precision": 0.0906
+            },
+            {
+              "recall": 0.8689,
+              "precision": 0.0938
+            },
+            {
+              "recall": 0.8163,
+              "precision": 0.0943
+            },
+            {
+              "recall": 0.7784,
+              "precision": 0.0968
+            },
+            {
+              "recall": 0.7341,
+              "precision": 0.0988
+            },
+            {
+              "recall": 0.6953,
+              "precision": 0.102
+            },
+            {
+              "recall": 0.6473,
+              "precision": 0.1044
+            },
+            {
+              "recall": 0.6011,
+              "precision": 0.1077
+            },
+            {
+              "recall": 0.5494,
+              "precision": 0.1107
+            },
+            {
+              "recall": 0.5032,
+              "precision": 0.116
+            },
+            {
+              "recall": 0.458,
+              "precision": 0.123
+            },
+            {
+              "recall": 0.4109,
+              "precision": 0.1323
+            },
+            {
+              "recall": 0.3583,
+              "precision": 0.1447
+            },
+            {
+              "recall": 0.2853,
+              "precision": 0.1536
+            },
+            {
+              "recall": 0.1985,
+              "precision": 0.1597
+            },
+            {
+              "recall": 0.1237,
+              "precision": 0.1971
+            },
+            {
+              "recall": 0.0018,
+              "precision": 0.1111
+            }
+          ]
+        },
+        "val_metrics": {
+          "split": "validation",
+          "threshold": 0.44,
+          "auc_roc": 0.6938,
+          "pr_auc": 0.3017,
+          "f1_score": 0.4374,
+          "precision": 0.2845,
+          "recall": 0.9463,
+          "specificity": 0.3969,
+          "confusion_matrix": {
+            "true_positive": 951,
+            "false_positive": 2392,
+            "true_negative": 1574,
+            "false_negative": 54
+          },
+          "class_distribution": {
+            "fraud_count": 1005,
+            "licit_count": 3966,
+            "fraud_percentage": 20.22
+          },
+          "pr_curve_sample": [
+            {
+              "recall": 1.0,
+              "precision": 0.2022
+            },
+            {
+              "recall": 0.995,
+              "precision": 0.2095
+            },
+            {
+              "recall": 0.992,
+              "precision": 0.2183
+            },
+            {
+              "recall": 0.992,
+              "precision": 0.2281
+            },
+            {
+              "recall": 0.992,
+              "precision": 0.2389
+            },
+            {
+              "recall": 0.991,
+              "precision": 0.2504
+            },
+            {
+              "recall": 0.9861,
+              "precision": 0.2622
+            },
+            {
+              "recall": 0.9791,
+              "precision": 0.2746
+            },
+            {
+              "recall": 0.9562,
+              "precision": 0.2838
+            },
+            {
+              "recall": 0.9104,
+              "precision": 0.2872
+            },
+            {
+              "recall": 0.8527,
+              "precision": 0.2868
+            },
+            {
+              "recall": 0.7861,
+              "precision": 0.2831
+            },
+            {
+              "recall": 0.7294,
+              "precision": 0.2827
+            },
+            {
+              "recall": 0.6736,
+              "precision": 0.2827
+            },
+            {
+              "recall": 0.6139,
+              "precision": 0.2807
+            },
+            {
+              "recall": 0.5612,
+              "precision": 0.2819
+            },
+            {
+              "recall": 0.5154,
+              "precision": 0.2871
+            },
+            {
+              "recall": 0.4786,
+              "precision": 0.2997
+            },
+            {
+              "recall": 0.4478,
+              "precision": 0.3203
+            },
+            {
+              "recall": 0.407,
+              "precision": 0.3386
+            },
+            {
+              "recall": 0.3721,
+              "precision": 0.3703
+            },
+            {
+              "recall": 0.3274,
+              "precision": 0.4052
+            },
+            {
+              "recall": 0.2199,
+              "precision": 0.3599
+            },
+            {
+              "recall": 0.0965,
+              "precision": 0.2326
+            },
+            {
+              "recall": 0.0488,
+              "precision": 0.2237
+            },
+            {
+              "recall": 0.004,
+              "precision": 0.1818
+            }
+          ]
+        },
+        "history": {
+          "epochs": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "train_loss": [
+            1.8696,
+            1.725,
+            1.6064,
+            1.5638,
+            1.5168,
+            1.4869,
+            1.4635,
+            1.442,
+            1.404,
+            1.3914
+          ],
+          "val_loss": [
+            0.059,
+            0.0573,
+            0.0582,
+            0.0615,
+            0.0658,
+            0.0699,
+            0.0728,
+            0.0746,
+            0.0746,
+            0.0735
+          ]
+        }
+      }
+    }
+  }
+}

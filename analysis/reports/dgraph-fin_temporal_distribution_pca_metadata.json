@@ -1,0 +1,18 @@
+{
+  "n_original_features": 2,
+  "n_samples": 15509,
+  "selected_components_k": 2,
+  "variance_threshold": 0.95,
+  "components_for_80_pct": 1,
+  "components_for_90_pct": 1,
+  "components_for_95_pct": 1,
+  "components_for_99_pct": 1,
+  "pc1_explained_variance": 1.0,
+  "pc2_explained_variance": 0.0,
+  "pc3_explained_variance": 0.0,
+  "cumulative_variance_selected_k": 1.0,
+  "all_explained_variance_ratios": [
+    1.0,
+    0.0
+  ]
+}

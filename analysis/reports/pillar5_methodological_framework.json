@@ -1,0 +1,45 @@
+{
+  "title": "Advanced Financial Fraud Detection Methodological Framework",
+  "stages": [
+    {
+      "stage": 1,
+      "name": "Tabular-to-Graph Topological Construction",
+      "methods": [
+        "k-Nearest Neighbors (k-NN) manifold in latent PCA metric space (k=5)",
+        "Temporal sliding window sequence link generation",
+        "Bipartite account flow multigraph mapping (Originator -> Beneficiary)",
+        "Edge homophily ratio optimization (>95%) to prevent over-smoothing"
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Graph Neural Network (GNN) Message Passing",
+      "architectures": [
+        "GraphSAGE: Inductive mean neighborhood aggregation with residual connections",
+        "GAT / GATv2: Multi-head attention (K=4 heads) weighting risk affinity",
+        "GCN: First-order spectral Chebyshev graph convolution with D^(-1/2) A D^(-1/2)"
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Complementary Hybrid Architectures",
+      "models": [
+        "GNN-Tree Hybrid: Concatenates GNN structural embeddings with tabular features for GBDT",
+        "Temporal GNN: Gated spatial-temporal recurrent network (GRU/LSTM)",
+        "Graph Autoencoder (GAE): Dual topological and attribute reconstruction for unsupervised anomalies",
+        "CARE-GNN: Camouflage-resistant neighbor similarity gating and pruning",
+        "GNNExplainer: Post-hoc subgraph mutual information maximization for compliance audits",
+        "Rule-GNN Cascade: High-speed heuristic CEP filter cascading ambiguous cases to GNN"
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "Imbalance Optimization & Dynamic Thresholding",
+      "techniques": [
+        "Focal Loss (gamma=2.0, alpha=0.75) down-weighting easy normal transactions",
+        "Weighted Binary Cross-Entropy with pos_weight = N_neg / N_pos",
+        "Validation dynamic threshold sweep (tau*) maximizing operational F1 and minimizing risk cost"
+      ]
+    }
+  ]
+}

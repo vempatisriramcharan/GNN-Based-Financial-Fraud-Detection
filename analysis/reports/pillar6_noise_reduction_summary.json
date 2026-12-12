@@ -1,0 +1,46 @@
+{
+  "Credit_Card_Fraud": {
+    "dataset": "Credit Card Fraud Detection",
+    "original_features": 37,
+    "pcs_for_80pct": 22,
+    "pcs_for_90pct": 26,
+    "pcs_for_95pct": 29,
+    "compression_ratio_95pct": "21.6% noise/dim reduction",
+    "isolation_forest_outliers_detected": 200,
+    "isolation_forest_outlier_pct": 1.0,
+    "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_credit_card_fraud_noise_reduction_scree.png"
+  },
+  "PaySim_Mobile_Money": {
+    "dataset": "PaySim Mobile Money",
+    "original_features": 22,
+    "pcs_for_80pct": 6,
+    "pcs_for_90pct": 7,
+    "pcs_for_95pct": 8,
+    "compression_ratio_95pct": "63.6% noise/dim reduction",
+    "isolation_forest_outliers_detected": 200,
+    "isolation_forest_outlier_pct": 1.0,
+    "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_paysim_mobile_money_noise_reduction_scree.png"
+  },
+  "Elliptic_Bitcoin": {
+    "dataset": "Elliptic Bitcoin Network",
+    "original_features": 39,
+    "pcs_for_80pct": 12,
+    "pcs_for_90pct": 16,
+    "pcs_for_95pct": 19,
+    "compression_ratio_95pct": "51.3% noise/dim reduction",
+    "isolation_forest_outliers_detected": 200,
+    "isolation_forest_outlier_pct": 1.0,
+    "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_elliptic_bitcoin_noise_reduction_scree.png"
+  },
+  "DGraph_Fin": {
+    "dataset": "DGraph-Fin Dynamic Graph Metrics",
+    "original_features": 9,
+    "pcs_for_80pct": 3,
+    "pcs_for_90pct": 4,
+    "pcs_for_95pct": 5,
+    "compression_ratio_95pct": "44.4% noise/dim reduction",
+    "isolation_forest_outliers_detected": 8,
+    "isolation_forest_outlier_pct": 1.01,
+    "scree_plot": "E:\\ITP (2)\\ITP\\analysis\\figures\\pillar6_dgraph_fin_noise_reduction_scree.png"
+  }
+}
